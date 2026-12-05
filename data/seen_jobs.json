@@ -433993,5 +433993,3233 @@
     },
     "Celestica:143296": {
         "title": "Supply Chain Director"
+    },
+    "Skydio:50f20574-661f-44d6-8b5f-8b442dd23b38": {
+        "title": "Autonomy Engineer - Planning and Controls"
+    },
+    "Skydio:5f0f3040-0cde-46b7-9e0e-12f820321df2": {
+        "title": "Flight Sciences Lead - Fixed Wing"
+    },
+    "OpenAI:cc51d660-e03a-498f-bd45-44525ba3dffa": {
+        "title": "Software Engineer, Safety Data Flywheel"
+    },
+    "OpenAI:cac51f7d-d5d8-482b-96c0-beb3aabf5ff5": {
+        "title": "Engineering Manager, AI for Law"
+    },
+    "OpenAI:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b": {
+        "title": "Data Scientist, Experimentation Partnerships"
+    },
+    "Runway:6b2d884b-7072-4220-8007-7150bf5fb6eb": {
+        "title": "Business Development Representative, London"
+    },
+    "Runway:c41fb655-4b4d-45bb-b2aa-7a0cb038c6f3": {
+        "title": "Business Development Representative, Canada"
+    },
+    "Runway:eab0115d-aa51-4ecc-987c-258f24ab5ae2": {
+        "title": "Scaled Success Account Manager"
+    },
+    "Notion:1c58623e-73f8-43c7-a342-1475c2eab7af": {
+        "title": "Program Manager, Digital and Scaled Outcomes (Customer Success)"
+    },
+    "Thinking Machines Lab:3f5c05df-7dfb-4e29-b337-7e4aa59c4431": {
+        "title": "Product Recruiter"
+    },
+    "Ramp:71d6bbfc-95dd-4e20-9876-8f732207abc5": {
+        "title": "Senior Web Designer, Growth"
+    },
+    "Ramp:182baee3-b452-4ec2-a73b-7d626a0b6d55": {
+        "title": "Staff Motion Designer, Growth"
+    },
+    "Ramp:6e76d06e-ca8b-4b6d-bed4-54a8cc0b54a7": {
+        "title": "Creative Director - Campaigns"
+    },
+    "Ramp:506cd527-efa4-482a-8b29-e9cd06b9a0c7": {
+        "title": "Senior Brand Designer, Product Launches"
+    },
+    "Ramp:002f8b24-d4b3-4840-abd2-e558ecb64a5d": {
+        "title": "Creative Lead, Product Launches"
+    },
+    "Ramp:5decb4c1-dcc0-495b-a7d3-24df50b3fee9": {
+        "title": "Senior Motion Designer, Campaigns "
+    },
+    "Ramp:0f820e50-5036-4f16-afb3-e944e524242d": {
+        "title": "Staff Web Designer "
+    },
+    "Chef Robotics:am9icG9zdDpOXJ7cDeLrm18BvI32atOi": {
+        "title": "Senior Robotics Engineer"
+    },
+    "Anduril:5317555007": {
+        "title": "Digital Tools Engineer, Manufacturing"
+    },
+    "Anduril:5317557007": {
+        "title": "Digital Tools Engineer, Manufacturing"
+    },
+    "Anduril:5318020007": {
+        "title": "Director of Manufacturing Engineering, Imaging"
+    },
+    "Anduril:5317810007": {
+        "title": "Electrical Sustainment Engineer"
+    },
+    "Anduril:5236389007": {
+        "title": "Fluids Systems Engineer, Space"
+    },
+    "Anduril:5317205007": {
+        "title": "Fluids Systems Engineer, Space Emerging Talent"
+    },
+    "Anduril:5318017007": {
+        "title": "Head of Production, Imaging"
+    },
+    "Anduril:5318021007": {
+        "title": "Manufacturing Engineer, Electromagnetic Warfare"
+    },
+    "Anduril:5278024007": {
+        "title": "Manufacturing Specialist"
+    },
+    "Anduril:5317803007": {
+        "title": "Master Data, Production Analyst"
+    },
+    "Anduril:5318018007": {
+        "title": "Micro-electronics Technician"
+    },
+    "Anduril:5318019007": {
+        "title": "Micro-electronics Technician - Weekend Shift "
+    },
+    "Anduril:5317808007": {
+        "title": "Radar Algorithms Engineer"
+    },
+    "Anduril:5318031007": {
+        "title": "Senior Manufacturing Engineer"
+    },
+    "Anduril:5318022007": {
+        "title": "Senior Manufacturing Engineer, Electro-Mechanical"
+    },
+    "Anduril:5318023007": {
+        "title": "Senior Manufacturing Engineer, Electronic Warfare"
+    },
+    "Anduril:5318029007": {
+        "title": "Senior Manufacturing Operations Manager"
+    },
+    "Anduril:5296296007": {
+        "title": "Senior NPI Lead, Secure Communications"
+    },
+    "Anduril:5318030007": {
+        "title": "Senior Production Manager"
+    },
+    "Anduril:5314348007": {
+        "title": "Senior Product Quality Engineer, Lead"
+    },
+    "Anduril:5277870007": {
+        "title": "Senior Test & Evaluation Engineer, Connected Warfare"
+    },
+    "Anduril:5316265007": {
+        "title": "Staff Test & Evaluation Engineer"
+    },
+    "Anduril:5316583007": {
+        "title": "Technical Operations Engineer, Air Defense (FDE) (Maritime)"
+    },
+    "Anduril:5317787007": {
+        "title": "Technical Operations Field Engineer, Air Defense "
+    },
+    "Figure AI:4551051006": {
+        "title": "Material Handler (Swing Shift)"
+    },
+    "Anthropic:5503243008": {
+        "title": "Administrative Business Partner, Reinforcement Learning"
+    },
+    "Anthropic:5499848008": {
+        "title": "Commercial Counsel, Procurement"
+    },
+    "Anthropic:5500970008": {
+        "title": "Frontend Chip Design Engineer"
+    },
+    "Anthropic:5500928008": {
+        "title": "Global Partner Community & Engagement Lead"
+    },
+    "Anthropic:5501829008": {
+        "title": "Manager, Strategic Account Executive, Energy & Resources"
+    },
+    "Anthropic:5501804008": {
+        "title": "Manager, Strategic Account Executive, Industrials"
+    },
+    "Anthropic:5501828008": {
+        "title": "Manager, Strategic Account Executive, Manufacturing"
+    },
+    "Anthropic:5501827008": {
+        "title": "Manager, Strategic Account Executive, Semiconductors & High Tech"
+    },
+    "Anthropic:5501536008": {
+        "title": "Offensive Hardware Security Engineer, Platform Security"
+    },
+    "Anthropic:5502425008": {
+        "title": "Product Marketing Manager, Integrations and Partners for Claude Apps"
+    },
+    "Anthropic:5499871008": {
+        "title": "Product Policy Manager, Technical Policy"
+    },
+    "Anthropic:5501564008": {
+        "title": "Red Team Engineer, Safeguards"
+    },
+    "Anthropic:5498587008": {
+        "title": "Safeguards Enforcement Analyst, Child Safety Evaluations"
+    },
+    "Anthropic:5503213008": {
+        "title": "Safeguards Enforcement Analyst, Elections"
+    },
+    "Anthropic:5503211008": {
+        "title": "Safeguards Enforcement Lead, Integrity & Authenticity"
+    },
+    "Anthropic:5498570008": {
+        "title": "Strategic Account Executive, Gaming"
+    },
+    "SpaceX:8958788002": {
+        "title": "Automation & Controls Engineer, Starship Launch Pad"
+    },
+    "SpaceX:8971903002": {
+        "title": "Communications Manager, Starlink Mobile"
+    },
+    "SpaceX:8972427002": {
+        "title": "Communications Manager, Starlink Mobile"
+    },
+    "SpaceX:8973122002": {
+        "title": "COMSEC Analyst"
+    },
+    "SpaceX:8965540002": {
+        "title": "Cook - Temporary (Bastrop)"
+    },
+    "SpaceX:8973672002": {
+        "title": "Data Center Hardware Technician"
+    },
+    "SpaceX:8972423002": {
+        "title": "Director, Environmental Health & Safety"
+    },
+    "SpaceX:8970652002": {
+        "title": "Hazardous Waste Specialist"
+    },
+    "SpaceX:8971841002": {
+        "title": "Human Resources Business Partner (Starlink)"
+    },
+    "SpaceX:8971860002": {
+        "title": "Human Resources Business Partner (Starlink)"
+    },
+    "SpaceX:8971855002": {
+        "title": "Human Resources Business Partner (Starlink)"
+    },
+    "SpaceX:8969965002": {
+        "title": "IT Support Technician"
+    },
+    "SpaceX:8973441002": {
+        "title": "Mechanical Engineer, Soft Goods Manufacturing"
+    },
+    "SpaceX:8973054002": {
+        "title": "Mechanical Engineer (Starlink Components)"
+    },
+    "SpaceX:8973113002": {
+        "title": "Site Reliability Engineer (Silicon Engineering)   "
+    },
+    "SpaceX:8973131002": {
+        "title": "Sr. COMSEC Analyst "
+    },
+    "SpaceX:8973327002": {
+        "title": "Sr. Design Verification Engineer (Silicon Engineering)"
+    },
+    "SpaceX:8973346002": {
+        "title": "Sr. Design Verification Engineer (Silicon Engineering)"
+    },
+    "SpaceX:8973438002": {
+        "title": "Supervisor, Production (Parachutes & Soft Goods)"
+    },
+    "SpaceX:8971063002": {
+        "title": "Supervisor, Tool & Die (Mold Maintenance)"
+    },
+    "Rocket Lab:8225856003": {
+        "title": "Manager, DevOps Engineering"
+    },
+    "Cloudflare:8442777": {
+        "title": "Senior Enterprise Account Executive - Brazil"
+    },
+    "Cloudflare:8384204": {
+        "title": "Senior Growth Marketing Manager"
+    },
+    "Cloudflare:8446083": {
+        "title": "Senior Network Engineer"
+    },
+    "Robinhood:8447883": {
+        "title": "Investor Relations, Senior Manager"
+    },
+    "Robinhood:8359804": {
+        "title": "Senior Manager of Compliance, CCO Robinhood Singapore"
+    },
+    "GitLab:8973240002": {
+        "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners"
+    },
+    "GitLab:8973239002": {
+        "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners"
+    },
+    "GitLab:8973337002": {
+        "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)"
+    },
+    "Reddit:8444116": {
+        "title": "Client Account Executive, Mid-Market (B2C Services)"
+    },
+    "Reddit:8448397": {
+        "title": "Senior Client Account Executive, Mid-Market (B2C Services)"
+    },
+    "Discord:8970856002": {
+        "title": "Senior Litigation Counsel"
+    },
+    "Tenstorrent:5317076007": {
+        "title": "Physical Design Engineer, STA"
+    },
+    "Tenstorrent:5316935007": {
+        "title": "Power Engineer \u2014 SoC Physical Design"
+    },
+    "Apptronik:6281228004": {
+        "title": "Robot Learning Engineer - Dexterous Manipulation"
+    },
+    "Twilio:8447760": {
+        "title": "Staff Software Engineer, Backend"
+    },
+    "Vercel:6280828004": {
+        "title": "Marketing Operations Manager"
+    },
+    "DoorDash (USA):8448696": {
+        "title": "Product Manager, Regulatory Readiness & Privacy"
+    },
+    "DoorDash (USA):8447177": {
+        "title": "SMB Business Development Executive II - New Bets"
+    },
+    "DoorDash (USA):8448683": {
+        "title": "Software Engineer, Compute"
+    },
+    "Versaterm:5503188008": {
+        "title": "Director, Product \u2013 Drones and Devices"
+    },
+    "Versaterm:5503161008": {
+        "title": "Director, Product \u2013 Drones and Devices"
+    },
+    "Versaterm:5503182008": {
+        "title": "Director, Product \u2013 Drones and Devices"
+    },
+    "Versaterm:5503187008": {
+        "title": "Director, Product \u2013 Drones and Devices"
+    },
+    "Versaterm:5480764008": {
+        "title": "Manager, Product Education and Customer Learning"
+    },
+    "Versaterm:5480690008": {
+        "title": "Manager, Product Education and Customer Learning"
+    },
+    "Versaterm:5480718008": {
+        "title": "Manager, Product Education and Customer Learning"
+    },
+    "Versaterm:5503149008": {
+        "title": "Manager, Product Education and Customer Learning"
+    },
+    "Scotiabank:280832": {
+        "title": "Bilingual Associate, Deposits and Investments(Spanish), GTB  Toronto"
+    },
+    "Scotiabank:281172": {
+        "title": "Business Advisor - North Battleford Branch, SK"
+    },
+    "Scotiabank:280964": {
+        "title": "Client Relationship Manager, Commercial Banking - Langley/Abbotsford/Chilliwack area"
+    },
+    "Scotiabank:280991": {
+        "title": "Compensation Consultant"
+    },
+    "Scotiabank:280934": {
+        "title": "Credit Solutions Associate, Commercial Banking - Saskatoon"
+    },
+    "Scotiabank:281139": {
+        "title": "Customer Experience Associate (Canada)"
+    },
+    "Scotiabank:281206": {
+        "title": "Customer Experience Associate - Corner Brook Plaza, NL (Contract - 5 months; 30 hours per week)"
+    },
+    "Scotiabank:279760": {
+        "title": "Customer Experience Associate - Kingston Road &amp; Bingham Branch (15 Hours/Week)"
+    },
+    "Scotiabank:281163": {
+        "title": "Customer Experience Associate - Richmond Branch, AB (22.5 hours/week) Contract- April 30, 2027"
+    },
+    "Scotiabank:281164": {
+        "title": "Customer Experience Associate - Richmond Branch, AB (26.25 hours/week) Contract- November 30, 2028"
+    },
+    "Scotiabank:280820": {
+        "title": "Customer Experience Associate - Smithers Branch, BC(26.25Hours/Week)"
+    },
+    "Scotiabank:280877": {
+        "title": "Customer Experience Associate - Trafalgar Ridge Branch (30 Hours/Week)"
+    },
+    "Scotiabank:281171": {
+        "title": "Customer Experience Associate - Yonge &amp; Lawrence, Toronto, ON (15 hours/week)"
+    },
+    "Scotiabank:281227": {
+        "title": "Director, GBM Technology and Cyber Audit, U.S. Europe and Asia Pacific"
+    },
+    "Scotiabank:280959": {
+        "title": "Ecosystem Community Lead"
+    },
+    "Scotiabank:281072": {
+        "title": "Fiduciary Filing Specialist"
+    },
+    "Scotiabank:281223": {
+        "title": "Financial Advisor - Dufferin &amp; Major Mackenzie"
+    },
+    "Scotiabank:281160": {
+        "title": "Financial Advisor - Westlock, AB"
+    },
+    "Scotiabank:281081": {
+        "title": "Financial Advisor, Investment &amp; Retirement Planning - York Plaza, North York"
+    },
+    "Scotiabank:280363": {
+        "title": "Manager of International Wealth Management - Finance"
+    },
+    "Scotiabank:281059": {
+        "title": "Manager, Affiliate Media Performance Marketing"
+    },
+    "Scotiabank:280917": {
+        "title": "Manager, Business Planning &amp; Portfolio Management - 12 Month Term"
+    },
+    "Scotiabank:280673": {
+        "title": "Manager, Global Workforce Security Screening &amp; Work Eligibility"
+    },
+    "Scotiabank:281162": {
+        "title": "Regional Manager, Commercial &amp; Wealth Partnership"
+    },
+    "Scotiabank:281199": {
+        "title": "ScotiaMcLeod Administrative Associate"
+    },
+    "Scotiabank:280880": {
+        "title": "Senior Business Analyst (12-Month Contract)"
+    },
+    "Scotiabank:281132": {
+        "title": "Senior Financial Advisor - Corner Brook, Newfoundland"
+    },
+    "Scotiabank:281147": {
+        "title": "Senior Investment &amp; Personal Banking Specialist-Cote-Vertu Branch, QC"
+    },
+    "Scotiabank:280055": {
+        "title": "Senior Machine Learning Engineer - Global Finance Technology"
+    },
+    "Scotiabank:280307": {
+        "title": "Senior Manager, Global Payments Platforms, Global Transaction Banking - Toronto"
+    },
+    "Scotiabank:281308": {
+        "title": "Senior Manager, Special Accounts Management"
+    },
+    "Scotiabank:281017": {
+        "title": "Senior Officer, AFT Support, GTB Payment Operations - Scarborough"
+    },
+    "Scotiabank:281183": {
+        "title": "Software Engineer, Data &amp; Backend Engineering"
+    },
+    "Scotiabank:277795": {
+        "title": "Technical Business Analyst"
+    },
+    "Ericsson:795651": {
+        "title": "Customer Solutions Manager Innovate"
+    },
+    "Ericsson:794941": {
+        "title": "Sr. Technical PM- Cellular Technology"
+    },
+    "Borrowell:DAFB45AB83": {
+        "title": "Sr. Product Manager"
+    },
+    "Salesforce:/job/India---Bangalore/Salesforce-Experience-Architect_JR367123": {
+        "title": "Salesforce User experience / Experience / UX Architect"
+    },
+    "Salesforce:/job/India---Hyderabad/Director--Technical-Consulting---Life-Sciences_JR370480": {
+        "title": "Director, Technical Consulting - Life Sciences"
+    },
+    "Salesforce:/job/India---Bangalore/Business-Development-Representative_JR370485": {
+        "title": "Business Development Representative"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Lead-Program-Manager--Research---Insights_JR369214": {
+        "title": "Portfolio Lead, Strategic Programs & Business Operations"
+    },
+    "Salesforce:/job/California---San-Francisco/Success-Analyst_JR369959": {
+        "title": "Success Analyst"
+    },
+    "Salesforce:/job/California---San-Francisco/Sr-Manager-Technology-Risk-and-Controls---Quote-to-Cash_JR368732": {
+        "title": "Sr. Manager Technology Risk and Controls - Quote to Cash"
+    },
+    "Salesforce:/job/California---San-Francisco/Sr-Manager-Technology-Risk-and-Controls---Quote-to-Cash_JR368731": {
+        "title": "Sr. Manager Technology Risk and Controls - Quote to Cash"
+    },
+    "Salesforce:/job/California---San-Francisco/Research-Systems-Architect_JR369871": {
+        "title": "Research Systems Architect"
+    },
+    "Salesforce:/job/California---San-Francisco/Director--Product-Management--Core-Platform_JR369486": {
+        "title": "Director, Product Management, Core Platform"
+    },
+    "Salesforce:/job/New-York---New-York/Portfolio-Delivery-Leader---Technology--Media-and-Telco--TMT-_JR370559": {
+        "title": "Portfolio Delivery Leader - Technology, Media and Telco (TMT)"
+    },
+    "Salesforce:/job/United-Kingdom---London/Regulated-Content-Management--Practice-Director_JR369580-1": {
+        "title": "Regulated Content Management Lead, Senior Director: Global Life Sciences Acceleration Hub."
+    },
+    "Salesforce:/job/California---San-Francisco/Software-Engineering-LMTS_JR370010": {
+        "title": "Software Engineering LMTS"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Customer-Success-Manager--Senior-Manager_JR369849": {
+        "title": "Customer Success Manager"
+    },
+    "Salesforce:/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665": {
+        "title": "Software Engineering PMTS"
+    },
+    "Salesforce:/job/California---San-Francisco/Director--Performance-Analytics---Global-Field-Readiness_JR370552": {
+        "title": "Director, Performance Analytics & Global Field Readiness"
+    },
+    "Salesforce:/job/California---San-Francisco/Principal-Software-Engineer--PMTS---Research---Insights_JR369872": {
+        "title": "Principal Software Engineer (PMTS), Research & Insights"
+    },
+    "Salesforce:/job/Washington---Bellevue/MuleSoft-Compliance-Engineer_JR368538-1": {
+        "title": "MuleSoft Compliance Engineer"
+    },
+    "Salesforce:/job/California---San-Francisco/Software-Engineering-MTS_JR370331": {
+        "title": "Software Engineering MTS"
+    },
+    "Salesforce:/job/California---San-Francisco/Sr-Director--Research-Systems---Operations_JR369873-1": {
+        "title": "Sr. Director, Research Systems & Operations"
+    },
+    "Salesforce:/job/Ireland---Dublin/ECS-Account-Executive--Ireland-_JR370548": {
+        "title": "ECS Account Executive (Ireland)"
+    },
+    "Salesforce:/job/Georgia---Atlanta/Indirect-Tax-Director_JR368869": {
+        "title": "Indirect Tax Director"
+    },
+    "Salesforce:/job/California---San-Francisco/Director--Data-Quality---Trust_JR368431": {
+        "title": "Director, Data Quality & Trust"
+    },
+    "Salesforce:/job/Brazil---Sao-Paulo/Prime-Territory-Account-Executive---Marketing-Cloud_JR367801": {
+        "title": "Prime Territory Account Executive - Marketing Cloud"
+    },
+    "Salesforce:/job/Italy---Milan/Prime-Account-Executive---Data-Foundation_JR370541": {
+        "title": "Prime Account Executive - Data Foundation"
+    },
+    "Salesforce:/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681": {
+        "title": "Software Engineer: Customer Centric Engineering"
+    },
+    "Salesforce:/job/New-York---New-York/Consumption-Lead--Data-Cloud--Marketing-Cloud-_JR264438-1": {
+        "title": "Consumption Account Manager, Data 360 & Agentforce"
+    },
+    "Salesforce:/job/Canada---Toronto/Partner-Marketing-Senior-Manager_JR370001": {
+        "title": "Partner Marketing Senior Manager"
+    },
+    "Salesforce:/job/California---San-Francisco/Lead-Partner-Solution-Engineer_JR369130": {
+        "title": "Lead Partner Solution Engineer"
+    },
+    "Salesforce:/job/United-Kingdom---London/Specialist-Solution-Engineer-8_JR370444": {
+        "title": "Specialist Solution Engineer 8"
+    },
+    "Salesforce:/job/New-York---New-York/Enterprise-Account-Executive---Apromore---Regrello_JR370514": {
+        "title": "Enterprise Account Executive - Apromore & Regrello"
+    },
+    "Salesforce:/job/Colombia---Medellin/Named-Account-Executive_JR370105": {
+        "title": "Named Account Executive"
+    },
+    "Salesforce:/job/United-Kingdom---London/Success-Architect_JR367986": {
+        "title": "Success Architect"
+    },
+    "Salesforce:/job/Illinois---Chicago/Applied-AI-Architect--Lead-Principal----Consumer-Business-Services_JR370016": {
+        "title": "Applied AI Architect (Lead/Principal) - Consumer Business Services"
+    },
+    "Salesforce:/job/California---San-Francisco/Director--Enterprise-Data-Platform-Reliability_JR368832": {
+        "title": "Director, Enterprise Data Platform Reliability"
+    },
+    "Salesforce:/job/Ireland---Dublin/Success-Architect_JR367969": {
+        "title": "Success Architect"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Sr-Analyst--Learning-Experience-Design_JR370143": {
+        "title": "Sr Analyst, Learning Experience Design"
+    },
+    "Salesforce:/job/Texas---Austin/Product-Owner--Employee-Success_JR370421": {
+        "title": "Product Owner, Employee Success"
+    },
+    "Salesforce:/job/California---San-Francisco/Lead-Software-Engineer---Platform-Services_JR370059-1": {
+        "title": "Lead Software Engineer - Platform Services"
+    },
+    "Salesforce:/job/Ireland---Dublin/Senior-Executive-Assistant--Employee-Success--EMEA-_JR370379": {
+        "title": "Senior Executive Assistant, Employee Success (EMEA)"
+    },
+    "Salesforce:/job/California---San-Francisco/Counsel--Marketing-Legal_JR368928": {
+        "title": "Counsel, Marketing Legal"
+    },
+    "Salesforce:/job/California---San-Francisco/Senior-Corporate-Counsel_JR369572": {
+        "title": "Senior Corporate Counsel"
+    },
+    "Salesforce:/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821": {
+        "title": "Salesforce Senior Demo Specialist | Industry + Emerging Solutions"
+    },
+    "Salesforce:/job/Argentina---Buenos-Aires/Software-Engineering---Industry---Emerging-Solutions_JR369844": {
+        "title": "Salesforce Demo Specialist | Industry + Emerging Solutions"
+    },
+    "Salesforce:/job/United-Kingdom---London/Sales-Strategy-Manager--Data-Foundation---French-or-German-speaking_JR369612": {
+        "title": "Sales Strategy Manager, Data Foundation - French or German speaking"
+    },
+    "Salesforce:/job/United-Kingdom---London/Client-Solution-Engineer--Data-Foundation_JR370103": {
+        "title": "Client Solution Engineer, Data Foundation"
+    },
+    "Salesforce:/job/Norway---Oslo/Prime-Named-Account-Executive---Analytics---Oslo_JR369714": {
+        "title": "Prime Named Account Executive - Analytics - Oslo"
+    },
+    "Salesforce:/job/Germany---Munich/Account-Executive---Service-Cloud_JR370124": {
+        "title": "Account Executive - Service Cloud"
+    },
+    "Salesforce:/job/United-Kingdom---London/Cloud-Account-Executive---Enterprise_JR370051": {
+        "title": "Cloud Account Executive - Enterprise"
+    },
+    "Salesforce:/job/Japan---Tokyo/Account-Executive--Data-Cloud--EBU-_JR343330-1": {
+        "title": "Account Executive, Data Cloud (EBU)"
+    },
+    "Salesforce:/job/Germany---Munich/Lead--Solution-Engineer---Retail---Consumer-Goods-Industry_JR369724": {
+        "title": "Lead, Solution Engineer - Retail & Consumer Goods Industry"
+    },
+    "Salesforce:/job/Taiwan---Remote/Customer-Success-Manager--Senior-Manager_JR369057-1": {
+        "title": "Customer Success Manager (Taiwan base)"
+    },
+    "Salesforce:/job/Australia---Sydney/Senior-Customer-Success-Manager---Hong-Kong--Macao--and-Mainland-China_JR369052-1": {
+        "title": "Senior Customer Success Manager - Hong Kong, Macao, and Mainland China"
+    },
+    "Salesforce:/job/Virginia---Mclean/Senior-Program-Lead--Global-Security-Policy---Partnership_JR368576": {
+        "title": "Senior Program Lead, Global Security Policy & Partnership"
+    },
+    "Salesforce:/job/Virginia---Mclean/Principal-Security-Content-Strategist_JR368573": {
+        "title": "Principal Security Content Strategist"
+    },
+    "Salesforce:/job/Chile---Santiago/Prime-Named-Account-Executive-9_JR367797": {
+        "title": "Prime Named Account Executive 9"
+    },
+    "Salesforce:/job/Singapore---Singapore/Deployment-Strategist_JR369574": {
+        "title": "Deployment Strategist"
+    },
+    "Salesforce:/job/Canada---Montreal-Metro---Remote/Enterprise-Account-Executive--Data-360_JR370420": {
+        "title": "Enterprise Account Executive, Data 360 (FRENCH SPEAKING)"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Prime-Named-Account-Executive_JR370174": {
+        "title": "Prime Named Account Executive"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Customer-Success-Manager_JR368717": {
+        "title": "Customer Success Manager"
+    },
+    "Salesforce:/job/New-York---New-York-City-Metro---Remote/Distinguished--Strategic-SE_JR369369": {
+        "title": "Distinguished, Strategic SE"
+    },
+    "Salesforce:/job/California---San-Francisco/Event-Program-Manager_JR369643": {
+        "title": "Events Creative Program Manager/Producer"
+    },
+    "Salesforce:/job/California---San-Francisco/Director--Partner-Incentives-Strategy---Operations_JR369892-1": {
+        "title": "Director, Partner Incentives Strategy & Operations"
+    },
+    "Salesforce:/job/California---San-Francisco/Enterprise-Account-Executive--D360_JR370414": {
+        "title": "Enterprise Account Executive, D360"
+    },
+    "Salesforce:/job/New-York---New-York/Commercial-Account-Executive--D360_JR370422": {
+        "title": "Commercial Account Executive, D360"
+    },
+    "Salesforce:/job/Washington---Seattle/Senior-Success-Guide-Analytics--Government-_JR369136": {
+        "title": "Senior Success Guide-Analytics (Government)"
+    },
+    "Salesforce:/job/Illinois---Chicago/Manager--Global-Partner-Initiatives_JR369119": {
+        "title": "Manager, Global Partner Initiatives"
+    },
+    "Salesforce:/job/Illinois---Chicago/Customer-Success-Manager--Senior-Manager---Tableau_JR367651": {
+        "title": "Customer Success Manager, Senior Manager - Tableau"
+    },
+    "Salesforce:/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1": {
+        "title": "Senior Staff Software Engineer, Android"
+    },
+    "Salesforce:/job/Italy---Milan/Senior-Account-Solution-Engineer---Cross-Industry_JR370107": {
+        "title": "Senior Account Solution Engineer \u2013 Cross-Industry"
+    },
+    "Salesforce:/job/Illinois---Chicago/Principal-Solution-Engineer--Tableau---Regulated-Industries_JR369366": {
+        "title": "Principal Solution Engineer, Tableau - Regulated Industries"
+    },
+    "Salesforce:/job/Virginia---Herndon/Senior-Incident-Responder--Global-CSIRT_JR369961": {
+        "title": "Senior Incident Responder, Global CSIRT"
+    },
+    "Salesforce:/job/United-Kingdom---London/Success-Architect---Sales-Cloud--French-speaking-_JR370364": {
+        "title": "Success Architect - Sales Cloud (French speaking)"
+    },
+    "Salesforce:/job/Illinois---Chicago/Productivity-Senior-Manager_JR367506-1": {
+        "title": "Productivity Senior Manager"
+    },
+    "Salesforce:/job/California---San-Francisco/Productivity-Manager_JR367505": {
+        "title": "Productivity Manager"
+    },
+    "Salesforce:/job/Illinois---Chicago/Account-Solution-Engineer---Higher-Education_JR369757": {
+        "title": "Account Solution Engineer - Higher Education"
+    },
+    "Salesforce:/job/Colorado---Denver/Account-Solution-Engineer---Higher-Education_JR369851": {
+        "title": "Account Solution Engineer - Higher Education"
+    },
+    "Salesforce:/job/Ireland---Dublin/Success-Architect---B2C-Commerce--French-Speaking_JR369721": {
+        "title": "Success Architect - B2C Commerce, French Speaking"
+    },
+    "Salesforce:/job/Ireland---Dublin/Lead-Salesforce-Instructor---Tableau-and-Marketing-Cloud_JR366732": {
+        "title": "Lead Salesforce Instructor | Tableau and Marketing Cloud"
+    },
+    "Salesforce:/job/Ireland---Dublin/Manager--Sales-Development_JR369976": {
+        "title": "Manager, Sales Development - German-speaker"
+    },
+    "Salesforce:/job/Italy---Milan/Account-Executive---Life-Sciences--Italy-_JR370362": {
+        "title": "Account Executive - Life Sciences (Italy)"
+    },
+    "Salesforce:/job/Germany---Dusseldorf/Account-Executive--Data-360_JR369925": {
+        "title": "Account Executive, Data 360"
+    },
+    "Salesforce:/job/India---Mumbai/Distinguished--Enterprise-Architect_JR369875": {
+        "title": "Distinguished, Enterprise Architect"
+    },
+    "Salesforce:/job/Ireland---Dublin/Enterprise-Account-Executive---Data---Integration--MuleSoft---Informatica-_JR370358": {
+        "title": "Enterprise Account Executive \u2013 Data & Integration (MuleSoft & Informatica)"
+    },
+    "Salesforce:/job/Italy---Milan/Sr-Account-Solution-Engineer_JR369794": {
+        "title": "Sr Account Solution Engineer"
+    },
+    "Salesforce:/job/Philippines---Metro-Manila/Cloud-Account-Executive_JR370361": {
+        "title": "Cloud Account Executive"
+    },
+    "Salesforce:/job/Korea-Republic-of---Seoul/Customer-Success-Manager_JR369591": {
+        "title": "Customer Success Manager"
+    },
+    "Salesforce:/job/California---San-Francisco/Software-Engineering-PMTS_JR368557": {
+        "title": "Principal Software Security Engineer, (Identity and Authentication)"
+    },
+    "Salesforce:/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339": {
+        "title": "Named Account Executive - Public Sector"
+    },
+    "Salesforce:/job/Japan---Tokyo/Engagement-Manager--Financial-Services_JR370061-1": {
+        "title": "Engagement Manager, Financial Services (Multiple Levels)"
+    },
+    "Salesforce:/job/New-York---Remote/Principal--Specialist-SE_JR368676-1": {
+        "title": "Principal, Specialist SE"
+    },
+    "Salesforce:/job/California---San-Francisco/Director--Product-Management---Hunter_JR369824": {
+        "title": "Director, Product Management - Hunter"
+    },
+    "Salesforce:/job/California---San-Francisco/Manager--Office-of-the-CISO_JR369419": {
+        "title": "Manager, Office of the CISO"
+    },
+    "Salesforce:/job/California---San-Francisco/Software-Engineering-PMTS_JR369978": {
+        "title": "Software Engineering PMTS"
+    },
+    "Salesforce:/job/Illinois---Chicago/Senior-Technical-Architect---Voice---Contact-Center_JR369619": {
+        "title": "Senior Technical Architect - Voice - Contact Center"
+    },
+    "Salesforce:/job/California---San-Francisco/Applied-AI-Architect---Consumer-Business-Services_JR369157": {
+        "title": "Applied AI Architect - Consumer Business Services"
+    },
+    "Salesforce:/job/New-York---New-York/Account-Director--United-Nations_JR369241": {
+        "title": "Account Director, United Nations"
+    },
+    "Salesforce:/job/Illinois---Chicago/Agentic-Change---Communications-Coordinator_JR369199-1": {
+        "title": "Agentic Change & Communications Coordinator"
+    },
+    "Salesforce:/job/Virginia---Mclean/ECS-Account-Executive---Federal-Civilian_JR368624": {
+        "title": "ECS Account Executive - Federal Civilian"
+    },
+    "Salesforce:/job/Virginia---Mclean/Network-Engineer_JR366826": {
+        "title": "Network Engineer"
+    },
+    "Salesforce:/job/California---San-Francisco/AI-Governance-and-Assurance-Senior-Lead_JR368587-1": {
+        "title": "AI Governance and Assurance Senior Lead"
+    },
+    "Salesforce:/job/India---Hyderabad/Director--Enterprise-Data-Platform-Reliability--Triage-and-Sev-0-1-_JR368837": {
+        "title": "Director, Enterprise Data Platform Reliability (Triage and Sev 0/1)"
+    },
+    "Salesforce:/job/California---San-Francisco/Director--Product-Marketing--Field-Service-Portfolio-_JR368454": {
+        "title": "Product Marketing Director"
+    },
+    "Salesforce:/job/California---San-Francisco/SVP---Chief-Operating-Officer--Missionforce_JR370070": {
+        "title": "SVP & Chief Operating Officer, Missionforce"
+    },
+    "Salesforce:/job/California---San-Francisco/Lead-Software-Engineer--AI-Labs--Product-and-Customer-Facing----Cleared_JR369159": {
+        "title": "Lead Software Engineer, AI Labs (Product and Customer Facing) - Cleared"
+    },
+    "Salesforce:/job/Italy---Milan/Lead-Forward-Deployed-Engineer--Italian-Speaking_JR370101": {
+        "title": "Lead Forward Deployed Engineer, Italian Speaking"
+    },
+    "Salesforce:/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576": {
+        "title": "Product Management Director (Employee Service)"
+    },
+    "Salesforce:/job/California---San-Francisco-Metro---Remote/Evaluations-Manager_JR370073": {
+        "title": "Evaluations Manager"
+    },
+    "Salesforce:/job/Washington---Bellevue/Senior-FinOps-Practitioner_JR369776": {
+        "title": "Senior FinOps Practitioner"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Customer-Success-Manager-Tableau---Portuguese-Speaker_JR367672": {
+        "title": "Customer Success Manager Tableau - Portuguese Speaker"
+    },
+    "Salesforce:/job/United-Kingdom---London/Senior-Solution-Architect_JR368515": {
+        "title": "Senior Solution Architect"
+    },
+    "Salesforce:/job/India---Mumbai/Senior-Technical-Architect---Agentforce-Data-360_JR369235": {
+        "title": "(Senior) Technical Architect - Salesforce Agentforce & Data 360"
+    },
+    "Salesforce:/job/Ireland---Dublin/Director--Indirect-Tax_JR368868": {
+        "title": "Director, Indirect Tax"
+    },
+    "Salesforce:/job/Denmark---Copenhagen/Cloud-Account-Executive---Revenue-Cloud---Denmark_JR369729": {
+        "title": "Cloud Account Executive \u2013 Revenue Cloud | Denmark"
+    },
+    "Salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076": {
+        "title": "Senior Technical Consultant \u2013 Salesforce Revenue Cloud | CPQ Experience Mandatory"
+    },
+    "Salesforce:/job/Japan---Tokyo/Account-Executive--Agentforce-Marketing_JR359300": {
+        "title": "Account Executive, Agentforce Marketing"
+    },
+    "Salesforce:/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514": {
+        "title": "Sales Compensation Associate Analyst"
+    },
+    "Salesforce:/job/Singapore---Singapore/Customer-Success-Manager--Senior-Manager_JR369468-1": {
+        "title": "Customer Success Manager, Senior Manager"
+    },
+    "Salesforce:/job/California---San-Francisco/Senior-Research-Operations-Lead_JR368405-1": {
+        "title": "Senior Research Operations Lead"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Sr-Executive-Assistant_JR363037": {
+        "title": "Sr. Executive Assistant"
+    },
+    "Salesforce:/job/California---San-Francisco/Business-Development-Rep_JR365804": {
+        "title": "Business Development Representative"
+    },
+    "Salesforce:/job/Canada---Toronto/Manager--Global-Incentive-Compensation---Revenue-Planning-Innovation_JR369629-1": {
+        "title": "Manager, Global Incentive Compensation & Revenue Planning Innovation"
+    },
+    "Salesforce:/job/New-York---New-York/Named-Account-Executive--State-Government--NY-_JR369335": {
+        "title": "Named Account Executive, State Government (New York City Government)"
+    },
+    "Salesforce:/job/New-York---New-York/Consumption-Account-Manager--Data-360---Agentforce_JR369051-1": {
+        "title": "Consumption Account Manager, Data 360 & Agentforce"
+    },
+    "Salesforce:/job/Virginia---Mclean/Mulesoft-Account-Executive--SLG_JR361782": {
+        "title": "Mulesoft Account Executive, SLG"
+    },
+    "Salesforce:/job/Canada---Toronto/Director--Competitive-Intelligence_JR367342": {
+        "title": "Director, Competitive Intelligence"
+    },
+    "Salesforce:/job/Brazil---Sao-Paulo/Principal-Solution-Engineer_JR369706": {
+        "title": "Principal Solution Engineer"
+    },
+    "Salesforce:/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528": {
+        "title": "Software Engineering MTS- Public Cloud"
+    },
+    "Salesforce:/job/California---San-Francisco/Chief-Procurement-Officer_JR368947": {
+        "title": "Chief Procurement Officer"
+    },
+    "Salesforce:/job/Brazil---Remote/Customer-Success-Manager---Digital--BRASILIA_JR368900": {
+        "title": "Customer Success Manager - Digital- BRASILIA"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Director--Delivery-Management_JR369946": {
+        "title": "Director, Delivery Management"
+    },
+    "Salesforce:/job/Finland---Espoo/Deployment-Strategist----Finland_JR369942": {
+        "title": "Deployment Strategist  - Finland"
+    },
+    "Salesforce:/job/Italy---Milan/Lead-Account-Solution-Engineer---Telco-Media_JR369666": {
+        "title": "Lead Account Solution Engineer - Telco&Media"
+    },
+    "Salesforce:/job/Denmark---Copenhagen/Deployment-Strategist----Denmark_JR369945": {
+        "title": "Deployment Strategist  - Denmark"
+    },
+    "Salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Health-Cloud---Healthcare-Domain-Experience-Mandatory_JR369943-1": {
+        "title": "Senior Technical Consultant \u2013 Salesforce Health Cloud | Healthcare Domain Experience Mandatory"
+    },
+    "Salesforce:/job/Ireland---Dublin/Sales-Compensation-Associate_JR369471": {
+        "title": "Sales Compensation Analyst"
+    },
+    "Salesforce:/job/India---Gurgaon/Salesforce-Solution-Architect--Lifesciences-Health-Real-Estate-Domain-_JR369759": {
+        "title": "Salesforce Solution Architect (Lifesciences/Health/Real Estate Domain)"
+    },
+    "Salesforce:/job/Illinois---Chicago/REWS-Tech-Workplace-Manager_JR368713": {
+        "title": "REWS Tech Workplace Manager"
+    },
+    "Salesforce:/job/Poland---Krakow/Corporate-Counsel_JR368978": {
+        "title": "Corporate Counsel"
+    },
+    "Salesforce:/job/South-Africa---Johannesburg/New-Markets-Account-Executive--FSI-_JR369648": {
+        "title": "New Markets Account Executive (FSI)"
+    },
+    "Salesforce:/job/Germany---Munich/Account-Executive---Commercial-Business-Germany_JR369796": {
+        "title": "Account Executive - Commercial Business Germany"
+    },
+    "Salesforce:/job/United-Kingdom---London/Digital-Partner-Account-Manager-International_JR369149": {
+        "title": "Digital Partner Account Manager International"
+    },
+    "Salesforce:/job/India---Mumbai/Solution-Architect--Salesforce-Exp-Mandatory-_JR369586": {
+        "title": "Solution Architect (Salesforce Exp. Mandatory)"
+    },
+    "Salesforce:/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369901": {
+        "title": "Agentforce Technical Architect( Salesforce exp is a must)"
+    },
+    "Salesforce:/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369900": {
+        "title": "Agentforce Technical Architect( Salesforce exp is a must)"
+    },
+    "Salesforce:/job/India---Mumbai/Salesforce-Technical-Architect_JR369891": {
+        "title": "Salesforce Technical Architect"
+    },
+    "Salesforce:/job/Japan---Tokyo/Senior-Engagement-Manager-BTC-_JR345403": {
+        "title": "Engagement Manager\uff08BTC\uff09"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Business-Development-Rep_JR368818": {
+        "title": "Business Development Rep"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Business-Development-Rep_JR368513": {
+        "title": "Business Development Rep"
+    },
+    "Salesforce:/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1": {
+        "title": "Summer 2027 Intern - Product Solutions & Strategy: Financial Services"
+    },
+    "Salesforce:/job/Virginia---Washington-DC-Metro---Remote/Principal--Specialist-SE_JR367731": {
+        "title": "Specialist Solution Engineer"
+    },
+    "Salesforce:/job/California---San-Francisco/Senior-Product-Manager--AgentExchange-Buyer-Experience_JR369385": {
+        "title": "Senior Product Manager, AgentExchange Buyer Experience"
+    },
+    "Salesforce:/job/New-York---New-York/Lead-Product-Designer_JR368719-1": {
+        "title": "Lead Product Designer"
+    },
+    "Salesforce:/job/California---San-Francisco/Infrastructure-Service-Mesh-Principal--Software-Engineer_JR368846": {
+        "title": "Principal Software Engineer, Infrastructure & Service Mesh"
+    },
+    "Salesforce:/job/Illinois---Chicago/Sr-Manager-Technology-Risk-and-Controls_JR368658": {
+        "title": "Sr. Manager Technology Risk and Controls"
+    },
+    "Salesforce:/job/California---San-Francisco/Applied-AI-Architect--Customer-Enablement---Strategic-Operations_JR369146": {
+        "title": "Applied AI Architect, Customer Enablement & Strategic Operations"
+    },
+    "Salesforce:/job/Texas---Dallas/Product-Manager--Recruiting-Technology_JR366171": {
+        "title": "Product Manager, Recruiting Technology"
+    },
+    "Salesforce:/job/United-Kingdom---London/Strategic-Account-Executive--Public-Sector---Territory-Lead---DESNZ-DBST_JR369732-1": {
+        "title": "Strategic Account Executive, Public Sector | Territory Lead - DESNZ/DBST"
+    },
+    "Salesforce:/job/California---San-Francisco/Portfolio-Development-Senior-Manager--Salesforce-Ventures_JR369370": {
+        "title": "Portfolio Development Senior Manager, Salesforce Ventures"
+    },
+    "Salesforce:/job/Georgia---Atlanta/Technical-Architect---Informatica-MDM_JR345876": {
+        "title": "Technical Architect - Informatica MDM"
+    },
+    "Salesforce:/job/California---San-Francisco/Slack-Solution-Engineer---Consumer-Business-Services_JR369384": {
+        "title": "Slack Solution Engineer - Consumer Business Services"
+    },
+    "Salesforce:/job/California---San-Francisco/Applied-Learning--Labs---Delivery_JR367963-1": {
+        "title": "Applied Learning, Labs & Delivery"
+    },
+    "Salesforce:/job/Virginia---Mclean/Product-Release-Marketing-Manager_JR363905": {
+        "title": "Manager/Sr. Manager - Product Marketing, Missionforce (Public Sector)"
+    },
+    "Salesforce:/job/Ireland---Dublin/Senior-SMB-Account-Executive---Core-Platform---Central-Market_JR369803-3": {
+        "title": "Senior SMB Account Executive - Core Platform - Central Market"
+    },
+    "Salesforce:/job/Virginia---Mclean/Vertical-Marketing-Lead--Missionforce--National-Security---Public-Sector-_JR368918-1": {
+        "title": "Vertical Marketing Lead, Missionforce (National Security & Public Sector)"
+    },
+    "Salesforce:/job/Ireland---Dublin/Senior-Success-Guide---Spanish-speaker_JR368616-1": {
+        "title": "Senior Success Guide"
+    },
+    "Salesforce:/job/Germany---Munich/Account-Executive---New-Business-Mid-Market-Sales_JR369795": {
+        "title": "Account Executive - New Business Mid-Market Sales"
+    },
+    "Salesforce:/job/Argentina---Buenos-Aires/Order-Management-Specialist_JR369754": {
+        "title": "Order Management Specialist"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Sr-Field-Marketing-Analyst--Mexico_JR369248": {
+        "title": "Sr Field Marketing Analyst, Mexico"
+    },
+    "Salesforce:/job/Italy---Rome/Lead-Deployment-Strategist--Italian-Speaking_JR369789": {
+        "title": "Lead Deployment Strategist, Italian Speaking"
+    },
+    "Salesforce:/job/Ireland---Dublin/Business-Development-Representative-French-Market---French-Speaker_JR369787": {
+        "title": "Business Development Representative French Market - French Speaker"
+    },
+    "Salesforce:/job/Finland---Espoo/Senior-Forward-Deployed-Engineer---Finland_JR369753": {
+        "title": "Senior Forward Deployed Engineer - Finland"
+    },
+    "Salesforce:/job/United-Kingdom---London/Principal-AI-Architect_JR369745": {
+        "title": "Principal AI Architect"
+    },
+    "Salesforce:/job/India---Hyderabad/Senior-Technical-Architect---Revenue-Cloud---Loyalty-Management---Consumer-Goods_JR367821": {
+        "title": "Senior Technical Architect - Revenue Cloud / Loyalty Management / Consumer Goods"
+    },
+    "Salesforce:/job/Singapore---Singapore/Cloud-Account-Executive----Public-Sector_JR368522": {
+        "title": "Cloud Account Executive (Marketing Cloud, Agentforce & Data 360) -  Public Sector"
+    },
+    "Salesforce:/job/Japan---Tokyo---Remote/Salesforce-Architect--Technical-Architect-_JR336722": {
+        "title": "Salesforce Architect (Technical Architect)"
+    },
+    "Salesforce:/job/California---San-Francisco/Senior-Technical-Support-Engineer_JR362333": {
+        "title": "Senior Technical Support Engineer"
+    },
+    "Salesforce:/job/Singapore---Singapore/Customer-Success-Manager--Malaysia_JR369227": {
+        "title": "Customer Success Manager, Malaysia"
+    },
+    "Salesforce:/job/Singapore---Singapore/COMMISSION---Customer-Success-Manager_JR369226": {
+        "title": "Customer Success Manager"
+    },
+    "Salesforce:/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1": {
+        "title": "Software Engineering PMTS (NodeJs, Javascript, Distributed Systems)"
+    },
+    "Salesforce:/job/India---Mumbai/Cloud-Account-Executive---Marketing-cloud--BFSI_JR369762": {
+        "title": "Cloud Account Executive - Marketing cloud, BFSI"
+    },
+    "Salesforce:/job/New-Zealand---Auckland/Territory-Account-Executive_JR369403": {
+        "title": "Territory Account Executive"
+    },
+    "Salesforce:/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704": {
+        "title": "Senior Technical Architect (Salesforce Revenue/Media/Communication Clouds)"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Creative-Operations-Specialist--Web--for-Slack_JR369522": {
+        "title": "Creative Operations Specialist (Web) for Slack"
+    },
+    "Salesforce:/job/Portugal---Lisbon/Principal-Forward-Deployed-Engineer_JR369751-1": {
+        "title": "Principal Forward Deployed Engineer"
+    },
+    "Salesforce:/job/United-Kingdom---London/Corporate-Counsel_JR369430-1": {
+        "title": "Corporate Counsel"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Named-Account-Executive---Public-Sector_JR366780": {
+        "title": "Named Account Executive - Public Sector"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Creative-Operations-Specialist--Product-Launches--for-Slack_JR369520": {
+        "title": "Creative Operations Specialist (Product Launches) for Slack"
+    },
+    "Salesforce:/job/Brazil---Remote/Technical-AND-Solution-Architect--All-levels--Telco_JR369750": {
+        "title": "Technical AND Solution Architect- All levels- Telco"
+    },
+    "Salesforce:/job/United-Kingdom---London/Senior-Manager---Sales-Strategy-UK-I_JR369134": {
+        "title": "Senior Manager - Sales Strategy UK&I"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Digital-Campaigns-Manager_JR369564": {
+        "title": "Digital Campaigns Manager"
+    },
+    "Salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect_JR369742": {
+        "title": "Salesforce Technical Architect"
+    },
+    "Salesforce:/job/Colombia---Bogota/Territory-Account-Executive_JR369566": {
+        "title": "Territory Account Executive"
+    },
+    "Salesforce:/job/India---Bangalore/Technical-Consultant_JR369736": {
+        "title": "Technical Consultant"
+    },
+    "Salesforce:/job/Italy---Milan/Lead-Forward-Deployed-Engineer_JR369730": {
+        "title": "Lead Forward Deployed Engineer"
+    },
+    "Salesforce:/job/Italy---Milan/Account-Executive---Regrello_JR369106": {
+        "title": "Account Executive - Regrello"
+    },
+    "Salesforce:/job/Spain---Madrid/Cloud-Account-Executive---Analytics_JR369604": {
+        "title": "Cloud Account Executive - Analytics"
+    },
+    "Salesforce:/job/Japan---Tokyo/Customer-Success-Manager-Senior-Manager--BtoC-_JR369715": {
+        "title": "Customer Success Manager/Senior Manager (BtoC)"
+    },
+    "Salesforce:/job/New-Zealand---Auckland/Account-Executive---Data---Analytics_JR369713": {
+        "title": "Account Executive - Data & Analytics"
+    },
+    "Salesforce:/job/Morocco---Casablanca/Solution-Architect_JR361395": {
+        "title": "Solution Architect"
+    },
+    "Salesforce:/job/Austria---Vienna/Forward-Deployed-Engineer_JR369314": {
+        "title": "Forward Deployed Engineer"
+    },
+    "Salesforce:/job/Belgium---Brussels/Specialist-Account-Executive---Data360_JR367862": {
+        "title": "Specialist Account Executive - Data360"
+    },
+    "Salesforce:/job/Peru---Remote/Customer-Success-Manager_JR368812": {
+        "title": "Customer Success Manager"
+    },
+    "Salesforce:/job/Argentina---Remote/Solution-Engineer---Data-Foundation--AI-Specialist-_JR369676-1": {
+        "title": "Solution Engineer \u2013 Data Foundation (AI Specialist)"
+    },
+    "Salesforce:/job/Spain---Barcelona/Account-Executive---Public-Sector_JR369601": {
+        "title": "Account Executive - Public Sector"
+    },
+    "Salesforce:/job/Ireland---Dublin/Sales-Development-Representative---Hebrew-Market_JR369457-1": {
+        "title": "Sales Development Representative - Hebrew Market"
+    },
+    "Salesforce:/job/United-Kingdom---London/Enterprise-Account-Executive---Data-360_JR369598": {
+        "title": "Enterprise Account Executive - Data 360"
+    },
+    "Salesforce:/job/Netherlands---Amsterdam/Principal-AI-Architect_JR369344": {
+        "title": "Principal AI Architect"
+    },
+    "Salesforce:/job/Singapore---Singapore/Digital-Account-Executive---ESMB--Singapore_JR369410": {
+        "title": "Digital Account Executive - ESMB, Singapore"
+    },
+    "Salesforce:/job/Korea-Republic-of---Seoul/Lead-Forward-Deployed-Engineer_JR365544-1": {
+        "title": "Forward Deployed Engineer (Multiple Levels)"
+    },
+    "Salesforce:/job/Illinois---Chicago/Product-Marketing-Sr-Lead_JR369148": {
+        "title": "Product Marketing Sr. Lead"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Named-Account-Executive_JR367929": {
+        "title": "Named Account Executive"
+    },
+    "Salesforce:/job/Australia---Melbourne/Enterprise-Account-Executive---Utilities_JR369635": {
+        "title": "Enterprise Account Executive - Utilities"
+    },
+    "Salesforce:/job/California---Remote/Product-Management-Senior-Director_JR369575": {
+        "title": "Product Management Senior Director"
+    },
+    "Salesforce:/job/Washington---Seattle/Director--Technical-Product-Marketing_JR369374": {
+        "title": "Director, Technical Product Marketing"
+    },
+    "Salesforce:/job/Virginia---Mclean/Named-Account-Executive--Federal-Civilian_JR361795-1": {
+        "title": "Named Account Executive, Federal Civilian"
+    },
+    "Salesforce:/job/Virginia---Mclean/Named-Account-Executive--Federal-Civilian--VA-_JR361793": {
+        "title": "Named Account Executive, Federal Civilian (VA)"
+    },
+    "Salesforce:/job/Washington---Seattle/Event-Marketing-Communications-Manager_JR369363": {
+        "title": "Event Marketing Communications Manager"
+    },
+    "Salesforce:/job/France---Paris/Marketing-Intern---February-2027_JR369613-1": {
+        "title": "Marketing Intern - February 2027"
+    },
+    "Salesforce:/job/Illinois---Chicago/Product-Builder_JR368867": {
+        "title": "Product Builder"
+    },
+    "Salesforce:/job/California---Remote/Qualified-Commercial-Account-Executive_JR369615": {
+        "title": "Qualified Commercial Account Executive"
+    },
+    "Salesforce:/job/Argentina---Buenos-Aires/Lead--Specialist-SE_JR369143": {
+        "title": "Lead, Specialist SE"
+    },
+    "Salesforce:/job/California---San-Francisco/Global-Customer-Marketing-Account-Owner-Lead_JR369392": {
+        "title": "Global Customer Marketing Account Owner Lead"
+    },
+    "Salesforce:/job/United-Kingdom---London/Consumption-Value-Senior-Manager--AI---API-Solutions_JR369240": {
+        "title": "Consumption Value Senior Manager, AI & API Solutions"
+    },
+    "Salesforce:/job/Ireland---Dublin/Senior-Success-Guide---Portuguese-or-German-Speaker_JR368614": {
+        "title": "Senior Success Guide - Portuguese or German Speaker"
+    },
+    "Salesforce:/job/United-Kingdom---London/Specialist-Solution-Engineer---Field-Service---Service-Cloud_JR369122": {
+        "title": "Specialist Solution Engineer - Field Service & Service Cloud"
+    },
+    "Salesforce:/job/Georgia---Atlanta/Principal-Architect-Evangelist_JR367226": {
+        "title": "Principal Architect Evangelist"
+    },
+    "Salesforce:/job/United-Arab-Emirates---Dubai/General-Business-Account-Executive-Arabic-speaking_JR367599": {
+        "title": "General Business Account Executive-Egypt"
+    },
+    "Salesforce:/job/Italy---Rome/Strategic-Account-Executive-Public-Sector_JR368112-1": {
+        "title": "Strategic Account Executive Public Sector"
+    },
+    "Salesforce:/job/Taiwan---Remote/Salesforce---Salesforce-Architect-_JR362421": {
+        "title": "Salesforce \u67b6\u69cb\u5e2b (Salesforce Architect)"
+    },
+    "Salesforce:/job/Germany---Berlin/Specialist-Solution-Engineer_JR360423-1": {
+        "title": "Specialist Solution Engineer"
+    },
+    "Salesforce:/job/India---Bangalore/Sr-Manager--AI-Builder_JR369425": {
+        "title": "Sr. Manager, AI Builder"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Counsel_JR369501-1": {
+        "title": "Paralegal"
+    },
+    "Salesforce:/job/India---Mumbai/Agentforce-and-Data360-Consumption-Lead_JR367548": {
+        "title": "Agentforce and Data360 Consumption Lead"
+    },
+    "Salesforce:/job/Philippines---Metro-Manila/New-Markets-Account-Executive_JR369607": {
+        "title": "New Markets Account Executive"
+    },
+    "Salesforce:/job/Japan---Tokyo/Operations-Manager_JR368726": {
+        "title": "Operations Manager"
+    },
+    "Salesforce:/job/Australia---Sydney/Agentforce-Account-Executive_JR369581-1": {
+        "title": "Agentforce & Data 360 Account Executive"
+    },
+    "Salesforce:/job/India---Hyderabad/Internal-Recruiter--Contract-_JR369510": {
+        "title": "Internal Recruiter (Contract)"
+    },
+    "Salesforce:/job/Australia---Melbourne/Strategic-Account-Growth-Leader_JR369413": {
+        "title": "Strategic Account Growth Leader"
+    },
+    "Salesforce:/job/Australia---Perth/Public-Sector-Account-Executive---Western-Australia_JR369579": {
+        "title": "Public Sector Account Executive - Western Australia"
+    },
+    "Salesforce:/job/New-Zealand---Auckland/Account-Executive_JR368741": {
+        "title": "Marketing Cloud Account Executive"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Named-Account-Executive--Federal-Civilian--Dept-of-Energy-_JR365607": {
+        "title": "Named Account Executive, Federal Civilian (Dept of Energy)"
+    },
+    "Salesforce:/job/Virginia---Mclean/Digital-Strategist---Content-Marketer---Missionforce_JR369567": {
+        "title": "Digital Strategist / Content Marketer - Missionforce"
+    },
+    "Salesforce:/job/Illinois---Chicago/Senior-Manager--Sales-Recruiting_JR369466": {
+        "title": "Senior Manager, Sales Recruiting"
+    },
+    "Salesforce:/job/California---San-Francisco/Strategic-Events-Manager--Third-Party-Events_JR369559": {
+        "title": "Strategic Events Manager, Third Party Events"
+    },
+    "Salesforce:/job/California---San-Francisco/Manager--Event-Experience-Design_JR368497": {
+        "title": "Manager, Event Strategy & Experience Design"
+    },
+    "Salesforce:/job/Georgia---Atlanta/Manager--Financial-Planning---Analysis---Product_JR369519": {
+        "title": "Manager, Financial Planning & Analysis - Product"
+    },
+    "Salesforce:/job/Colombia---Bogota/Lead-Solution-Engineer_JR368905": {
+        "title": "Lead Solution Engineer"
+    },
+    "Salesforce:/job/Washington---Seattle/Director--Product-Marketing--Headless---Builder-Services_JR369359-1": {
+        "title": "Director, Product Marketing, Headless & Builder Services"
+    },
+    "Salesforce:/job/Chile---Santiago/Customer-Success-Manager_JR368811": {
+        "title": "Customer Success Manager"
+    },
+    "Salesforce:/job/Washington---Seattle/Manager--Technical-Community-Growth--MuleSoft---Agent-Fabric_JR368860": {
+        "title": "Manager, Technical Community Growth, MuleSoft & Agent Fabric"
+    },
+    "Salesforce:/job/Brazil---Sao-Paulo/Customer-Success-Manager_JR368745": {
+        "title": "Customer Success Manager"
+    },
+    "Salesforce:/job/Colorado---Denver/Small--Medium-and-Growth-Business---Account-Executive---Denver_JR364155-1": {
+        "title": "Small, Medium and Growth Business - Account Executive - Denver"
+    },
+    "Salesforce:/job/New-York---New-York/Small--Medium-and-Growth-Business---Account-Executive---New-York-City_JR364156": {
+        "title": "Small, Medium and Growth Business - Account Executive - New York City"
+    },
+    "Salesforce:/job/Virginia---Mclean/Analyst--Compliance---Public-Sector-Contracts_JR367975-1": {
+        "title": "Analyst, Compliance - Public Sector Contracts"
+    },
+    "Salesforce:/job/Virginia---Herndon/SRE-Systems-Engineer--TS-SCI-with-Polygraph-Clearance-_JR369375-1": {
+        "title": "SRE Systems Engineer (TS/SCI with Polygraph Clearance)"
+    },
+    "Salesforce:/job/California---San-Francisco/Event-Marketing-Enablement-Manager_JR368838": {
+        "title": "Event Marketing Enablement Manager"
+    },
+    "Salesforce:/job/California---San-Francisco/Senior-Director--Head-of-Corporate-Strategic-Investments_JR368695": {
+        "title": "Senior Director, Head of Corporate Strategic Investments"
+    },
+    "Salesforce:/job/Switzerland---Zurich/Forward-Deployed-Engineer_JR349216-1": {
+        "title": "Forward Deployed Engineer"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Customer-Success-Manager---Core_JR369193": {
+        "title": "Customer Success Manager - Core"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Customer-Success-Manager---Markting-Cloud_JR368844": {
+        "title": "Customer Success Manager - Markting Cloud"
+    },
+    "Salesforce:/job/Spain---Madrid/Forward-Deployed-Engineer---Voice_JR358253": {
+        "title": "Forward Deployed Engineer - Voice"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Prime-Territory-Account-Executive_JR367537": {
+        "title": "Prime Territory Account Executive"
+    },
+    "Salesforce:/job/District-of-Columbia---Washington/Director--Federal-Government-Affairs_JR369377": {
+        "title": "Director, Federal Government Affairs"
+    },
+    "Salesforce:/job/Netherlands---Amsterdam/Senior-Software-Engineer--Agentic-AI-and-Machine-Learning-_JR369129": {
+        "title": "Senior Software Engineer (Agentic AI and Machine Learning)"
+    },
+    "Salesforce:/job/Netherlands---Amsterdam/Director--Software-Engineering_JR368916-1": {
+        "title": "Director, Software Engineering"
+    },
+    "Salesforce:/job/Denmark---Copenhagen/Sr-Account-Executive---Core-Enterprise-Sales---Copenhagen_JR369434": {
+        "title": "Sr. Account Executive - Core Enterprise Sales - Copenhagen"
+    },
+    "Salesforce:/job/United-Kingdom---London/Slack---Enterprise-Cloud-Account-Executive_JR369432": {
+        "title": "Slack - Enterprise Cloud Account Executive"
+    },
+    "Salesforce:/job/India---Gurgaon/Senior-Technical-Architect_JR366402-1": {
+        "title": "Senior Technical Architect"
+    },
+    "Salesforce:/job/Italy---Milan/Account-Executive---Energy---Utilities_JR367718": {
+        "title": "Account Executive - Energy & Utilities"
+    },
+    "Salesforce:/job/Australia---Melbourne/Enterprise-Account-Executive---Financial-Services_JR369415": {
+        "title": "Enterprise Account Executive - Financial Services"
+    },
+    "Salesforce:/job/Singapore---Singapore/Employee-Success-Process-and-Compliance-Lead_JR368050": {
+        "title": "Employee Success Process and Compliance Lead"
+    },
+    "Salesforce:/job/Japan---Tokyo/Qualified-Success-Architect_JR368158": {
+        "title": "Qualified Success Architect"
+    },
+    "Salesforce:/job/Ireland---Dublin/Software-Engineering-Apprentice_JR369230-1": {
+        "title": "Software Engineering Apprentice"
+    },
+    "Salesforce:/job/Brazil---Sao-Paulo/Agentforce-Sales-Specialist---CBU-Brazil_JR369295": {
+        "title": "Agentforce Sales Specialist - CBU Brazil"
+    },
+    "Salesforce:/job/Virginia---Mclean/Sr-Director--Architect---Availability---Resiliency_JR368443-1": {
+        "title": "Sr. Director, Architect - Availability & Resiliency"
+    },
+    "Salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect---B2B-Commerce_JR369342": {
+        "title": "Salesforce Technical Architect - B2B Commerce"
+    },
+    "Salesforce:/job/Ireland---Dublin/Customer-Success-Manager---Dutch-or-Swedish-speaker_JR368491": {
+        "title": "Customer Success Manager \u2013 Dutch or Swedish speaker"
+    },
+    "Salesforce:/job/Switzerland---Lausanne---Remote/Forward-Deployed-Engineer_JR349219-1": {
+        "title": "Forward Deployed Engineer"
+    },
+    "Salesforce:/job/Netherlands---Amsterdam/Deployment-Strategist_JR369304": {
+        "title": "Deployment Strategist"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Named-Account-Executive_JR366341": {
+        "title": "Named Account Executive"
+    },
+    "Salesforce:/job/Australia---Adelaide/Public-Sector-Account-Executive---South-Australia_JR369219": {
+        "title": "Public Sector Account Executive - South Australia"
+    },
+    "Salesforce:/job/India---Mumbai/Director--Engagement-Delivery--Salesforce---BFSI-Exp-Mandatory-_JR366419": {
+        "title": "Director, Engagement Delivery (Salesforce & BFSI Exp. Mandatory)"
+    },
+    "Salesforce:/job/Washington---Seattle/GTM-Strategy---Operations-Associate---Salesforce-Security-Practice_JR369213": {
+        "title": "GTM Strategy & Operations Associate \u2014 Salesforce Security Practice"
+    },
+    "Salesforce:/job/Colombia---Remote/Senior-Technical-Architect_JR368664-1": {
+        "title": "Senior Technical Architect"
+    },
+    "Salesforce:/job/Texas---Dallas/Software-Engineering-SMTS_JR365811": {
+        "title": "Software Engineering SMTS"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Senior-Member-Technical-Staff_JR368586": {
+        "title": "Senior Member Technical Staff"
+    },
+    "Salesforce:/job/Georgia---Atlanta/Customer-Success-Manager--Senior-Manager_JR368539": {
+        "title": "Customer Success Manager, Senior Manager"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Manager--SOX360_JR368313": {
+        "title": "Manager, SOX360"
+    },
+    "Salesforce:/job/California---San-Francisco/Executive-Communications--Senior-Manager_JR368402": {
+        "title": "Executive Communications, Senior Manager"
+    },
+    "Salesforce:/job/Illinois---Chicago/Business-Operations--Senior-Analyst_JR368398": {
+        "title": "Business Operations, Senior Analyst"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Senior-Instructor---Marketing-Cloud_JR367932-1": {
+        "title": "Senior Instructor - Marketing Cloud"
+    },
+    "Salesforce:/job/Virginia---Mclean/Summer-2027-Intern---Field-Marketing--Missionforce_JR369144-1": {
+        "title": "Summer 2027 Intern - Field Marketing, Missionforce"
+    },
+    "Salesforce:/job/Washington---Seattle/Senior-Program-Manager--M-A-Recruiting_JR368218": {
+        "title": "Senior Program Manager, M&A Recruiting"
+    },
+    "Salesforce:/job/Illinois---Chicago/Small-Business---Growth-Business---Account-Executive---Chicago_JR364152": {
+        "title": "Small Business & Growth Business - Account Executive - Chicago"
+    },
+    "Salesforce:/job/United-Kingdom---London/Named-Account-Executive_JR367761-1": {
+        "title": "Named Account Executive - Public Safety & Justice"
+    },
+    "Salesforce:/job/Ireland---Dublin/Territory-Account-Executive---French-speaking_JR351018": {
+        "title": "Territory Account Executive - French speaking"
+    },
+    "Salesforce:/job/Ireland---Dublin/Customer-Success-Manager_JR367746": {
+        "title": "Customer Success Manager - French speaking"
+    },
+    "Salesforce:/job/Ireland---Dublin/Software-Engineer---AI-Agent-Platform_JR368957": {
+        "title": "Software Engineer,  AI Agent Platform"
+    },
+    "Salesforce:/job/United-Kingdom---London/Principal-Success-Manager_JR368342": {
+        "title": "Principal Success Manager, Regulated Markets"
+    },
+    "Salesforce:/job/California---San-Francisco/Employee-Success-M-A-PMO--Senior-Director_JR368187": {
+        "title": "Employee Success M&A PMO, Senior Director"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Prime-Named-Account-Executive_JR365801": {
+        "title": "Prime Named Account Executive"
+    },
+    "Salesforce:/job/Australia---Canberra/Public-Sector-Account-Executive_JR369066-1": {
+        "title": "Public Sector Account Executive"
+    },
+    "Salesforce:/job/California---San-Francisco/User-Interface-User-Experience-Architect_JR368525-1": {
+        "title": "User Interface/User Experience Architect"
+    },
+    "Salesforce:/job/New-York---New-York/Senior-Director--Strategy---Business-Operations_JR366841": {
+        "title": "Senior Director, Strategy & Business Operations"
+    },
+    "Salesforce:/job/California---San-Francisco/Principal-Product-Designer--Mobile---Messaging_JR368547": {
+        "title": "Principal Product Designer, Mobile - Messaging"
+    },
+    "Salesforce:/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687": {
+        "title": "Software Engineer Infrastructure and Distributed Systems"
+    },
+    "Salesforce:/job/Canada---Toronto-Metro---Remote/Enterprise-Account-Executive--Tableau_JR369041-1": {
+        "title": "Enterprise Account Executive, Tableau"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Corporate-Recruiter--Contract-_JR369042": {
+        "title": "Corporate Recruiter (Contract)"
+    },
+    "Salesforce:/job/Canada---Montreal/Informatica-Cloud-Account-Executive--MDM_JR365287": {
+        "title": "Informatica Cloud Account Executive, MDM"
+    },
+    "Salesforce:/job/Washington---Bellevue/Information-Security-Associate---CSIRT_JR368490": {
+        "title": "Information Security Associate - CSIRT"
+    },
+    "Salesforce:/job/California---San-Francisco/RVP--Sales--Non-Profit_JR368580": {
+        "title": "RVP, Sales: Non-Profit"
+    },
+    "Salesforce:/job/California---San-Francisco/Experience-Design-Architect--Experience-Strategy---Studio_JR368968": {
+        "title": "Experience Design Architect, Experience Strategy & Studio"
+    },
+    "Salesforce:/job/California---San-Francisco/Director--Sales-Programs---Strategy_JR368705": {
+        "title": "Director, Sales Programs & Strategy"
+    },
+    "Salesforce:/job/California---San-Francisco/Senior-Change-Manager_JR368349": {
+        "title": "Senior Change Manager"
+    },
+    "Salesforce:/job/Virginia---Washington-DC-Metro---Remote/Solution-Consultant---Senior-Solution-Consultant---MissionForce--Cleared-_JR368954": {
+        "title": "Solution Consultant / Senior Solution Consultant - MissionForce (Cleared)"
+    },
+    "Salesforce:/job/United-Arab-Emirates---Dubai/FDE--Specialist-Builder--SWAT_JR368499": {
+        "title": "FDE/ Specialist Builder, SWAT"
+    },
+    "Salesforce:/job/Brazil---Sao-Paulo/Sales-Director_JR368896": {
+        "title": "Sales Director"
+    },
+    "Salesforce:/job/Germany---Munich/Architect--Database-Systems---Databasecom--Hyper_JR368945": {
+        "title": "Architect, Database Systems - Database.com /Hyper"
+    },
+    "Salesforce:/job/District-of-Columbia---Washington/Vice-President--Global-Public-Affairs_JR368920-1": {
+        "title": "Vice President, Global Public Affairs"
+    },
+    "Salesforce:/job/Germany---Munich/Principal-Software-Engineer---Database-Systems---Databasecom-Hyper_JR368938": {
+        "title": "Principal Software Engineer , Database Systems - Database.com/Hyper"
+    },
+    "Salesforce:/job/Germany---Munich/Lead-Software-Engineer---Database-Systems--Databasecom-Hyper_JR368927": {
+        "title": "Lead Software Engineer,  Database Systems- Database.com/Hyper"
+    },
+    "Salesforce:/job/Spain---Madrid/Solution-Engineer---Agentforce-Operations_JR363122": {
+        "title": "Solution Engineer - Agentforce Operations"
+    },
+    "Salesforce:/job/Illinois---Chicago/Lead-Solution-Engineer---Tableau--Healthcare---Life-Sciences--Strategic-Demo---Industry-Innovation-_JR367909": {
+        "title": "Lead Solution Engineer \u2013 Tableau, Healthcare & Life Sciences (Strategic Demo & Industry Innovation)"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Manager--Global-Incentive-Compensation---Revenue-Planning-Innovation_JR365436": {
+        "title": "Manager, Global Incentive Compensation & Revenue Planning Innovation"
+    },
+    "Salesforce:/job/Chile---Santiago/Principal--Enterprise-Architect_JR368262-1": {
+        "title": "Principal, Enterprise Architect"
+    },
+    "Salesforce:/job/Netherlands---Amsterdam/Forward-Deployed-Engineer_JR346752": {
+        "title": "Forward Deployed Engineer"
+    },
+    "Salesforce:/job/Belgium---Brussels/Forward-Deployed-Engineer_JR368808": {
+        "title": "Forward Deployed Engineer"
+    },
+    "Salesforce:/job/Netherlands---Amsterdam/Solution-Engineer-EMEA-NGO-Core_JR368433-1": {
+        "title": "Solution Engineer EMEA NGO Core"
+    },
+    "Salesforce:/job/Ireland---Dublin/Account-Executive-Israel-Market---Hebrew-Speaker_JR368903": {
+        "title": "Account Executive Israel Market - Hebrew Speaker"
+    },
+    "Salesforce:/job/Argentina---Buenos-Aires/Customer-Success-Manager--Senior-Manager_JR367874": {
+        "title": "Customer Success Manager, Senior Manager"
+    },
+    "Salesforce:/job/Saudi-Arabia---Riyadh/Account-Solution-Engineer_JR321493-1": {
+        "title": "Telco Solution Engineer - KSA"
+    },
+    "Salesforce:/job/Sweden---Stockholm/Deployment-Strategist----Sweden_JR368893": {
+        "title": "Deployment Strategist  - Sweden"
+    },
+    "Salesforce:/job/Sweden---Stockholm/Builder--Senior-Manager_JR368889": {
+        "title": "Builder, Senior Manager"
+    },
+    "Salesforce:/job/Netherlands---Amsterdam/Builder--Senior-Manager_JR368891": {
+        "title": "Builder, Senior Manager"
+    },
+    "Salesforce:/job/United-Kingdom---London/Customer-Success-Manager--Regulated-Markets_JR368341": {
+        "title": "Customer Success Manager, Regulated Markets"
+    },
+    "Salesforce:/job/Ireland---Dublin/Customer-Risk-Manager_JR368056": {
+        "title": "Customer Risk Manager"
+    },
+    "Salesforce:/job/Italy---Milan/Account-Executive---Financial-Services_JR368654": {
+        "title": "Account Executive - Financial Services"
+    },
+    "Salesforce:/job/Ireland---Dublin/Renewals-Manager_JR368465": {
+        "title": "Renewals Manager"
+    },
+    "Salesforce:/job/Finland---Espoo/Forward-Deployed-Engineer---Finland_JR368806": {
+        "title": "Forward Deployed Engineer - Finland"
+    },
+    "Salesforce:/job/Denmark---Copenhagen/Forward-Deployed-Engineer---Denmark_JR368805": {
+        "title": "Forward Deployed Engineer - Denmark"
+    },
+    "Salesforce:/job/Sweden---Stockholm/Forward-Deployed-Engineer---Sweden_JR368804": {
+        "title": "Forward Deployed Engineer - Sweden"
+    },
+    "Salesforce:/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2": {
+        "title": "Summer 2027 Intern - AI Research"
+    },
+    "Salesforce:/job/Washington---Seattle/Internal-Recruiter--Contract-_JR368871-1": {
+        "title": "Internal Recruiter (Contract)"
+    },
+    "Salesforce:/job/Georgia---Atlanta/Small--Medium-and-Growth-Business---Account-Executive---Atlanta_JR364144": {
+        "title": "Small, Medium and Growth Business - Account Executive - Atlanta"
+    },
+    "Salesforce:/job/Australia---Sydney/Informatica-Sales-Specialist---Data-Governance--Data-Integration_JR366838": {
+        "title": "Informatica Sales Specialist - Data Governance.& Data Integration"
+    },
+    "Salesforce:/job/California---San-Francisco/Staff-Security-Software-Engineer--SecOps---Slack_JR368091-1": {
+        "title": "Staff Security Software Engineer, SecOps - Slack"
+    },
+    "Salesforce:/job/Illinois---Chicago/RVP--Sales_JR368481": {
+        "title": "RVP, Sales - Marketing Technologies"
+    },
+    "Salesforce:/job/California---San-Francisco/Senior-Performance-Engineer_JR367916": {
+        "title": "Senior Performance Engineer"
+    },
+    "Salesforce:/job/Washington---Bellevue/Director--Growth-Lifecycle-and-Product-Marketing_JR367949": {
+        "title": "Director, Growth Lifecycle and Product Marketing"
+    },
+    "Salesforce:/job/North-Carolina---Raleigh/Software-Development-Engineer---Mid-Senior-Lead--Go-To-Market-Automation_JR368380": {
+        "title": "Software Development Engineer - Mid/Senior/Lead; Go-To-Market Automation"
+    },
+    "Salesforce:/job/California---San-Francisco/M-A-Security-Integration-Engineer---LMTS_JR368712": {
+        "title": "M&A Security Integration Engineer - LMTS"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Cloud-Account-Executive-9_JR363766": {
+        "title": "Cloud Account Executive 9"
+    },
+    "Salesforce:/job/Illinois---Chicago/Lead-Analytics-Solution-Engineer_JR367910": {
+        "title": "Lead Analytics Solution Engineer"
+    },
+    "Salesforce:/job/United-Arab-Emirates---Dubai/Service-Cloud-Account-Executive---UAE_JR365004": {
+        "title": "Service Cloud Account Executive - UAE"
+    },
+    "Salesforce:/job/Saudi-Arabia---Riyadh/Tableau-Account-Executive---KSA_JR368030-1": {
+        "title": "Tableau Account Executive - KSA"
+    },
+    "Salesforce:/job/Georgia---Atlanta/Customer-Success-Manager--Director_JR362586": {
+        "title": "Customer Success Manager, Director"
+    },
+    "Salesforce:/job/Ireland---Dublin/Customer-Success-Manager_JR368492": {
+        "title": "Customer Success Manager -German speaker"
+    },
+    "Salesforce:/job/New-York---New-York/Technical-Product-Marketing-Manager--Demo-Engineering_JR368075": {
+        "title": "Technical Product Marketing Manager, Demo Engineering"
+    },
+    "Salesforce:/job/New-York---New-York/Senior-Manager--Workplace-Services_JR368529": {
+        "title": "Senior Manager, Workplace Services"
+    },
+    "Salesforce:/job/Ireland---Dublin/Senior-Account-Solution-Engineer_JR368598-1": {
+        "title": "Senior Account Solution Engineer"
+    },
+    "Salesforce:/job/Spain---Madrid/Account-Executive---Agentforce-Operations_JR363121": {
+        "title": "Account Executive - Agentforce Operations"
+    },
+    "Salesforce:/job/India---Mumbai/Named-Account-Executive---Public-Sector_JR368147": {
+        "title": "Named Account Executive - Public Sector"
+    },
+    "Salesforce:/job/Japan---Tokyo---Remote/Salesoforce-Architct--Technical-Architect-_JR336721-1": {
+        "title": "Salesoforce Architct (Technical Architect)"
+    },
+    "Salesforce:/job/Denmark---Copenhagen/Sr-Account-Executive---Pharma---Copenhagen_JR368473": {
+        "title": "Sr. Account Executive - Pharma - Copenhagen"
+    },
+    "Salesforce:/job/Israel---Tel-Aviv/Product-Security-Lead_JR368663": {
+        "title": "Product Security Lead"
+    },
+    "Salesforce:/job/Israel---Tel-Aviv/Account-Executive_JR368768": {
+        "title": "Account Executive"
+    },
+    "Salesforce:/job/Sweden---Stockholm/Sr-Enterprise-AE---Data-Foundation---Sweden_JR367749": {
+        "title": "Sr. Enterprise AE - Data Foundation - Sweden"
+    },
+    "Salesforce:/job/United-Kingdom---London/Specialist-CCaaS-Solution-Engineer_JR367378": {
+        "title": "Specialist CCaaS Solution Engineer"
+    },
+    "Salesforce:/job/India---Bangalore/Salesforce-Senior-Technical-Consultant--SF-B2B-Commerce-Cloud-exp-mandatory-_JR368748": {
+        "title": "Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory)"
+    },
+    "Salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect-Healthcare-Domain--SF-Tech-Arch-exp-mandatory-_JR368458": {
+        "title": "Salesforce Technical Architect-Healthcare Domain (SF Tech Arch exp mandatory)"
+    },
+    "Salesforce:/job/California---San-Francisco/Vice-President--Workplace-Experience--Design--and-Delivery_JR368653": {
+        "title": "Vice President, Workplace Experience, Design, and Delivery"
+    },
+    "Salesforce:/job/Illinois---Chicago-Metro---Remote/Senior-Agentic-Experience-Specialist_JR368231-1": {
+        "title": "Senior Agentic Experience Specialist"
+    },
+    "Salesforce:/job/California---San-Francisco/Software-Engineering-PMTS_JR368536-1": {
+        "title": "Software Engineering PMTS"
+    },
+    "Salesforce:/job/Illinois---Chicago/Senior-Manager-Product-Marketing_JR368457": {
+        "title": "Senior Manager, Product Marketing (GTM Field Service)"
+    },
+    "Salesforce:/job/California---San-Francisco/Knowledge-Architect--Taxonomy---Ontology-_JR365282": {
+        "title": "Knowledge Architect (Taxonomy & Ontology)"
+    },
+    "Salesforce:/job/Canada---Toronto/GTM-Strategy-and-Operations-Associate-Analyst_JR368699": {
+        "title": "GTM Strategy and Operations Associate Analyst"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/GTM-Strategy-and-Operations-Associate-Analyst_JR368698": {
+        "title": "GTM Strategy and Operations Associate Analyst"
+    },
+    "Salesforce:/job/California---San-Francisco/Principal-Product-Designer--Experience-Strategy---Studio_JR368684": {
+        "title": "Principal Product Designer, Experience Strategy & Studio"
+    },
+    "Salesforce:/job/California---San-Francisco/Principal-Design-Engineer--Experience-Strategy---Studio_JR368682": {
+        "title": "Principal Design Engineer, Experience Strategy & Studio"
+    },
+    "Salesforce:/job/Texas---Dallas/Product-Management-Director_JR366318": {
+        "title": "Product Management Director"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Web-Designer-for-Slack_JR367942": {
+        "title": "Web Designer for Slack"
+    },
+    "Salesforce:/job/Brazil---Remote/Account-Manager---Public-Sector---North-Region_JR368672": {
+        "title": "Account Manager - Public Sector - North Region"
+    },
+    "Salesforce:/job/Mexico---Mexico-City/Associate-Renewals-Manager_JR368002": {
+        "title": "Associate Renewals Manager"
+    },
+    "Salesforce:/job/California---San-Francisco/Software-Engineering--AI-Systems-PMTS_JR368561": {
+        "title": "Software Engineering, AI Systems PMTS"
+    },
+    "Salesforce:/job/Peru---Remote/Account-Executive_JR368625": {
+        "title": "Account Executive"
+    },
+    "Salesforce:/job/France---Paris/Intern--Futureforce-University-Recruiting_JR368628": {
+        "title": "Intern, Futureforce University Recruiting"
+    },
+    "Salesforce:/job/Argentina---Buenos-Aires/Named-Account-Executive---Nonprofit-Cloud_JR366365": {
+        "title": "Named Account Executive - Nonprofit Cloud"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer---Integration_JR366378": {
+        "title": "Senior Technical Support Engineer - Integration"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer--MuleSoft-Systems---Infrastructure-_JR366373": {
+        "title": "Senior Technical Support Engineer (MuleSoft Systems & Infrastructure)"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Senior-Technical-Support-Engineer---Mulesoft-Integration_JR366376-1": {
+        "title": "Senior Technical Support Engineer - Mulesoft Integration"
+    },
+    "Salesforce:/job/California---San-Francisco/Product-Marketing-Lead---Keynote-Messaging_JR367467": {
+        "title": "Product Marketing Lead - Keynote Messaging"
+    },
+    "Salesforce:/job/Germany---Munich/Software-Engineer--Database-Systems---Databasecom---Hyper_JR368623": {
+        "title": "Software Engineer, Database Systems \u2014 Database.com / Hyper"
+    },
+    "Salesforce:/job/Australia---Sydney/Chief-Technology-Optimization-Architect_JR367694": {
+        "title": "Chief Technology Strategy Architect \u2013 Enterprise AI & Data"
+    },
+    "Salesforce:/job/California---San-Francisco/Principal-Software-Engineer--Site-Reliability--Agentforce-Ops-_JR365759": {
+        "title": "Principal Software Engineer, Site Reliability (AI)"
+    },
+    "Salesforce:/job/New-York---New-York/Senior-Manager--Product-Partnerships_JR365618": {
+        "title": "Senior Manager, Product Partnerships"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Director--Product-Renewals-Partner_JR368527": {
+        "title": "Director, Product Renewals Partner"
+    },
+    "Salesforce:/job/Virginia---Mclean/Account-Executive--Department-of-Transportation_JR368116": {
+        "title": "Account Executive, Department of Transportation"
+    },
+    "Salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Loyalty-Cloud_JR368509-1": {
+        "title": "Senior Technical Consultant - Loyalty Cloud"
+    },
+    "Salesforce:/job/Italy---Milan/Senior-Forward-Deployed-Engineer_JR368475": {
+        "title": "Senior Forward Deployed Engineer"
+    },
+    "Salesforce:/job/Georgia---Atlanta/Lead-Account-Solution-Engineer_JR368103": {
+        "title": "Lead Account Solution Engineer"
+    },
+    "Salesforce:/job/New-York---New-York/Non-Profit-Account-Executive--Analytics--All-Levels-_JR368484": {
+        "title": "Non-Profit Account Executive: Analytics (All Levels)"
+    },
+    "Salesforce:/job/Italy---Milan/AI-Deployment-Strategist--Principal-Strategic-Builder--Italian-Speaking_JR366184": {
+        "title": "AI Deployment Strategist/ Principal Strategic Builder, Italian Speaking"
+    },
+    "Salesforce:/job/Indiana---Indianapolis/Technical-Program-Manager---DET-M-A-Integration_JR363593-1": {
+        "title": "Technical Program Manager - DET M&A Integration"
+    },
+    "Salesforce:/job/Germany---Berlin/Consumption-Account-Manager--Data-360---Agentforce_JR366078": {
+        "title": "Consumption Account Manager, Data 360 & Agentforce"
+    },
+    "Salesforce:/job/Norway---Oslo/Enterprise-AE---Data-Foundation---Norway_JR368071": {
+        "title": "Enterprise AE - Data Foundation - Norway"
+    },
+    "Salesforce:/job/Sweden---Stockholm/Enterprise-AE--Data-Foundation---Stockholm_JR368069": {
+        "title": "Enterprise AE -Data Foundation - Stockholm"
+    },
+    "Salesforce:/job/India---Bangalore/Director--Delivery-Management---Salesforce-Experience_JR366296": {
+        "title": "Director, Delivery Management - Salesforce Experience"
+    },
+    "Salesforce:/job/Thailand---Bangkok/Named-Account-Executive---Enterprise_JR368322": {
+        "title": "Named Account Executive - Enterprise"
+    },
+    "Salesforce:/job/Israel---Tel-Aviv/Lead-Software-Engineer_JR368460": {
+        "title": "Lead Backend Software Engineer"
+    },
+    "Salesforce:/job/India---Bangalore/Salesforce-Senior-Architect-Manager_JR368459": {
+        "title": "Salesforce Senior Architect Manager"
+    },
+    "Salesforce:/job/Japan---Tokyo/Senior-Manager--Solution-Builder_JR365339-1": {
+        "title": "Senior Manager, Solution Builder"
+    },
+    "Salesforce:/job/Australia---Sydney/Escalation-Manager---Critical-Incident-Center_JR368014": {
+        "title": "Escalation Manager - Critical Incident Center"
+    },
+    "Salesforce:/job/Australia---Sydney/ECS-Account-Executive_JR330633": {
+        "title": "ECS Account Executive"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111493": {
+        "title": "Software Development Engineer III"
+    },
+    "Expedia Group:/job/Austin-Domain-11---HomeAway/Commercial-Sales---Account-Management-Graduate---2027---Austin_R-110390": {
+        "title": "Commercial Sales & Account Management Graduate - 2027 - Austin"
+    },
+    "Expedia Group:/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1": {
+        "title": "Data Scientist III - Product Analytics: Payments, Orders & Reservations"
+    },
+    "Expedia Group:/job/Canada---British-Columbia---Vancouver/Learning---Development-Specialist_R-111650": {
+        "title": "Learning & Development Specialist"
+    },
+    "Expedia Group:/job/USA---Illinois---Chicago/Strategic-Initiative-Manager_R-111167": {
+        "title": "Strategic Initiative Manager"
+    },
+    "Expedia Group:/job/UK---London/Senior-Business-Programs-Manager_R-111563": {
+        "title": "Senior Business Programs Manager"
+    },
+    "Expedia Group:/job/India---Gurgaon/Senior-Software-Development-Engineer_R-111465": {
+        "title": "Senior Software Development Engineer"
+    },
+    "Expedia Group:/job/Canada---Quebec---Montreal/IT-Technical-Support-Tech_R-111217-1": {
+        "title": "IT Technical Support Tech"
+    },
+    "Expedia Group:/job/UK---London/Technical---AI-Solutions-Engineer-II_R-111739": {
+        "title": "Technical & AI Solutions Engineer II"
+    },
+    "Expedia Group:/job/UK---London/Senior-Copy-Editor_R-111307": {
+        "title": "Senior Copy Editor"
+    },
+    "Expedia Group:/job/UK---London/Air-Senior-Commercial-Finance-Manager_R-111574": {
+        "title": "Air Senior Commercial Finance Manager"
+    },
+    "Expedia Group:/job/UK---London/Car-Commercial-Finance-Manager_R-111701": {
+        "title": "Car Commercial Finance Manager"
+    },
+    "Expedia Group:/job/India---Gurgaon/Vacation-Rental-Partner-Solutions-Specialist_R-111111": {
+        "title": "Vacation Rental Partner Solutions Specialist"
+    },
+    "Expedia Group:/job/USA---Illinois---Chicago/Integration-Consultant_R-111431": {
+        "title": "Integration Consultant"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Machine-Learning-Engineer-III_R-111567": {
+        "title": "Machine Learning Engineer III"
+    },
+    "Expedia Group:/job/Austin-Domain-11---HomeAway/Product-Designer-III---Supply---Payments_R-111591": {
+        "title": "Product Designer III - Supply & Payments"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Senior-Product-Manager--Advertising-Measurement_R-111489": {
+        "title": "Senior Product Manager, Advertising Measurement"
+    },
+    "Expedia Group:/job/UK---London/Principal-Product-Manager--Advertising_R-111552-1": {
+        "title": "Principal Product Manager, Advertising"
+    },
+    "Expedia Group:/job/USA---Missouri---Springfield/Fraud---Risk-Investigator-I_R-111605-1": {
+        "title": "Fraud & Risk Investigator I"
+    },
+    "Expedia Group:/job/Austin-Domain-11---HomeAway/Director--Product-Marketing_R-111751": {
+        "title": "Director, Product Marketing"
+    },
+    "Expedia Group:/job/USA---New-York---New-York/Director--Loyalty-Strategy---Operations_R-110968": {
+        "title": "Director, Loyalty Strategy & Operations"
+    },
+    "Expedia Group:/job/USA---Hawaii---Honolulu/Senior-Account-Manager_R-111632": {
+        "title": "Senior Account Manager"
+    },
+    "Expedia Group:/job/India---Bangalore/Data-Scientist-III---Loyalty-Analytics_R-111579-1": {
+        "title": "Data Scientist III \u2013 Loyalty Analytics"
+    },
+    "Expedia Group:/job/Austin-Domain-11---HomeAway/Senior-Software-Development-Engineer---Payments_R-111334-1": {
+        "title": "Senior Software Development Engineer - Payments"
+    },
+    "Expedia Group:/job/UK---London/Product-Manager-III_R-111729": {
+        "title": "Product Manager III"
+    },
+    "Expedia Group:/job/Singapore---Singapore/Account-Manager--Singapore-_R-111634": {
+        "title": "Account Manager (Singapore)"
+    },
+    "Expedia Group:/job/India---Gurgaon/Security-Engineer-II_R-110931": {
+        "title": "Security Engineer II"
+    },
+    "Expedia Group:/job/India---Gurgaon/Oracle-Cloud-EPM-TRCS-Engineer_R-111464-1": {
+        "title": "Oracle Cloud EPM TRCS Engineer"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Senior-Software-Engineer_R-111344": {
+        "title": "Senior Software Engineer"
+    },
+    "Expedia Group:/job/Canada---British-Columbia---Vancouver/Program-Manager--Business-Transformation_R-111454": {
+        "title": "Program Manager, Business Transformation"
+    },
+    "Expedia Group:/job/Austin-Domain-11---HomeAway/Manager--Employee-Relations_R-111519-1": {
+        "title": "Manager, Employee Relations"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Principal-Platform-Solutions-Architect_R-111483-1": {
+        "title": "Principal Platform Solutions Architect"
+    },
+    "Expedia Group:/job/UK---London/Product-Manager-III--Product-Analytics_R-111662": {
+        "title": "Product Manager III, Analytics Products"
+    },
+    "Expedia Group:/job/UK---London/Data-Scientist-II--Analytics_R-111258": {
+        "title": "Data Scientist II, Analytics"
+    },
+    "Expedia Group:/job/Austin-Domain-11---HomeAway/Sr-Software-Development-Engineer_R-111345": {
+        "title": "Sr. Software Development Engineer"
+    },
+    "Expedia Group:/job/UK---London/Senior-Manager--Software-Development-Engineering_R-111582-1": {
+        "title": "Senior Manager, Software Development Engineering"
+    },
+    "Expedia Group:/job/India---Bangalore/Actuarial-Scientist-III--InsurTech--Risk-Based-Intelligence-_R-111342": {
+        "title": "Actuarial Scientist III, InsurTech (Risk-Based Intelligence)"
+    },
+    "Expedia Group:/job/India---Bangalore/Senior-Software-Development-Engineer_R-111146": {
+        "title": "Senior Software Development Engineer"
+    },
+    "Expedia Group:/job/India---Bangalore/Machine-Learning-Engineer-III_R-111412": {
+        "title": "Machine Learning Engineer III"
+    },
+    "Expedia Group:/job/USA---California---San-Jose/Product-Designer-III_R-111566": {
+        "title": "Product Designer III"
+    },
+    "Expedia Group:/job/USA---Missouri---Springfield/Account---Supplier-Risk-Investigator-II_R-111589-1": {
+        "title": "Account & Supplier Risk Investigator II"
+    },
+    "Expedia Group:/job/Spain---Madrid/Director---Data-Science-Analytics_R-111271": {
+        "title": "Director - Data Science/Analytics"
+    },
+    "Expedia Group:/job/Spain---Madrid/Technical-Product-Manager-III_R-111281": {
+        "title": "Technical Product Manager III"
+    },
+    "Expedia Group:/job/Japan---Tokyo/Market-Manger-B2B--Tokyo-_R-111468": {
+        "title": "Market Manger B2B (Tokyo / Osaka)"
+    },
+    "Expedia Group:/job/China---Shanghai/Account-Manager--Shanghai-_R-111573": {
+        "title": "Account Manager (Shanghai)"
+    },
+    "Expedia Group:/job/Czech-Republic---Prague/Area-Manager-Hotels-PGA_R-111413-1": {
+        "title": "Area Manager Hotels PGA"
+    },
+    "Expedia Group:/job/USA---Missouri---Springfield/Sr-Financial-Operations-Analyst_R-111347-1": {
+        "title": "Sr. Financial Operations Analyst"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Finance-Manager_R-111602-1": {
+        "title": "Finance Manager"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Marketing-Operations-Manager_R-111549-1": {
+        "title": "Marketing Operations Manager"
+    },
+    "Expedia Group:/job/UK---London/Product-Manager-III--Personalisation-Platform_R-111481": {
+        "title": "Product Manager III, Personalisation Platform"
+    },
+    "Expedia Group:/job/UK---London/Senior-Manager--Employee-Relations_R-111445-1": {
+        "title": "Senior Manager, Employee Relations"
+    },
+    "Expedia Group:/job/Thailand---Bangkok/Director--Market-Management--Bangkok-_R-111446": {
+        "title": "Director, Market Management (Bangkok)"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Finance-Manager--Product-OpEx_R-111364-1": {
+        "title": "Finance Manager, Product OpEx"
+    },
+    "Capital One:/job/Bangalore-In/Distinguished-Engineer---AI_R1006954-1": {
+        "title": "Distinguished Engineer - AI"
+    },
+    "Capital One:/job/McLean-VA/Principal-Data-Analyst_R1007038-1": {
+        "title": "Principal Data Analyst"
+    },
+    "Capital One:/job/McLean-VA/Sr-Manager--Full-stack-Engineer--PL-_R1007030-1": {
+        "title": "Sr. Manager, Full-stack Engineer (PL)"
+    },
+    "Capital One:/job/Toronto-ON/Staff-Software-Engineer---Capital-One-Travel-Tech---Full-stack_R1006806-1": {
+        "title": "Staff Software Engineer - Capital One Travel Tech - Full-stack"
+    },
+    "Capital One:/job/Toronto-ON/Sr-Director--AI-Engineer_R1006880-1": {
+        "title": "Sr. Director, AI Engineer"
+    },
+    "Capital One:/job/Richmond-VA/Dining-Specialist--Associate---Velocity-Black--Remote-_R246715-1": {
+        "title": "Dining Specialist, Associate - Velocity Black (Remote)"
+    },
+    "Capital One:/job/Richmond-VA/Sr-Manager--Financial-Analysis_R1006986-2": {
+        "title": "Sr. Manager, Financial Analysis"
+    },
+    "Capital One:/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-inference-_R1007022-1": {
+        "title": "AI Engineer 5 (FM Hosting, LLM inference)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Manager--Strategic-Card-Partnerships-Marketing-and-Business-Development_R1005517-1": {
+        "title": "Sr Manager, Strategic Card Partnerships Marketing and Business Development"
+    },
+    "Capital One:/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1": {
+        "title": "Full Stack Engineer 4 (Full Stack Engineer 4 (Angular, React, AI tools)"
+    },
+    "Capital One:/job/McLean-VA/Manager--Finance---Treasury_R1007018-1": {
+        "title": "Manager, Finance - Treasury"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1005930-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Director--Full--Stack-Engineering--Security-_R1006609-1": {
+        "title": "Director, Full- Stack Engineering (Security)"
+    },
+    "Capital One:/job/Houston-TX/Principal-Associate--Process-Management--PULSE---Client-Certification-Analyst--Hybrid-_R1006987-1": {
+        "title": "Principal Associate, Process Management: PULSE | Client Certification Analyst (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Director--Product-Management--Money-Management-Data---Experiences_R1006114-1": {
+        "title": "Director, Product Management, Money Management Experiences"
+    },
+    "Capital One:/job/Houston-TX/Principal-Associate--Process-Manager--PULSE---Test-Optimization-Associate--Hybrid-_R1006984-1": {
+        "title": "Principal Associate, Process Manager: PULSE | Test Optimization Associate (Hybrid)"
+    },
+    "Capital One:/job/Houston-TX/Manager--Process-Manager--PULSE---Client-Certification-Manager--Hybrid-_R1006981-1": {
+        "title": "Manager, Process Manager: PULSE | Client Certification Manager (Hybrid)"
+    },
+    "Capital One:/job/Houston-TX/Manager--Process-Manager--PULSE---Fee-Billing---Switch-Regression-Manager--Hybrid-_R1006943-1": {
+        "title": "Manager, Process Manager: PULSE | Fee Billing & Switch Regression Manager (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Product-Management---Commercial-Credit-Underwriting_R1006979-1": {
+        "title": "Senior Associate, Product Management - Commercial Credit Underwriting"
+    },
+    "Capital One:/job/Richmond-VA/Principal-Associate---Travel---Expense_R1006962-1": {
+        "title": "Principal Associate - Travel & Expense"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Business-Analyst---Premium-Product-Strategy_R1006995": {
+        "title": "Senior Associate, Business Analyst - Premium Product Strategy"
+    },
+    "Capital One:/job/Richmond-VA/Full-Stack-Engineer-4_R1006441-1": {
+        "title": "Full Stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Product-Management---Profiles---Favorites---Capital-One-Travel_R1005882-1": {
+        "title": "Senior Associate, Product Management - Profiles & Favorites | Capital One Travel"
+    },
+    "Capital One:/job/McLean-VA/Audit-Manger--Consumer-Lending--Credit-Cards-Audit---Hybrid-_R1006124-1": {
+        "title": "Audit Manager, Consumer Lending, Credit Cards Audit  (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager-Ecosystem-Risk---Integrity--Well-Managed_R1006980": {
+        "title": "Senior Manager-Ecosystem Risk & Integrity, Well Managed"
+    },
+    "Capital One:/job/New-York-NY/Manager--Product-Manager--Engine-Tower_R1006898": {
+        "title": "Manager, Product Manager- Engine Tower"
+    },
+    "Capital One:/job/McLean-VA/Audit-Manager--Risk-Management--Hybrid-_R1006941-1": {
+        "title": "Audit Manager- Risk Management (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-5--Go--AWS-_R1006548": {
+        "title": "Full-stack Engineer 5 (Go, AWS)"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1006840-2": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Luling-LA/Part-Time-Branch-Ambassador---Boutte_R1005262-1": {
+        "title": "Part Time Branch Ambassador - Boutte"
+    },
+    "Capital One:/job/Covington-LA/Full-Time-Branch-Ambassador---Collins-Blvd_R1006970-1": {
+        "title": "Full Time Branch Ambassador - Collins Blvd"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Associate--Art-Director---Brand-Creative_R1006796-1": {
+        "title": "Senior Associate, Art Director \u2014 Brand Creative"
+    },
+    "Capital One:/job/McLean-VA/Manager-of-Product-Design_R1006925-1": {
+        "title": "Manager of Product Design"
+    },
+    "Capital One:/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1": {
+        "title": "Data Engineer 4, Auto Data Platforms"
+    },
+    "Capital One:/job/New-Orleans-LA/Full-Time-Branch-Ambassador---Mid-City_R1006946-1": {
+        "title": "Full Time Branch Ambassador - Mid City"
+    },
+    "Capital One:/job/Washington-DC/Full-Time-Branch-Ambassador---Anacostia_R1006959-1": {
+        "title": "Full Time Branch Ambassador - Anacostia"
+    },
+    "Capital One:/job/Abbeville-LA/Part-Time-Branch-Ambassador---Abbeville_R1006951-1": {
+        "title": "Part Time Branch Ambassador - Abbeville"
+    },
+    "Capital One:/job/Whitestone-NY/Part-Time-Branch-Ambassador---Clearview_R1006958-2": {
+        "title": "Part Time Branch Ambassador - Clearview"
+    },
+    "Capital One:/job/Kenner-LA/Part-Time-Branch-Ambassador---Westland-Shopping-Center_R1006949-1": {
+        "title": "Part Time Branch Ambassador - Westland Shopping Center"
+    },
+    "Capital One:/job/Riverwoods-IL/Full-Stack-Engineer-5--Debit--Global-Payment-Network-_R1006881-1": {
+        "title": "Full Stack Engineer 5, Debit (Global Payment Network)"
+    },
+    "Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1006933-2": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Commack-NY/Part-Time-Branch-Ambassador---Commack_R1006352-1": {
+        "title": "Part Time Branch Ambassador - Commack"
+    },
+    "Capital One:/job/New-York-NY/Senior-Manager--Product-Management---Platform---Core-Personalization_R1005970-1": {
+        "title": "Senior Manager, Product Management \u2013 Platform & Core Personalization"
+    },
+    "Capital One:/job/London-Eng/Senior-Software-Development-Engineer_R1006930-1": {
+        "title": "Senior Software Development Engineer"
+    },
+    "Capital One:/job/Bangalore-In/Manager--Associate-Services_R1006889": {
+        "title": "Manager, Associate Services"
+    },
+    "Capital One:/job/Richmond-VA/Principal-Process-Manager---Affiliate-Operations_R1005576-1": {
+        "title": "Principal Process Manager - Affiliate Operations"
+    },
+    "Capital One:/job/McLean-VA/Sr-Administrative-Assistant---Retail-Bank-Product_R1006937-1": {
+        "title": "Sr. Administrative Assistant - Retail Bank Product"
+    },
+    "Capital One:/job/McLean-VA/Sr-Administrative-Assistant---Small-Business-Bank_R1006935": {
+        "title": "Sr. Administrative Assistant - Small Business Bank"
+    },
+    "Capital One:/job/Richmond-VA/Full-Stack-Engineer-4--AWS--Java--Python--Go-_R1006765-2": {
+        "title": "Full Stack Engineer 4 (AWS, Java, Python, Go)"
+    },
+    "Capital One:/job/Toronto-ON/Staff-Software-Engineer_R1006800-1": {
+        "title": "Staff Software Engineer"
+    },
+    "Capital One:/job/Hammond-LA/Full-Time-Branch-Ambassador---South-Morrison_R1006911-1": {
+        "title": "Full Time Branch Ambassador - South Morrison"
+    },
+    "Capital One:/job/Charlotte-NC/Associate--Commercial-Loan-Servicing-Operations--Agency-Syndications-_R1004387-1": {
+        "title": "Associate, Commercial Loan Servicing Operations (Agency Syndications)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Manager-of-Web---Content-Strategy_R1006896-2": {
+        "title": "Sr. Manager of Web & Content Strategy"
+    },
+    "Capital One:/job/Richmond-VA/Principal-Associate--Content-Strategist---Knowledge-Management---Content-Operations--Learning---Knowledge-Team--Work-From-Home-_R1006561-1": {
+        "title": "Principal Associate, Content Strategist \u2013 Knowledge Management & Content Operations, Learning & Knowledge Team (Work From Home)"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Associate--Content-Strategist---Knowledge-Management---Content-Operations--Learning---Knowledge-Team--Work-From-Home-_R1006562-1": {
+        "title": "Senior Associate, Content Strategist \u2013 Knowledge Management & Content Operations, Learning & Knowledge Team (Work From Home)"
+    },
+    "Capital One:/job/Richmond-VA/Manager--TMPM-Policy-Governance-and-Risk-Operations-Lead_R1006326-2": {
+        "title": "Manager, TMPM Policy Governance and Risk Operations Lead"
+    },
+    "Capital One:/job/Riverwoods-IL/Principal-Client-Solutions-Specialist_R1006903-1": {
+        "title": "Principal Client Solutions Specialist"
+    },
+    "Capital One:/job/McLean-VA/Manager--Project-Management--Learning---Knowledge-Team--Hybrid-_R1006507-1": {
+        "title": "Manager, Project Management, Learning & Knowledge Team (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Knowledge-Manager--Structured-Content-Management---Change--Learning---Knowledge-Team--Hybrid-_R1006505-1": {
+        "title": "Knowledge Manager, Structured Content Management - Change, Learning & Knowledge Team (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Full-stack-Engineer--Enterprise-Platforms-Technology-_R1006860-1": {
+        "title": "Senior Manager, Full-stack Engineer (Enterprise Platforms Technology)"
+    },
+    "Capital One:/job/McLean-VA/Principal-Financial-Analyst---Card-Cobrand-Partnerships_R1006924-1": {
+        "title": "Principal Financial Analyst - Card Cobrand/Partnerships"
+    },
+    "Capital One:/job/Huntington-Station-NY/Full-time-Branch-Ambassador---Western-Suffolk-Area_R1006633-1": {
+        "title": "Full time Branch Ambassador - Western Suffolk Area"
+    },
+    "Capital One:/job/White-Plains-NY/Part-Time-Branch-Ambassador---Westchester-Area_R1006914-1": {
+        "title": "Part Time Branch Ambassador - Westchester Area"
+    },
+    "Capital One:/job/Plano-TX/Executive-Assistant---Financial-Services_R1006900-1": {
+        "title": "Executive Assistant - Financial Services"
+    },
+    "Capital One:/job/Charlotte-NC/Senior-Auditor--Consumer-Lending--Hybrid-_R1006904-1": {
+        "title": "Senior Auditor, Consumer Lending (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Manager--Product-Management--Decisioning-Manager_R1000105-1": {
+        "title": "Manager, Product Management, Decisioning Manager"
+    },
+    "Capital One:/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1006844-1": {
+        "title": "Full Stack Engineer 4 (Global Payment Network)"
+    },
+    "Capital One:/job/New-York-NY/Senior-Associate--Product-Manager---Capital-One-Travel_R1006092-1": {
+        "title": "Senior Associate, Product Manager - Capital One Travel"
+    },
+    "Capital One:/job/Toronto-ON/Intern--Financial-Analyst---Summer-2027--4-Month-_R1006509": {
+        "title": "Intern, Financial Analyst - Summer 2027 (4 Month)"
+    },
+    "Capital One:/job/Richmond-VA/Director--Strategic-Business-Development---Capital-One-Ad-Sales---Remote_R1006885-1": {
+        "title": "Director, Strategic Business Development - Capital One Ad Sales - Remote"
+    },
+    "Capital One:/job/McLean-VA/Senior-Business-Analyst---Enterprise-Services_R1006786-2": {
+        "title": "Senior Business Analyst - Enterprise Services"
+    },
+    "Capital One:/job/Riverwoods-IL/Senior-Associate--Data-Scientist---Credit-Risk-Models-and-Data_R1006808-1": {
+        "title": "Senior Associate, Data Scientist - Credit Risk Models and Data"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--AWS-_R1005728-1": {
+        "title": "Full Stack Engineer 4 (Java, Python, AWS)"
+    },
+    "Capital One:/job/Riverwoods-IL/Security-Engineer-4---Akamai_R1006879-1": {
+        "title": "Security Engineer 4 - Akamai"
+    },
+    "Capital One:/job/McLean-VA/Senior-Director--eData-Product-Analytics-and-Enablement_R1006729-1": {
+        "title": "Senior Director, eData Product Analytics and Enablement"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006450-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Product-Manager---Controls---Process-Automation_R249355-2": {
+        "title": "Senior Manager, Product Manager - Controls & Process Automation"
+    },
+    "Capital One:/job/Bangalore-In/Senior-Manager--Associate-Relations_R1006893": {
+        "title": "Senior Manager, Associate Relations"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1": {
+        "title": "Full Stack Engineer 5"
+    },
+    "Capital One:/job/McLean-VA/Network-Engineer-5_R1006132-1": {
+        "title": "Network Engineer 5"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Project-Manager--Event-Marketing---Capital-One-Ad-Solutions--Remote-_R1006681-1": {
+        "title": "Senior Project Manager, Event Marketing - Capital One Ad Solutions (Remote)"
+    },
+    "Capital One:/job/Richmond-VA/Manager--Business-Development---Gift-Card-Partnerships---Capital-One-Ad-Solutions--Remote-_R1006827-1": {
+        "title": "Manager, Business Development - Gift Card Partnerships - Capital One Ad Solutions (Remote)"
+    },
+    "Capital One:/job/Richmond-VA/Director-of-Business-Development---Gift-Card-Partnerships---Capital-One-Ad-Solutions--Remote-_R1006822-1": {
+        "title": "Director of Business Development - Gift Card Partnerships - Capital One Ad Solutions (Remote)"
+    },
+    "Capital One:/job/New-York-NY/Senior-Business-Banker---NYC_R1004207-1": {
+        "title": "Senior Business Banker - NYC"
+    },
+    "Capital One:/job/Plano-TX/Director--Technical-Program-Management---Global-Payment-Network_R1006491-1": {
+        "title": "Director, Technical Program Management - Global Payment Network"
+    },
+    "Capital One:/job/McLean-VA/Manager--Tech-Risk-and-Analysis_R1006851-1": {
+        "title": "Manager, Tech Risk and Analysis"
+    },
+    "Capital One:/job/McLean-VA/Director--Product-Management---Associate-Experience--Workforce-Enablement_R1006435-1": {
+        "title": "Director, Product Management - Associate Experience: Workforce Enablement"
+    },
+    "Capital One:/job/Riverwoods-IL/Senior-Administrative-Assistant--Administrative-Support-Assistant-III---Personal-Loans_R1006358-1": {
+        "title": "Senior Administrative Assistant (Administrative Support Assistant III)- Personal Loans"
+    },
+    "Capital One:/job/London-Eng/Lead-Talent-Aquisition-Partner---UK-AI-Hub_R1005748-2": {
+        "title": "Lead Talent Acquisition Partner - UK AI Hub"
+    },
+    "Capital One:/job/London-Eng/Lead-Software-Development-Engineer_R1006571-1": {
+        "title": "Lead Software Development Engineer"
+    },
+    "Capital One:/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871": {
+        "title": "Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)"
+    },
+    "Capital One:/job/McLean-VA/Director--Risk-Advisory---Global-Payment-Networks_R1006852-1": {
+        "title": "Director, Risk Advisory - Global Payment Networks"
+    },
+    "Capital One:/job/Hyattsville-MD/Full-Time-Branch-Ambassador---Eastern-Maryland--District-Center-Cluster-_R1006859": {
+        "title": "Full Time Branch Ambassador - Eastern Maryland (District Center Cluster)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---Java--Python--AWS---Enterprise-Platforms-Technology-_R1005990": {
+        "title": "Full-stack Engineer 4 (Manager, IC) (Java, Python, AWS) (Enterprise Platforms Technology)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006732-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Richmond-VA/Integration-Engineer-4_R1006503-1": {
+        "title": "Integration Engineer 4 - (DevOps, CI/CD, Kubernetes, Terraform)"
+    },
+    "Capital One:/job/Richmond-VA/Integration-Engineer-3_R1006057-1": {
+        "title": "Integration Engineer 3 - Google Workspace"
+    },
+    "Capital One:/job/McLean-VA/Sr-Administrative-Assistant---Retail-Bank--Chief-of-Staff_R1006832": {
+        "title": "Sr. Administrative Assistant - Retail Bank, Chief of Staff"
+    },
+    "Capital One:/job/Riverwoods-IL/Senior-Administrative-Assistant_R1006814-1": {
+        "title": "Senior Administrative Assistant"
+    },
+    "Capital One:/job/McLean-VA/Manager--Risk-Management_R1006774-1": {
+        "title": "Manager, Risk Management"
+    },
+    "Capital One:/job/McLean-VA/Manager--Data-Science_R1006819-2": {
+        "title": "Manager, Data Science"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Cyber-Security---Insider-Threat-Analyst_R1006816-1": {
+        "title": "Principal Associate, Cyber Security - Insider Threat Analyst"
+    },
+    "Capital One:/job/Houston-TX/Principal-Project-Manager--PULSE-Implementation_R1006187-1": {
+        "title": "Principal Project Manager, PULSE Implementation"
+    },
+    "Capital One:/job/McLean-VA/Risk-Manager_R249453-2": {
+        "title": "Risk Manager"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate---Project-Manager--Card-Product-Controllers--Hybrid-_R1006749-1": {
+        "title": "Principal Associate - Project Manager, Card Product Controllers (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Project-Manager--Audit-Operations---Reporting_R1006679-1": {
+        "title": "Sr. Project Manager, Audit Operations & Reporting"
+    },
+    "Capital One:/job/New-York-NY/Sr-Associate--Product-Management--Multi-user-_R1006648-2": {
+        "title": "Sr. Associate, Product Management (Multi-user)"
+    },
+    "Capital One:/job/Houston-TX/Senior-Associate--Process-Manager---PULSE-Operations-Fulfillment-Team--Hybrid-_R1006655": {
+        "title": "Senior Associate, Process Manager | PULSE Operations Fulfillment Team (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Product-Manager---MarTech-Modernization-Strategy_R1005975-1": {
+        "title": "Senior Manager, Product Manager - Bank Marketing Tech, Enterprise Adoption Strategy"
+    },
+    "Capital One:/job/McLean-VA/Manager--Product-Management---Common-Solutions_R1006821-1": {
+        "title": "Manager, Product Management - Common Solutions"
+    },
+    "Capital One:/job/New-York-NY/Senior-Business-Banker---Bronx-Westchester_R1006801": {
+        "title": "Senior Business Banker - Bronx/Westchester"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Finance-Risk-Management--Hybrid-_R1006798-1": {
+        "title": "Senior Manager, Finance Risk Management (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Business-Manager--Retail-Bank-Product-Strategy_R1006811-1": {
+        "title": "Senior Business Manager, Retail Bank Product Strategy"
+    },
+    "Capital One:/job/Mexico-City-Mexico/Software-Engineer---Full-Stack_R1006804": {
+        "title": "Software Engineer - Full Stack"
+    },
+    "Capital One:/job/McLean-VA/Machine-Learning-Engineer-4--Manager--IC-_R1006614-1": {
+        "title": "Machine Learning Engineer 4 (Manager, IC)"
+    },
+    "Capital One:/job/McLean-VA/Front-end-Engineer-4--Manager--IC-_R1006610-2": {
+        "title": "Front-end Engineer 4 (Manager, IC)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Product-Management--Enterprise-Services---Supplier-Product--Risk---Ops_R1006791-1": {
+        "title": "Senior Manager, Product Management- Enterprise Services & Supplier Product, Risk & Ops"
+    },
+    "Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006754-1": {
+        "title": "Full-stack Engineer 4 (Java, Python, AWS)"
+    },
+    "Capital One:/job/Toronto-ON/Staff-Software-Engineer---Capital-One-Travel-Tech---Full-stack_R1006708": {
+        "title": "Staff Software Engineer - Capital One Travel Tech - Full-stack"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1006772": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Toronto-ON/Senior-User-Researcher_R1006584": {
+        "title": "Senior User Researcher"
+    },
+    "Capital One:/job/New-York-NY/Lead--User-Intelligence-Research-Operations--Manager-IC-_R1006736-1": {
+        "title": "Lead, User Intelligence Research Operations (Manager IC)"
+    },
+    "Capital One:/job/Plano-TX/Network-Engineer-4---CORE-Technologies----AWS--Azure--Terraform--Ansible-_R1006556-2": {
+        "title": "Network Engineer 4 - CORE Technologies - (AWS, Azure, Terraform, Ansible)"
+    },
+    "Capital One:/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006490-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Charlotte-NC/Dealer-Success-Manager---Revenue_R1006707-1": {
+        "title": "Dealer Success Manager - Revenue"
+    },
+    "Capital One:/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1": {
+        "title": "Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Product-Manager---Bank-Marketing-Adtech_R1006773-1": {
+        "title": "Senior Manager, Product Manager - Bank Marketing Adtech"
+    },
+    "Capital One:/job/Houston-TX/Manager--Project-Management---Global-Payments-Network_R1006687-1": {
+        "title": "Manager, Project Management - Global Payments Network"
+    },
+    "Capital One:/job/McLean-VA/Business-Director--Credit-Settlement-Risk--Global-Payment-Network-_R1006740-1": {
+        "title": "Business Director, Credit Settlement Risk (Global Payment Network)"
+    },
+    "Capital One:/job/Mexico-City-Mexico/Senior-Software-Engineer--Back-End-_R1000688": {
+        "title": "Senior Software Engineer (Back-End)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Administrative-Assistant_R1006676": {
+        "title": "Sr. Administrative Assistant"
+    },
+    "Capital One:/job/Richmond-VA/Sr-Administrative-Assistant_R1006678-1": {
+        "title": "Sr. Administrative Assistant"
+    },
+    "Capital One:/job/Beaumont-TX/Market-Manager---Beaumont-Port-Arthur-Area_R1006694-1": {
+        "title": "Market Manager - Beaumont/Port Arthur Area"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Technical-Program-Manager_R1005929-2": {
+        "title": "Senior Manager, Technical Program Manager"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager---Learning---Development-Facilitation-Lead_R1006735-1": {
+        "title": "Senior Manager - Learning & Development Facilitation Lead"
+    },
+    "Capital One:/job/Richmond-VA/Work-From-Home-Principal-Process-Manager--Bank-Voice-Servicing_R1006274-1": {
+        "title": "Work From Home Principal Process Manager, Bank Voice Servicing"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Project-Management--eData_R1006701-1": {
+        "title": "Senior Manager, Project Management- eData"
+    },
+    "Capital One:/job/McLean-VA/Director--Project-Manager_R1006728-1": {
+        "title": "Director, Project Manager"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4--Cloud-Operations-Resilience-Engineering-_R1006547-1": {
+        "title": "Full-Stack Engineer 4 (Cloud Operations Resilience Engineering)"
+    },
+    "Capital One:/job/McLean-VA/Principal-Quantitative-Modeler_R1006759-1": {
+        "title": "Principal Quantitative Modeler"
+    },
+    "Capital One:/job/Plano-TX/Sr-Associate--Tech-Operations---Hybrid_R1006727-1": {
+        "title": "Sr Associate, Tech Operations - Hybrid"
+    },
+    "Capital One:/job/Riverwoods-IL/Executive-Administrative-Support-Assistant_R1006649-1": {
+        "title": "Senior Administrative Assistant"
+    },
+    "Capital One:/job/New-York-NY/Business-Manager--Commercial-Treasury-Management-Product-Strategy---Analytics_R1005983-1": {
+        "title": "Business Manager, Commercial Treasury Management Product Strategy & Analytics"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Recruiter--Commercial-Bank_R1006717-1": {
+        "title": "Principal Associate, Recruiter- Commercial Bank"
+    },
+    "Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006653-1": {
+        "title": "Full-stack Engineer 4 (Java, Python, AWS)"
+    },
+    "Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006657-1": {
+        "title": "Full-stack Engineer 4 (Java, Python, AWS)"
+    },
+    "Capital One:/job/New-York-NY/Manager--Product-Digital-Wallets-and-Google-Autofill--Emerging-Payments-_R1006709": {
+        "title": "Manager, Product-Digital Wallets and Google Autofill (Emerging Payments)"
+    },
+    "Capital One:/job/McLean-VA/Manager--Financial-Analysis---GPN-Tech_R1005550-1": {
+        "title": "Manager, Financial Analysis - GPN Tech"
+    },
+    "Capital One:/job/New-York-NY/Senior-Associate--Workfront-Project-Manager_R1000548-2": {
+        "title": "Senior Associate, Workfront Project Manager"
+    },
+    "Capital One:/job/McLean-VA/Senior-Director--Product-Design---AI-in-Experience-Design_R1006689-1": {
+        "title": "Senior Director, Product Design - AI in Experience Design"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-5_R1006442-1": {
+        "title": "Full-stack Engineer 5"
+    },
+    "Capital One:/job/McLean-VA/Mobile-Engineer-4---Enterprise-Technology----Android--Kotlin-_R1006485-1": {
+        "title": "Mobile Engineer 4 - Enterprise Technology - (Android, Kotlin)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Full-stack-Engineer--PL---FINCORE-_R1006716-1": {
+        "title": "Senior Manager, Full-stack Engineer (PL) (FINCORE)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---FINCORE-_R1006715-1": {
+        "title": "Full-stack Engineer 4 (Manager, IC) (FINCORE)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006652-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1": {
+        "title": "Senior Associate - Internship Program Manager - Students and Grads"
+    },
+    "Capital One:/job/Plano-TX/Full-Stack-Engineer-4--Java--Python--SRE--AWS--AI---Cloud-Operations-Resilience-Engineering-_R1006551-1": {
+        "title": "Full-Stack Engineer 4 (Java, Python, SRE, AWS, AI) (Cloud Operations Resilience Engineering)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-5--Senior-Manager--IC---FINCORE-_R1006711-2": {
+        "title": "Full-stack Engineer 5 (Senior Manager, IC) (FINCORE)"
+    },
+    "Capital One:/job/McLean-VA/Executive-Assistant_R1006252-1": {
+        "title": "Executive Assistant"
+    },
+    "Capital One:/job/Riverwoods-IL/Bilingual--Spanish--Senior-Lead-Account-Executive---Global-Partner-Operations--Remote-Eligible-_R1006697-1": {
+        "title": "Bilingual (Spanish) Senior Lead Account Executive - Global Partner Operations (Remote-Eligible)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Product-Manager--Customer-Restrictions_R1006686-1": {
+        "title": "Senior Associate, Product Manager, Customer Restrictions"
+    },
+    "Capital One:/job/New-York-NY/Senior-Manager--Product-Design---Agent-Servicing-Platforms_R1006431-1": {
+        "title": "Senior Manager, Product Design \u2014 Agent Servicing Platforms"
+    },
+    "Capital One:/job/Chicago-IL/Senior-Director--Full-stack-Engineer---Card-Tech-Partnerships_R1006691-1": {
+        "title": "Senior Director, Full-stack Engineer - Card Tech Partnerships"
+    },
+    "Capital One:/job/McLean-VA/Sr-Associate--Marketing---Mainstreet-Marketing-Team--Hybrid-_R1006151-1": {
+        "title": "Sr. Associate, Marketing - Mainstreet Marketing Team (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Director--Full-stack-Engineer---Shopping--Remote-eligible-_R1004445-1": {
+        "title": "Director, Full-stack Engineer - Shopping (Remote-eligible)"
+    },
+    "Capital One:/job/Columbus-OH/Dealer-Success-Manager_R1006598-1": {
+        "title": "Dealer Success Manager"
+    },
+    "Capital One:/job/New-York-NY/Senior-Manager--Product-Manager-Multi-User-Experiences_R1006448-1": {
+        "title": "Senior Manager, Product Manager Multi-User Experiences"
+    },
+    "Capital One:/job/Toronto-ON/Senior-Associate--Control-Tester_R1006585-2": {
+        "title": "Senior Associate, Control Tester"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006641-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Plano-TX/Associate--Tech-Operations_R1006642-1": {
+        "title": "Associate, Tech Operations"
+    },
+    "Capital One:/job/McLean-VA/Sr-Director--Chief-of-Staff-for-Chief-Data-Officer_R1006675-1": {
+        "title": "Sr. Director, Chief of Staff for Chief Data Officer"
+    },
+    "Capital One:/job/McLean-VA/Associate-Project-Manager--Regulatory-Affairs_R1004762-2": {
+        "title": "Associate Project Manager, Regulatory Affairs"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Data-Scientist---Applied-AI_R1006640-1": {
+        "title": "Senior Associate, Data Scientist - Applied AI"
+    },
+    "Capital One:/job/Richmond-VA/Sr-Administrative-Assistant_R1006664-2": {
+        "title": "Sr. Administrative Assistant"
+    },
+    "Capital One:/job/Plano-TX/Manager--Client-Development--Auto-_R1006670-1": {
+        "title": "Manager, Client Development (Auto)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Administrative-Support-Assistant_R1006439-1": {
+        "title": "Sr. Administrative Support Assistant"
+    },
+    "Capital One:/job/Plano-TX/Senior-Associate--Product-Designer_R1006665-1": {
+        "title": "Senior Associate, Product Designer"
+    },
+    "Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Python--TypeScript-_R1006651-1": {
+        "title": "Full-stack Engineer 4 (Java, Python, TypeScript)"
+    },
+    "Capital One:/job/McLean-VA/Manager--Card-Risk--Vertical-Risk-Manager--Business-Cards---Payments--BC-P-_R1000526-1": {
+        "title": "Manager, Card Risk: Vertical Risk Manager: Business Cards & Payments (BC&P)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Dir--Project-Management---Cyber-SBE_R1006458-1": {
+        "title": "Sr Director, Project Management - Cyber, Strategic Business Enablement"
+    },
+    "Capital One:/job/McLean-VA/Director--FP-A--Capital-One-Shopping_R247815-1": {
+        "title": "Director, FP&A- Capital One Shopping"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4--Shopping-Tech--Remote---Eligible-_R1006647-1": {
+        "title": "Full-stack Engineer 4, Shopping Tech (Remote - Eligible)"
+    },
+    "Capital One:/job/Richmond-VA/Full-Stack-Engineer-5--Sr-Manger-IC--Sr-Lead-_R1006506-1": {
+        "title": "Full Stack Engineer 5 (Sr. Manger IC/ Sr. Lead)"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Node--AWS-_R1006411-2": {
+        "title": "Full-stack Engineer 4 (TypeScript, Node, AWS)"
+    },
+    "Capital One:/job/New-York-NY/Senior-Associate--Learning-Experience-Designer---Readiness-and-Associate-Experience--Velocity-Black--Hybrid-_R1006620-1": {
+        "title": "Senior Associate, Learning Experience Designer | Readiness and Associate Experience, Velocity Black (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Director--Project-Management_R1006607-1": {
+        "title": "Director, Project Management"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Project-Management_R1006635-1": {
+        "title": "Senior Manager, Project Management"
+    },
+    "Capital One:/job/McLean-VA/Sr-Manager--Marketing---Brand---Awareness-Strategy_R1006528-2": {
+        "title": "Sr. Manager, Marketing - Brand & Awareness Strategy"
+    },
+    "Capital One:/job/Chicago-IL/Senior-Associate--Product-Management---Upmarket-Referrals_R1003713-1": {
+        "title": "Senior Associate, Product Manager - Upmarket Referrals"
+    },
+    "Capital One:/job/Richmond-VA/Sr-Manager--Project-Management---Commercial-Transformation_R1006605-2": {
+        "title": "Sr Manager, Project Management - Commercial Transformation"
+    },
+    "Capital One:/job/McLean-VA/Director--Product-Management---Capital-One-Travel_R1006596-1": {
+        "title": "Director, Product Management - Capital One Travel"
+    },
+    "Capital One:/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1006518-1": {
+        "title": "Full-stack Engineer 4 (Backend)(Global Payment Network)"
+    },
+    "Capital One:/job/Phoenix-AZ/Relationship-Manager_R1006602-1": {
+        "title": "Relationship Manager"
+    },
+    "Capital One:/job/Washington-DC/Caf-Ambassador---Washington-DC_R1006595-1": {
+        "title": "Caf\u00e9 Ambassador - Washington D.C."
+    },
+    "Capital One:/job/Richmond-VA/Data-Analysis-Manager---Global-Payment-Network---Product-Governance_R1006468-1": {
+        "title": "Data Analysis Manager - Global Payment Network - Product Governance"
+    },
+    "Capital One:/job/Richmond-VA/Principal-Risk-Associate_R1006147": {
+        "title": "Principal Risk Associate"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Recruiter--Tech_R1006269-1": {
+        "title": "Principal Associate, Recruiter- Tech"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4--Manager-IC-_R1006546-1": {
+        "title": "Full Stack Engineer 4 (Manager IC)"
+    },
+    "Capital One:/job/McLean-VA/Manager--Identity---Access-Management--Retail-Bank-Risk_R1006182": {
+        "title": "Manager, Identity & Access Management| Retail Bank Risk"
+    },
+    "Capital One:/job/Phoenix-AZ/Director--Regional-Sales-Manager_R1006541-1": {
+        "title": "Director, Regional Sales Manager"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Manager--Global-Travel-Program_R1006513-1": {
+        "title": "Senior Manager, Global Travel Program"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Full-Stack-Engineer_R1004997-2": {
+        "title": "Senior Manager, Full Stack Engineer"
+    },
+    "Capital One:/job/Riverwoods-IL/Director-of-Participant-Enablement_R1006362-1": {
+        "title": "Director of Participant Enablement"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Director--APAC--International-Workplace--GWS_R1006578": {
+        "title": "Director, APAC, International Workplace, GWS"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Sr-Manager--Learning---Development_R1006576": {
+        "title": "Sr. Manager, Learning & Development"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Sr-Manager--HR-Business-Partner_R1006574": {
+        "title": "Sr. Manager, HR Business Partner"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Sr-Manager--Recruiting_R1006572": {
+        "title": "Sr. Manager, Recruiting"
+    },
+    "Capital One:/job/Toronto-ON/Administrative-Assistant-III_R1006567": {
+        "title": "Administrative Assistant III"
+    },
+    "Capital One:/job/London-Eng/Content-Designer---Senior-Associate_R1006075": {
+        "title": "Content Designer - Senior Associate"
+    },
+    "Capital One:/job/Nottingham--Eng/Product-Designer--UX----Manager_R1006072": {
+        "title": "Product Design Lead (UX)"
+    },
+    "Capital One:/job/Richmond-VA/Manager--Project-Management---Commercial-Bank_R1006553": {
+        "title": "Manager, Project Management - Commercial Bank"
+    },
+    "Capital One:/job/Oakton-VA/Full-Time-Branch-Ambassador---Oakton_R1006482-1": {
+        "title": "Full Time Branch Ambassador - Oakton"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-5--IC-_R1006516-1": {
+        "title": "Full-stack Engineer 5 (IC)"
+    },
+    "Capital One:/job/McLean-VA/Director--Project-Management---Finance_R1006487-1": {
+        "title": "Director, Project Management - Finance"
+    },
+    "Capital One:/job/New-York-NY/Senior-Manager--Product-Manager---Fraud-Decisioning_R1006154": {
+        "title": "Senior Manager, Product Manager - Fraud Decisioning"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Product-Management--Real-Time-Builds_R1006264-2": {
+        "title": "Senior Manager, Product Management- Real Time Builds"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006542-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4--Bank-Tech-_R1005707-1": {
+        "title": "Full-stack Engineer 4 (Bank Tech)"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Pr-Coordinator--Total-Rewards_R1006533": {
+        "title": "Principal Coordinator, Total Rewards"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Sr-Specialist--HR-Risk_R1006535": {
+        "title": "Sr. Specialist, HR Risk"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Fixed-Term-Associate---Recruitment-Coordinator_R1006534": {
+        "title": "Fixed Term Associate - Recruitment Coordinator"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Manager--Senior-Counsel---Employee-Benefits-and-Rewards_R1005732": {
+        "title": "Senior Manager, Senior Counsel - Employee Benefits and Rewards"
+    },
+    "Capital One:/job/McLean-VA/Mobile-Engineer-4---Android-Applications_R1006504-1": {
+        "title": "Mobile Engineer 4 - Android Applications"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate---Talent-Development-Delivery---Students-and-Grads_R1006493-1": {
+        "title": "Senior Associate - Talent Development Delivery - Students and Grads"
+    },
+    "Capital One:/job/Richmond-VA/Global-Payment-Network---Risk-Advisory-Senior-Manager_R1003474-2": {
+        "title": "Global Payment Network - Risk Advisory Senior Manager"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Full-stack-Engineer--Enterprise-Platforms-Technology-_R1006426-1": {
+        "title": "Senior Manager, Full-stack Engineer (Enterprise Platforms Technology)"
+    },
+    "Capital One:/job/McLean-VA/Staff-Full-Stack-Engineer--Director--IC----Agent-Servicing-Modernization_R1006499-1": {
+        "title": "Staff Full-Stack Engineer (Director, IC) \u2013 Agent Servicing Modernization"
+    },
+    "Capital One:/job/McLean-VA/Integration-Engineer-5_R1006247-1": {
+        "title": "Integration Engineer 5"
+    },
+    "Capital One:/job/McLean-VA/Business-Director--Product-Strategy--Developer-Experience_R1006454-1": {
+        "title": "Business Director, Product Strategy, Developer Experience"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1006250-1": {
+        "title": "Full-Stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1006251-1": {
+        "title": "Full-Stack Engineer 4"
+    },
+    "Capital One:/job/Chicago-IL/Integration-Engineer-4_R1006239-1": {
+        "title": "Integration Engineer 4"
+    },
+    "Capital One:/job/Plano-TX/Machine-Learning-Engineer-4_R1006322-1": {
+        "title": "Machine Learning Engineer 4"
+    },
+    "Capital One:/job/Roslyn-NY/Part-Time-Branch-Ambassador---Roslyn_R1006166-1": {
+        "title": "Part Time Branch Ambassador - Roslyn"
+    },
+    "Capital One:/job/McLean-VA/Director--Data-Scientist---Predictive-Analytics_R1006314-1": {
+        "title": "Director, Data Scientist - Predictive Analytics"
+    },
+    "Capital One:/job/McLean-VA/Director--Staff-Engineer_R1006455-1": {
+        "title": "Director, Staff Engineer"
+    },
+    "Capital One:/job/McLean-VA/Director--Staff-Engineer_R1006447": {
+        "title": "Director, Staff Engineer"
+    },
+    "Capital One:/job/San-Jose-CA/AI-Engineer-5--GenAI-Platform-Services-_R1006497-1": {
+        "title": "AI Engineer 5 (GenAI Platform Services)"
+    },
+    "Capital One:/job/McLean-VA/Data-Engineer-5--Senior-Manager--IC--Enterprise-Data-Tech_R1006481-1": {
+        "title": "Data Engineer 5 (Senior Manager, IC)-Enterprise Data Tech"
+    },
+    "Capital One:/job/Bogalusa-LA/Full-Time-Branch-Ambassador---Bogalusa-Area_R1006478-1": {
+        "title": "Full Time Branch Ambassador - Bogalusa Area"
+    },
+    "Capital One:/job/Houston-TX/Director--Product-Management---PULSE-Authorizations_R1006201-1": {
+        "title": "Director, Product Management - PULSE Authorizations"
+    },
+    "Capital One:/job/Richmond-VA/Sr-Associate--Financial-Analyst_R1006178-2": {
+        "title": "Sr. Associate, Financial Analyst"
+    },
+    "Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006438-1": {
+        "title": "Full-stack Engineer 4 (Java, Python, AWS)"
+    },
+    "Capital One:/job/McLean-VA/Staff-Full-Stack-Engineer---Digital-Payments-Tech--Director--IC-_R1006429-1": {
+        "title": "Staff Full-Stack Engineer - Digital Payments Tech (Director, IC)"
+    },
+    "Capital One:/job/London-Eng/Distinguished-Engineer---Machine-Learning_R1006400-1": {
+        "title": "Distinguished Engineer - Machine Learning"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Compensation-Analyst_R1006479-1": {
+        "title": "Senior Associate, Compensation Analyst"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1006436-2": {
+        "title": "Full-Stack Engineer 4"
+    },
+    "Capital One:/job/Walnut-Creek-CA/Caf-Ambassador--Walnut-Creek_R1006474-1": {
+        "title": "Caf\u00e9 Ambassador- Walnut Creek"
+    },
+    "Capital One:/job/Chantilly-VA/Full-Time-Branch-Ambassador--Chantilly_R1006477-1": {
+        "title": "Full Time Branch Ambassador- Chantilly"
+    },
+    "Capital One:/job/Washington-DC/Full-Time-Branch-Ambassador---DC-Area_R1006475": {
+        "title": "Full Time Branch Ambassador - DC Area"
+    },
+    "Capital One:/job/Toronto-ON/Manager--Credit-Bureau-Reporting---Disputes_R1005706": {
+        "title": "Manager, Credit Bureau Reporting & Disputes"
+    },
+    "Capital One:/job/Washington-DC/Full-Time-Branch-Ambassador---Spring-Valley_R1006464": {
+        "title": "Full Time Branch Ambassador - Spring Valley"
+    },
+    "Capital One:/job/Washington-DC/Part-Time-Branch-Ambassador---Spring-Valley_R1006466-1": {
+        "title": "Part Time Branch Ambassador - Spring Valley"
+    },
+    "Capital One:/job/Washington-DC/Part-Time-Branch-Ambassador---DC-Area_R1006463-1": {
+        "title": "Part Time Branch Ambassador - DC Area"
+    },
+    "Capital One:/job/Nottingham--Eng/Supplier-Manager---Senior-Associate_R1006461": {
+        "title": "Supplier Manager - Senior Associate"
+    },
+    "Capital One:/job/London-Eng/Cyber-Security-Consultant---ISO_R1004403": {
+        "title": "Cyber Security Consultant - ISO"
+    },
+    "Capital One:/job/Plano-TX/Compliance-Tester-III_R1006409-1": {
+        "title": "Compliance Tester III"
+    },
+    "Capital One:/job/Chicago-IL/Full-Stack-Engineer-4_R1006402-1": {
+        "title": "Full Stack Engineer 4"
+    },
+    "Capital One:/job/Nottingham--Eng/Payment---Travel-Solutions-Associate_R1005753-2": {
+        "title": "Payment & Travel Solutions Associate"
+    },
+    "Capital One:/job/Nottingham--Eng/Growth-Marketing-Manager--Social---Programmatic-_R1005874": {
+        "title": "Growth Marketing Manager (Social & Programmatic)"
+    },
+    "Capital One:/job/McLean-VA/Director--Machine-Learning_R1006350-1": {
+        "title": "Director, Machine Learning"
+    },
+    "Capital One:/job/McLean-VA/Staff-Front-End-Engineer---AI-ML--Director--IC-_R1006347-1": {
+        "title": "Staff Front-End Engineer - AI/ML (Director, IC)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006440-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Compliance-Director--Regulation-W---Finance_R1005423-1": {
+        "title": "Compliance Director, Regulation W & Finance"
+    },
+    "Capital One:/job/McLean-VA/Principal-Risk-Specialist---CRA-Strategy---Program-Management_R1006365-1": {
+        "title": "Principal Risk Specialist - CRA Strategy & Program Management"
+    },
+    "Capital One:/job/McLean-VA/Staff-Full-Stack-Engineer--Director--IC-_R1006167-1": {
+        "title": "Staff Full-Stack Engineer (Director, IC)"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate-Marketing-Strategy--Integrated-Strategy---Retail-Bank_R1006334-1": {
+        "title": "Principal Associate Marketing Strategy, Integrated Strategy | Retail Bank"
+    },
+    "Capital One:/job/McLean-VA/Senior-Director--Cybersecurity-Product-Manager_R1006258": {
+        "title": "Senior Director, Cybersecurity Product Manager"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Caf-Hospitality-Experience-Project-Manager---Retail-Bank_R1006270-1": {
+        "title": "Principal Associate, Caf\u00e9 Hospitality Experience Project Manager | Retail Bank"
+    },
+    "Capital One:/job/McLean-VA/Manager--Counsel--Complaints--Disputes---Fraud--Hybrid-_R1006383-1": {
+        "title": "Manager, Counsel: Complaints, Disputes & Fraud (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager-IC---Enterprise-Platforms-Technology-_R1006420-1": {
+        "title": "Full-stack Engineer 4 (Manager IC) (Enterprise Platforms Technology)"
+    },
+    "Capital One:/job/New-York-NY/Full-stack-Engineer-4_R1006354-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006357-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Associate-Product-Manager---Claims_R1005518-2": {
+        "title": "Senior Associate Product Manager - Claims"
+    },
+    "Capital One:/job/Plano-TX/Senior-Associate--Process-Manager--Bankruptcy_R1006399-2": {
+        "title": "Senior Associate, Process Manager- Bankruptcy"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4---Enterprise-Risk-Management_R1006022-1": {
+        "title": "Full Stack Engineer 4 - Enterprise Risk Management"
+    },
+    "Capital One:/job/McLean-VA/Cloud-Engineer-4_R1006338-1": {
+        "title": "Cloud Engineer 4"
+    },
+    "Capital One:/job/Riverwoods-IL/Principal-Associate--Data-Science---GPN_R1006407-1": {
+        "title": "Principal Associate, Data Science - GPN"
+    },
+    "Capital One:/job/Toledo-OH/Area-Sales-Manager---Toledo--OH-_R1006380-1": {
+        "title": "Area Sales Manager - Toledo (OH)"
+    },
+    "Capital One:/job/New-York-NY/Full-stack-Engineer-4--Python--Vue--AWS-_R1006271-1": {
+        "title": "Full-stack Engineer 4 (Python, Vue, AWS)"
+    },
+    "Capital One:/job/Richmond-VA/Manager--Product-Management---Integration-Personal-Loans_R247503-1": {
+        "title": "Manager, Product Management - Integration Personal Loans"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Senior-Counsel---Employment-Litigation_R1006319-1": {
+        "title": "Senior Manager, Senior Counsel - Employment Litigation"
+    },
+    "Capital One:/job/McLean-VA/Manager--Product-Manager---Identity-Theft-Protection_R1006343-2": {
+        "title": "Manager, Product Manager - Identity Theft Protection"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1006130": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Tyler-TX/Part-Time-Branch-Ambassador---Tyler_R1004915-1": {
+        "title": "Part Time Branch Ambassador - Tyler"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4--Manager--IC-_R1006323-1": {
+        "title": "Full Stack Engineer 4 (Manager, IC)"
+    },
+    "Capital One:/job/McLean-VA/Manager--FIG-Commercial-Finance_R1006394": {
+        "title": "Manager, FIG Commercial Finance"
+    },
+    "Capital One:/job/Plano-TX/Senior-Associate--Project-Manager_R1006195-1": {
+        "title": "Senior Associate, Project Manager"
+    },
+    "Capital One:/job/New-York-NY/Part-time-Caf-Ambassador---New-York-City_R1006390-1": {
+        "title": "Part-time Caf\u00e9 Ambassador - New York City"
+    },
+    "Capital One:/job/New-York-NY/Business-Manager--AI-Underwriting-Strategy_R1006248-1": {
+        "title": "Business Manager, AI Underwriting Strategy"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/HR-Coordinator--Help-Center-_R1006388": {
+        "title": "HR Coordinator (Help Center)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---Java--Spring-Boot--AWS--Lambda--Infrastructure---Splunk---Enterprise-Platforms-Technology_R1005994-1": {
+        "title": "Full-stack Engineer 4 (Manager, IC) (Java, Spring Boot, AWS (Lambda, Infrastructure), Splunk) (Enterprise Platforms Technology"
+    },
+    "Capital One:/job/Irvine-CA/Caf-Coach---Irvine-Spectrum_R1006266-1": {
+        "title": "Caf\u00e9 Coach - Irvine Spectrum"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Project-Manager---Retail-Bank-MAPS_R1006336": {
+        "title": "Principal Associate, Project Manager - Retail Bank MAPS"
+    },
+    "Capital One:/job/McLean-VA/Risk-Specialist--Global-Payment-Network---Integrity-Programs-_R1006366": {
+        "title": "Risk Specialist (Global Payment Network & Integrity Programs)"
+    },
+    "Capital One:/job/Plano-TX/Sr-Operations-Manager--Auto-Finance-Loss-Mitigation---Hybrid_R1006333": {
+        "title": "Sr. Operations Manager: Auto Finance Loss Mitigation - Hybrid"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate---Capital-One-Concierge--Delivery-Lead---Velocity-Black_R1006256-1": {
+        "title": "Principal Associate - Capital One Concierge, Delivery Lead - Velocity Black"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4---Manager-IC---CaCe-_R1006364-1": {
+        "title": "Full-stack Engineer 4  (Manager IC) (CaCe)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Business-Manager---Retail-and-Small-Business-Bank-Orgs_R1006361-1": {
+        "title": "Sr. Business Manager - Retail and Small Business Bank Orgs"
+    },
+    "Capital One:/job/McLean-VA/Senior-Administrative-Assistant--Administrative-Support-Assistant-III----Finance_R1006348-1": {
+        "title": "Senior Administrative Assistant (Administrative Support Assistant III) - Finance"
+    },
+    "Capital One:/job/McLean-VA/Workday-Integration-Engineer-3--Finance-_R1006346-1": {
+        "title": "Workday Integration Engineer 3 (Finance)"
+    },
+    "Capital One:/job/New-York-NY/Director--Structuring-and-Deal-Management_R1006331-1": {
+        "title": "Director, Structuring and Deal Management"
+    },
+    "Capital One:/job/New-York-NY/Data-Engineer-4--Manager--IC-_R1005896-2": {
+        "title": "Data Engineer 4 (Manager, IC)"
+    },
+    "Capital One:/job/New-York-NY/Senior-Associate--Product-Management--Insourcing-Data-Product-Team_R1006086-1": {
+        "title": "Senior Associate, Product Management, Insourcing Data Product Team"
+    },
+    "Capital One:/job/Leesburg-VA/Full-Time-Branch-Ambassador---Leesburg_R1006284": {
+        "title": "Full Time Branch Ambassador - Leesburg"
+    },
+    "Capital One:/job/Chicago-IL/Senior-Manager--Data-Analysis---Card-Partnerships_R1006309-1": {
+        "title": "Senior Manager, Data Analysis - Card Partnerships"
+    },
+    "Capital One:/job/McLean-VA/Director--Data-Analysis_R1006222-2": {
+        "title": "Director, Data Analysis"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--HR-Business-Partner--Commercial-Bank_R1005699-1": {
+        "title": "Principal Associate, HR Business Partner- Commercial Bank"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Manager--Product-Design_R1006238-1": {
+        "title": "Senior Manager, Product Design"
+    },
+    "Capital One:/job/McLean-VA/Sr-Administrative-Support-Assistant_R1006229-1": {
+        "title": "Sr. Administrative Support Assistant"
+    },
+    "Capital One:/job/San-Jose-CA/Senior-Staff-AI-Engineer--Sr-Director--IC----Analysis-Platform_R1006283-1": {
+        "title": "Senior Staff AI Engineer (Sr. Director, IC) - Analysis Platform"
+    },
+    "Capital One:/job/San-Jose-CA/Senior-Director--Applied-Researcher---Analysis-Platform_R1006249-1": {
+        "title": "Senior Director, Applied Researcher - Analysis Platform"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Corporate-Strategy-Market-Intelligence_R1005947": {
+        "title": "Senior Associate, Corporate Strategy Market Intelligence"
+    },
+    "Capital One:/job/Richmond-VA/Platform-Risk-Senior-Manager_R1006275-1": {
+        "title": "Platform Risk Senior Manager"
+    },
+    "Capital One:/job/McLean-VA/Director--Technical-Program-Management_R1006300-1": {
+        "title": "Director, Technical Program Management"
+    },
+    "Capital One:/job/McLean-VA/Workday-Integration-Engineer-4--HCM-_R1006176": {
+        "title": "Workday Integration Engineer 4 (HCM)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager-Data-Analysis---Human-Resources_R240863-1": {
+        "title": "Senior Manager Data Analysis - Human Resources"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Process-Manager--Learning-and-Development---Audit-Chief-of-Staff_R1006253-1": {
+        "title": "Principal Associate, Process Manager: Learning and Development - Audit Chief of Staff"
+    },
+    "Capital One:/job/Oakton-VA/Market-Manager---Oakton_R1006126-1": {
+        "title": "Market Manager - Oakton"
+    },
+    "Capital One:/job/Wilmington-DE/Site-Reliability-Engineer-4_R1006179-1": {
+        "title": "Site Reliability Engineer 4"
+    },
+    "Capital One:/job/Bangalore-In/Director--Risk-Management_R1006077": {
+        "title": "Director, Risk Management"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate-Product-Manager--Retail-Bank-Data_R1006146-1": {
+        "title": "Senior Associate Product Manager, Retail Bank Data"
+    },
+    "Capital One:/job/New-York-NY/Manager--Product-Manager---Fraud-Decisioning_R1006152-2": {
+        "title": "Manager, Product Manager - Fraud Decisioning"
+    },
+    "Capital One:/job/Shirley-NY/Full-Time-Branch-Ambassador---Eastern-Suffolk-Area_R1006292-2": {
+        "title": "Full Time Branch Ambassador - Eastern Suffolk Area"
+    },
+    "Capital One:/job/McLean-VA/Business-Director--Enterprise-Payments_R1006212-1": {
+        "title": "Business Director, Enterprise Payments"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Pr-Recruiter---Individual-Contributor_R1006288": {
+        "title": "Pr. Recruiter - Individual Contributor"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Cyber-Security--Mainframe-_R1006175-1": {
+        "title": "Principal Associate, Cyber Security (Mainframe)"
+    },
+    "Capital One:/job/Baltimore-MD/Part-Time-Branch-Ambassador---Eastern-Maryland--North-Cluster-_R1005971-1": {
+        "title": "Part Time Branch Ambassador - Eastern Maryland (North Cluster)"
+    },
+    "Capital One:/job/Silver-Spring-MD/Full-Time-Branch-Ambassador---Eastern-Maryland--Northwest-Cluster-_R1005652-1": {
+        "title": "Full Time Branch Ambassador - Eastern Maryland (Northwest Cluster)"
+    },
+    "Capital One:/job/San-Francisco--CA/Staff-AI-Engineer--Remote-Eligible-_R1006281": {
+        "title": "Staff AI Engineer (Remote Eligible)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate-Marketing-Automation-Specialist---Retail-Bank_R1006277-1": {
+        "title": "Senior Associate Marketing Automation Specialist | Retail Bank"
+    },
+    "Capital One:/job/Gainesville-VA/Part-Time-Branch-Ambassador---Virginia-Gateway_R1006205-1": {
+        "title": "Part Time Branch Ambassador - Virginia Gateway"
+    },
+    "Capital One:/job/McLean-VA/Principal-Project-Manager-Principal-Associate_R1006012-1": {
+        "title": "Principal Project Manager-Principal Associate"
+    },
+    "Capital One:/job/McLean-VA/Director--Technology-Regulatory-Practices---Enterprise-Services-Risk-Organization_R1006209-1": {
+        "title": "Director, Technology Regulatory Practices - Enterprise Services Risk Organization"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Product-Manager---Upmarket_R1006232-1": {
+        "title": "Senior Associate, Product Manager - Upmarket"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Associate--Social-Content-Creator---Brand-Video-Center-of-Excellence_R1005988-1": {
+        "title": "Senior Associate, Social Content Creator \u2014 Brand Video Center of Excellence"
+    },
+    "Capital One:/job/Plano-TX/Senior-Director--Software-Engineering---AI_R1006085-1": {
+        "title": "Senior Director, Software Engineering - AI"
+    },
+    "Capital One:/job/McLean-VA/Staff-AI-Engineer--Remote-Eligible-_R1006134-1": {
+        "title": "Staff AI Engineer (Remote Eligible)"
+    },
+    "Capital One:/job/McLean-VA/Staff-AI-Engineer--Remote-Eligible-_R1006142-1": {
+        "title": "Staff AI Engineer (Remote Eligible)"
+    },
+    "Capital One:/job/Plano-TX/Senior-Manager--Full-stack-Engineer_R1006203-1": {
+        "title": "Senior Manager, Full-stack Engineer"
+    },
+    "Capital One:/job/Plano-TX/Senior-Director--Full-stack-Engineer_R1006051-1": {
+        "title": "Senior Director, Full-stack Engineer"
+    },
+    "Capital One:/job/Plano-TX/Principal-Associate--Data-Scientist--Deep-Learning-_R1006228-1": {
+        "title": "Principal Associate, Data Scientist (Deep Learning)"
+    },
+    "Capital One:/job/McLean-VA/Manager--Finance---Treasury_R1006200-1": {
+        "title": "Manager, Finance - Treasury"
+    },
+    "Capital One:/job/Richmond-VA/Process-Coordinator--Subpoena-Fulfillment--Hybrid-_R1006079-1": {
+        "title": "Process Coordinator, Subpoena Fulfillment (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Product-Manager---Consumer-Intelligence--Corporate-Strategy-_R1006215-2": {
+        "title": "Product Manager - Consumer Intelligence (Corporate Strategy)"
+    },
+    "Capital One:/job/McLean-VA/Director--Internal-Global-Enterprise-Communications_R1006123-2": {
+        "title": "Director, Internal Global Enterprise Communications"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-5--Senior-Manager--IC---EDT_R1006204-1": {
+        "title": "Full-stack Engineer 5 (Senior Manager, IC )-EDT"
+    },
+    "Capital One:/job/McLean-VA/Director--Product-Management---Enterprise-Consumer-Products--ECP-_R1006108-1": {
+        "title": "Director, Product Management - Enterprise Consumer Products (ECP)"
+    },
+    "Capital One:/job/Richmond-VA/Senior-HR-Associate----HR-Accommodation-Team_R1006144-1": {
+        "title": "Senior HR Associate -  HR Accommodation Team"
+    },
+    "Capital One:/job/San-Francisco--CA/Full-stack-Engineer-4--Enterprise-Data-Tech_R1006149-1": {
+        "title": "Full-stack Engineer 4, Enterprise Data Tech"
+    },
+    "Capital One:/job/McLean-VA/Director-GPN-Payment-Success-Program--Fraud-Leader_R1006177-1": {
+        "title": "Director-GPN Payment Success Program, Fraud Leader"
+    },
+    "Capital One:/job/McLean-VA/Manager--Product-Design_R249451-2": {
+        "title": "Manager, Product Design"
+    },
+    "Capital One:/job/McLean-VA/Senior-Staff-Full-stack-Engineer---Global-Payment-Network_R1006080-1": {
+        "title": "Senior Staff Full-stack Engineer - Global Payment Network"
+    },
+    "Capital One:/job/McLean-VA/Principal-Risk-Specialist--High-Brand-Risk-_R1006163-1": {
+        "title": "Principal Risk Specialist (High Brand Risk)"
+    },
+    "Capital One:/job/New-York-NY/Manager--Product-Manager---Bank-Modernization_R1005904-1": {
+        "title": "Manager, Product Manager - Bank Modernization"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4--Python-Java-AWS-_R1005832-1": {
+        "title": "Full-stack Engineer 4 (Python/Java/AWS)"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Sr-Risk-Manager--Control-Testing_R1005752": {
+        "title": "Sr. Risk Manager, Control Testing"
+    },
+    "Capital One:/job/McLean-VA/Manager--Product-Management---Enterprise-Model-Platforms_R1006158-1": {
+        "title": "Manager, Product Management - Enterprise Model Platforms"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Product-Management---Enterprise-Model-Platforms_R1006155-1": {
+        "title": "Senior Manager, Product Management - Enterprise Model Platforms"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Project-Manager---Profile-Infrastructure---Data-Management_R1006103-1": {
+        "title": "Senior Associate, Project Manager \u2013 Profile Infrastructure & Data Management"
+    },
+    "Capital One:/job/Richmond-VA/Manager--Risk-Advisor_R1006042-1": {
+        "title": "Manager, Risk Advisor"
+    },
+    "Capital One:/job/McLean-VA/Sr-Director--Business-Analysis_R1006148-1": {
+        "title": "Sr. Director, Business Analysis"
+    },
+    "Capital One:/job/Richmond-VA/Sr-Associate--Accounting---Card-Partnerships-Well-Managed-Team--Hybrid-_R1005725-1": {
+        "title": "Sr. Associate, Accounting - Card Partnerships Well Managed Team (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Business-Analyst--Business-Cards-and-Payments_R1006141-1": {
+        "title": "Sr. Business Analyst- Business Cards and Payments"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4--Typescript--Vue--AWS-_R1006117-1": {
+        "title": "Full-stack Engineer 4 (Typescript, Vue, AWS)"
+    },
+    "Capital One:/job/Richmond-VA/Principal-Associate--Project-Manager---Enterprise-Data_R1006087-1": {
+        "title": "Principal Associate, Project Manager - Enterprise Data"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Manager--Project-Management---Community-and-Education_R1006084-1": {
+        "title": "Senior Manager, Project Management - Community and Education"
+    },
+    "Capital One:/job/McLean-VA/Director--Technical-Program-Management--Connectivity-and-Cloud-Infrastructure-_R1006121-1": {
+        "title": "Director, Technical Program Management (Connectivity and Cloud Infrastructure)"
+    },
+    "Capital One:/job/Plano-TX/Manager--Data-Scientist--Deep-Learning-_R1006120-1": {
+        "title": "Manager, Data Scientist (Deep Learning)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Corporate-Development---Strategic-Partnerships_R1006097-1": {
+        "title": "Senior Associate, Corporate Development & Strategic Partnerships"
+    },
+    "Capital One:/job/Richmond-VA/Associate--Legal-Specialist--Paralegal---Corporate-Governance--Hybrid_R1005905-2": {
+        "title": "Associate, Legal Specialist (Paralegal), Corporate Governance, Hybrid"
+    },
+    "Capital One:/job/Richmond-VA/Principal-Associate--Principal-Legal-Specialist--Regulatory-Change---Hybrid_R1005708-1": {
+        "title": "Principal Associate, Principal Legal Specialist, Regulatory Change,  Hybrid"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1": {
+        "title": "Full Stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate-Testing-Specialist--HR-Risk_R1005193-1": {
+        "title": "Senior Associate Testing Specialist, HR Risk"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Manager--Project-Management---Enterprise-Data_R1006081-1": {
+        "title": "Senior Manager, Project Management - Enterprise Data"
+    },
+    "Capital One:/job/McLean-VA/Senior-Data-Scientist_R1006102-1": {
+        "title": "Senior Data Scientist"
+    },
+    "Capital One:/job/Plano-TX/Sr-Manager--Process-Management---Sales-Center-of-Excellence_R1005579-1": {
+        "title": "Sr. Manager, Process Management - Sales Center of Excellence"
+    },
+    "Capital One:/job/McLean-VA/Manager--HR-Business-Partner---HR4HR_R1005723-2": {
+        "title": "Manager, HR Business Partner - HR4HR"
+    },
+    "Capital One:/job/Wilmington-DE/Full-stack-Engineer-5_R1005206-1": {
+        "title": "Full-stack Engineer 5"
+    },
+    "Capital One:/job/McLean-VA/Staff-Full-Stack-Engineer--Director--IC-_R1006062-2": {
+        "title": "Staff Full-Stack Engineer (Director, IC)"
+    },
+    "Capital One:/job/McLean-VA/Staff-Cloud-Engineer--Cloud-Asset-Intelligence_R1005467-1": {
+        "title": "Staff Cloud Engineer, Cloud Asset Intelligence"
+    },
+    "Capital One:/job/McLean-VA/Staff-Data-Engineer--Director--IC-_R1006059-2": {
+        "title": "Staff Data Engineer (Director, IC)"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Project-Management_R1006066-1": {
+        "title": "Principal Associate, Project Management"
+    },
+    "Capital One:/job/McLean-VA/Manager--Data-Analysis---Credit-Operations_R1003185-2": {
+        "title": "Manager, Data Analysis - Credit Operations"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Data-Analysis---Credit-Operations_R1003133-2": {
+        "title": "Senior Manager, Data Analysis - Credit Operations"
+    },
+    "Capital One:/job/San-Francisco--CA/Senior-Manager--Product-Design_R1005656-1": {
+        "title": "Senior Manager, Product Design"
+    },
+    "Capital One:/job/McLean-VA/Machine-Learning-Engineer-5--Senior-Manager--IC-_R1005872-1": {
+        "title": "Machine Learning Engineer 5 (Senior Manager, IC)"
+    },
+    "Capital One:/job/New-York-NY/Machine-Learning-Engineer-5--Senior-Manager--IC-_R1005871": {
+        "title": "Machine Learning Engineer 5 (Senior Manager, IC)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-5--Senior-Manager--IC-_R1005869-1": {
+        "title": "Full-stack Engineer 5 (Senior Manager, IC)"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-5--Senior-Manager--IC-_R1005868-1": {
+        "title": "Full-stack Engineer 5 (Senior Manager, IC)"
+    },
+    "Capital One:/job/McLean-VA/Full-Stack-Engineer-4--Lead--Manager-IC-_R1006021-1": {
+        "title": "Full Stack Engineer 4 (Lead/ Manager IC)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Business-Director---Head-of-Analytics-for-Enterprise-Compliance-Testing_R1005768-1": {
+        "title": "Senior Business Director - Head of Analytics for Enterprise Compliance Testing"
+    },
+    "Capital One:/job/Richmond-VA/Full-Stack-Engineer-5--Java-AWS-_R1005718-1": {
+        "title": "Full Stack Engineer 5 (Java AWS)"
+    },
+    "Capital One:/job/Boston-MA/Caf-Ambassador---Ink-Block_R1004835-1": {
+        "title": "Caf\u00e9 Ambassador - Ink Block"
+    },
+    "Capital One:/job/McLean-VA/Product-Design-Director---Design-Systems_R1005969-1": {
+        "title": "Product Design Director,  Design Systems"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Data-Analyst---Credit-Review_R1005985-2": {
+        "title": "Principal Associate, Data Analyst - Credit Review"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Product-Management---Commercial-Banking-Money-Movement_R1005942-1": {
+        "title": "Senior Associate, Product Management - Commercial Banking Money Movement"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Product-Management--Engineering-360_R1005661-2": {
+        "title": "Senior Manager, Product Management, Engineering 360"
+    },
+    "Capital One:/job/McLean-VA/Principal-Risk-Specialist---GPN-Audit-Engagement_R1005899": {
+        "title": "Principal Risk Specialist - GPN Audit Engagement"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Risk-Management--Well-Managed-Team---US-Card-Partnerships_R1005849-1": {
+        "title": "Principal Associate, Risk Management, Well Managed Team - US Card Partnerships"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1005999-2": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Principal-Data-Scientist_R1006014-2": {
+        "title": "Principal Data Scientist"
+    },
+    "Capital One:/job/McLean-VA/Senior-Staff-Data-Engineer_R1006013-1": {
+        "title": "Senior Staff Data Engineer"
+    },
+    "Capital One:/job/McLean-VA/Senior-Director--Data-Engineer_R1006011-1": {
+        "title": "Senior Director, Data Engineer"
+    },
+    "Capital One:/job/McLean-VA/Senior-Administrative-Assistant--Administrative-Support-Assistant-III----Operational-Risk-Management_R1005776-1": {
+        "title": "Senior Administrative Assistant (Administrative Support Assistant III) - Operational Risk Management"
+    },
+    "Capital One:/job/McLean-VA/Director--Business-Card---Payments-Finance--FP-A-_R1005433-1": {
+        "title": "Director, Business Card & Payments Finance (FP&A)"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Finance-Risk-Management---Intercompany-Agreements-and-Regulation-W-Programs_R1005823-2": {
+        "title": "Principal Associate, Finance Risk Management - Intercompany Agreements and Regulation W Programs"
+    },
+    "Capital One:/job/Riverwoods-IL/Staff-Full-Stack-Engineer--Director--IC-_R1005954-1": {
+        "title": "Staff Full-Stack Engineer (Director, IC)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Product-Management_R1005711": {
+        "title": "Senior Manager, Product Management"
+    },
+    "Capital One:/job/McLean-VA/Director--Project-Management---Brex-Integration--Small-Business-Bank_R1005955-1": {
+        "title": "Director, Project Management - Brex Integration, Small Business Bank"
+    },
+    "Capital One:/job/McLean-VA/Senior-Business-Manager---SBB-Pricing---Valuations-Team_R1005907-1": {
+        "title": "Senior Business Manager - SBB Pricing & Valuations Team"
+    },
+    "Capital One:/job/McLean-VA/Director--Product-Management---Finance_R1005926-2": {
+        "title": "Director, Product Management - Finance"
+    },
+    "Capital One:/job/Wilmington-DE/Full-stack-Engineer-4_R1005208-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1005203": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1004427-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1005951-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1005890-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Chicago-IL/Manager-Data-Analysis---Global-Payment-Network_R1005961-1": {
+        "title": "Manager Data Analysis - Global Payment Network"
+    },
+    "Capital One:/job/McLean-VA/Product-Design-Director--Strategic-Futures--Customer-Experience-Platforms--CXP-_R1005713-1": {
+        "title": "Product Design Director, Strategic Futures, Customer Experience Platforms (Individual Contributor)"
+    },
+    "Capital One:/job/McLean-VA/Product-Design-Director---Customer-Identity_R1005709-2": {
+        "title": "Product Design Director,  Customer Identity"
+    },
+    "Capital One:/job/Riverwoods-IL/Principal-Financial-Analyst---Credit-Network----Hybrid-_R1005946-1": {
+        "title": "Principal Financial Analyst - Credit Network - (Hybrid)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Associate-Analyst--Capital-Markets---Risk--Stress-Test-Forecasting-_R1005918-1": {
+        "title": "Sr. Associate Analyst, Capital Markets & Risk (Stress Test Forecasting)"
+    },
+    "Capital One:/job/Richmond-VA/Principal-Risk-Specialist_R1005762-1": {
+        "title": "Principal Risk Specialist"
+    },
+    "Capital One:/job/McLean-VA/Senior-Administrative-Assistant--Administrative-Support-Assistant-III-_R1005560-1": {
+        "title": "Senior Administrative Assistant (Administrative Support Assistant III)"
+    },
+    "Capital One:/job/McLean-VA/Manager--HR-Strategic-Operations_R1005826-1": {
+        "title": "Manager, HR Strategic Operations"
+    },
+    "Capital One:/job/Charlotte-NC/Manager--Data-Analysis---Commercial-Risk_R1005820-1": {
+        "title": "Manager, Data Analysis - Commercial Risk"
+    },
+    "Capital One:/job/Sugar-Land-TX/Full-Time-Branch-Ambassador---First-Colony_R1005334-1": {
+        "title": "Full Time Branch Ambassador - First Colony"
+    },
+    "Capital One:/job/Cambridge-MA/Caf-Ambassador--Harvard-Square_R1005766-1": {
+        "title": "Caf\u00e9 Ambassador- Harvard Square"
+    },
+    "Capital One:/job/Plano-TX/Assistant-Relationship-Manager_R1005909": {
+        "title": "Assistant Relationship Manager"
+    },
+    "Capital One:/job/Plano-TX/Flex-Relationship-Manager_R1005908-1": {
+        "title": "Flex Relationship Manager"
+    },
+    "Capital One:/job/Richmond-VA/Full-Stack-Software-Engineer-4--Bank-Technology-_R1005814-1": {
+        "title": "Full-Stack Software Engineer 4 (Bank Technology)"
+    },
+    "Capital One:/job/Richmond-VA/Senior-Associate--Product-Manager---Data-Platform_R246522-1": {
+        "title": "Senior Associate, Product Manager - Data Platform"
+    },
+    "Capital One:/job/Alabang-Muntinlupa-City/Manager--HR-Client-Consulting--HR-Business-Partner-_R1005754": {
+        "title": "Manager, HR Client Consulting (HR Business Partner)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Technical-Program-Management_R1005496-1": {
+        "title": "Senior Manager, Technical Program Management"
+    },
+    "Capital One:/job/McLean-VA/Director--Data-Science_R1005857-2": {
+        "title": "Director, Data Science"
+    },
+    "Capital One:/job/Toronto-ON/Principal-Associate--Delivery_R1005700-1": {
+        "title": "Principal Associate, Delivery"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1002548-1": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/Staff-Full-Stack-Engineer--Director-Level-_R1005783-1": {
+        "title": "Staff Full Stack Engineer (Director Level)"
+    },
+    "Capital One:/job/McLean-VA/Manager--Financial-Planning---Analysis---Card-Customer-Service---Strategy_R1002675-2": {
+        "title": "Manager, Financial Planning & Analysis - Card Customer Service & Strategy"
+    },
+    "Capital One:/job/New-York-NY/Senior-Associate--Product-Manager---Core-Banking-Operations---Enablement_R1005803-1": {
+        "title": "Senior Associate, Product Manager \u2013 Core Banking Operations & Enablement"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1004534-3": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Chicago-IL/Staff-Full-Stack-Engineer_R1005264-1": {
+        "title": "Staff Full-Stack Engineer"
+    },
+    "Capital One:/job/Nottingham--Eng/Data-Scientist_R1004631": {
+        "title": "Data Scientist"
+    },
+    "Capital One:/job/McLean-VA/Data-Engineer-5_R1004701-1": {
+        "title": "Data Engineer 5"
+    },
+    "Capital One:/job/San-Francisco--CA/Director--Product-Management-Airkey_R1005829-1": {
+        "title": "Director, Product Management-Airkey"
+    },
+    "Capital One:/job/McLean-VA/Manager--Tech---Cyber-Risk---Retail-Bank_R1005428-1": {
+        "title": "Manager, Tech & Cyber Risk | Retail Bank"
+    },
+    "Capital One:/job/Ronkonkoma-NY/Part-Time-Branch-Ambassador---Central-Suffolk-Area_R1005879-1": {
+        "title": "Part Time Branch Ambassador - Central Suffolk Area"
+    },
+    "Capital One:/job/Plano-TX/Principal-Process-Manager--SCRA-Lead_R1005778-2": {
+        "title": "Principal Process Manager, SCRA Lead"
+    },
+    "Capital One:/job/Plano-TX/Manager--Project-Management---Sales-Center-of-Excellence_R1005683": {
+        "title": "Manager, Project Management - Sales Center of Excellence"
+    },
+    "Capital One:/job/McLean-VA/GPN-Payment-Success-Program--Authorizations-Lead--Senior-Manager_R1005831-1": {
+        "title": "GPN Payment Success Program, Authorizations Lead, Senior Manager"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--HR-Business-Partner---HR4HR_R1005771-2": {
+        "title": "Senior Manager, HR Business Partner - HR4HR"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Full-stack-Engineer--Bank-Tech-_R1005756-1": {
+        "title": "Senior Manager, Full-stack Engineer (Bank Tech)"
+    },
+    "Capital One:/job/New-York-NY/Mobile-Engineer-4--Android-_R1005736-1": {
+        "title": "Mobile Engineer 4 (Android)"
+    },
+    "Weights & Biases:4734112006": {
+        "title": "Hardware Engineering Manager"
+    },
+    "MongoDB:8440363": {
+        "title": "Manager, Executive Assistant, Product & Technology"
+    },
+    "MongoDB:8393141": {
+        "title": "Senior Financial Analyst"
+    },
+    "Pinterest:8450284": {
+        "title": "Senior Client Account Manager  (eCommerce) - Greater China Region"
+    },
+    "Pinterest:8450299": {
+        "title": "Sr  Client Account Manager (Entertainment App) - Greater China Region"
+    },
+    "Asana:8439638": {
+        "title": "Emerging Enterprise Account Executive, SLED"
+    },
+    "Airbnb:8407159": {
+        "title": "Senior Staff Data Scientist - Community Engagement (Inference)"
+    },
+    "Databricks:8968108002": {
+        "title": "Deployment Strategist - AMER Industries"
+    },
+    "Celestica:142475": {
+        "title": "Commodity Management Analyst / Associate"
+    },
+    "Celestica:143039": {
+        "title": "Materials Planning Director [Individual Contributor]"
+    },
+    "Celestica:143307": {
+        "title": "Senior Engineering Manager, Failure Analysis Lab"
+    },
+    "Celestica:143207": {
+        "title": "Senior Production Manager"
     }
 }
