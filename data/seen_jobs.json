@@ -446098,5 +446098,227 @@
     },
     "Brain Corp:8984549002": {
         "title": "Senior Firmware Engineer"
+    },
+    "OpenAI:eb0fb75f-82f0-4906-a815-c32f3d22ad95": {
+        "title": "Manager, Cyber - Applied AI Architect"
+    },
+    "OpenAI:f9c0b8a4-d62f-417d-9650-9cb36dd18ed2": {
+        "title": "Applied AI Architect, Cyber | Korea"
+    },
+    "Cohere:8482aa72-ee61-4b6b-8b8b-a9bca856e5c2": {
+        "title": "Senior Internal Events Manager"
+    },
+    "Perplexity:63abf041-c7ba-4bd6-840c-1a4ac7925dee": {
+        "title": "Member of Technical Staff (Application Security Engineer)"
+    },
+    "Lightspeed commerce:878dbbdc-8977-4f8a-8040-431da25eb956": {
+        "title": "Senior Manager, Product Design"
+    },
+    "Lightspeed commerce:9cb1cda5-1b21-4d77-a71d-c7cae4216c10": {
+        "title": "Senior Manager, Product Design"
+    },
+    "Anduril:5323469007": {
+        "title": "Senior Technical Program Manager"
+    },
+    "Anthropic:5508534008": {
+        "title": "International Infrastructure Accounting"
+    },
+    "IMC Trading:4827292101": {
+        "title": "Marketing and Brand Lead"
+    },
+    "IMC Trading:5054548101": {
+        "title": "PhD Sourcing Specialist"
+    },
+    "SpaceX:8984557002": {
+        "title": "Civil Engineer"
+    },
+    "SpaceX:8984559002": {
+        "title": "Sr. Civil Engineer"
+    },
+    "SpaceX:8981618002": {
+        "title": "Wet Etch Process Engineer, Solar Cells (Starlink)"
+    },
+    "Cloudflare:8484221": {
+        "title": "Enterprise Account Executive, Indonesia (Telco)"
+    },
+    "Cloudflare:8484222": {
+        "title": "Named Account Executive, Indonesia (Telco)"
+    },
+    "Cloudflare:8463701": {
+        "title": "Senior Account Executive, Strategic Digital Natives "
+    },
+    "Cloudflare:8414004": {
+        "title": "Senior Customer Engineer, iGaming "
+    },
+    "GitLab:8980289002": {
+        "title": "Senior Solutions Architect (Australia)"
+    },
+    "Bombardier:17040": {
+        "title": "Buyer (Shift based)"
+    },
+    "Bombardier:17003": {
+        "title": "Trainee Licensed Aircraft Engineer (TLAE) - Apprenticeship Programme"
+    },
+    "SAP Vancouver:454695": {
+        "title": "Services Senior Account Executive-South Korea"
+    },
+    "Ericsson:796124": {
+        "title": "Technical Authority Expert(6)"
+    },
+    "Salesforce:/job/Australia---Melbourne/Chief-Technology-Strategy-Officer---Enterprise-AI---Data_JR371874": {
+        "title": "Chief Technology Strategy Architect - Enterprise AI + Data"
+    },
+    "Arctic Wolf:/job/Remote-United-States/Network-and-Technology-Incident-Commander-2_R26_1348": {
+        "title": "Network and Technology Incident Commander 2"
+    },
+    "Arctic Wolf:/job/Remote-United-States/Product-Manager---Managed-Security-Services--Onboarding-_R26_1346": {
+        "title": "Product Manager - Managed Security Services (Onboarding)"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Technical-Lead-Security-Services_R26_1340": {
+        "title": "Technical Lead Security Services"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Network-and-Technology-Incident-Commander-2_R26_1334": {
+        "title": "Network and Technology Incident Commander 2"
+    },
+    "Arctic Wolf:/job/Remote-United-States/Product-Manager---Exposure-Management_R26_1333": {
+        "title": "Product Manager - Exposure Management"
+    },
+    "Arctic Wolf:/job/Remote-United-States/Distinguished-Engineer---Endpoint_R26_1273": {
+        "title": "Distinguished Engineer - Endpoint"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Technical-Lead-Security-Services_R26_1335": {
+        "title": "Technical Lead Security Services"
+    },
+    "Arctic Wolf:/job/Remote-United-States/Director--Channel-Sales_R26_1282-1": {
+        "title": "Sr. Manager, Channel Sales"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Senior-Product-Manager_R26_1208": {
+        "title": "Senior Product Manager"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Senior-Product-Manager---Managed-Security-Services_R26_1207": {
+        "title": "Senior Product Manager - Managed Security Services"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Developer-3---IDR_R26_1271": {
+        "title": "Developer 3 - IDR"
+    },
+    "Arctic Wolf:/job/Eden-Prairie-MN-USA/Account-Representative_R26_1310": {
+        "title": "Account Representative"
+    },
+    "Arctic Wolf:/job/Remote-United-Kingdom/Account-Executive---South-East-UK_R26_1319": {
+        "title": "Account Executive | South East UK"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Senior-Staff-Developer_R26_1278": {
+        "title": "Senior Staff Developer"
+    },
+    "Arctic Wolf:/job/Newcastle-GBR/Territory-Account-Manager-Enterprise_R26_1320-1": {
+        "title": "Territory Account Representative"
+    },
+    "Arctic Wolf:/job/Remote-Canada/Senior-Product-Manager---MDR--Data-Pipeline-_R26_1326": {
+        "title": "Senior Product Manager - MDR (Data Pipeline)"
+    },
+    "Arctic Wolf:/job/Remote-Ireland/Professional-Services-Engineer_R26_1324": {
+        "title": "Professional Services Engineer - German Speaker"
+    },
+    "Arctic Wolf:/job/Remote-Germany/Technical-Consultant---Professional-Services-Engineer-----m-f-d-_R26_1325": {
+        "title": "Technical Consultant / Professional Services Engineer -  (m/f/d)"
+    },
+    "Arctic Wolf:/job/Newcastle-GBR/Executive-Assistant---Office-Manager_R26_1321": {
+        "title": "Executive Assistant & Office Manager"
+    },
+    "Arctic Wolf:/job/Remote-United-Kingdom/Account-Manager-MSP---South-UK_R26_1249": {
+        "title": "Account Manager MSP - South UK"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Principal-Information-Security-Architect_R26_1306": {
+        "title": "Principal Information Security Architect"
+    },
+    "Arctic Wolf:/job/Waterloo-ON-CAN/Supply-Chain-Coordinator_R26_1317-1": {
+        "title": "Supply Chain Coordinator"
+    },
+    "Arctic Wolf:/job/Waterloo-ON-CAN/Customer-Success-Manager---SMB_R26_1303-1": {
+        "title": "Customer Success Manager - SMB"
+    },
+    "Arctic Wolf:/job/Remote-Australia/Concierge-Security-Engineer-2_R26_1309": {
+        "title": "Concierge Security Engineer 2"
+    },
+    "Arctic Wolf:/job/Eden-Prairie-MN-USA/Customer-Success-Manager---Enterprise_R26_1285": {
+        "title": "Customer Success Manager - Enterprise"
+    },
+    "Arctic Wolf:/job/Waterloo-ON-CAN/Provisioning-Technician_R26_1291": {
+        "title": "Provisioning Technician"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Senior-Product-Program-Manager_R26_1190": {
+        "title": "Senior Product Program Manager"
+    },
+    "Arctic Wolf:/job/Office---USA---Minnesota-Eden-Prairie/IT-Applications-Product-Owner_R26_1279": {
+        "title": "IT Applications Product Owner"
+    },
+    "Arctic Wolf:/job/Remote-United-States/Threat-Researcher_R26_1254": {
+        "title": "Threat Researcher"
+    },
+    "Arctic Wolf:/job/Bengaluru-IND/Staff-Developer---AI-Threat-Intel-Platform_R26_1281": {
+        "title": "Staff Developer - AI Threat Intel Platform"
+    },
+    "Arctic Wolf:/job/Remote-United-States/Senior-Incident-Response-Forensic-Analyst_R26_1277": {
+        "title": "Senior Incident Response Forensic Analyst"
+    },
+    "Arctic Wolf:/job/Remote-Canada/Incident-Response-Engagement-Manager_R26_1275": {
+        "title": "Incident Response Engagement Manager"
+    },
+    "Arctic Wolf:/job/Remote-United-States/Principal-Incident-Response-Forensics-Analyst_R26_1274": {
+        "title": "Principal Incident Response Forensics Analyst"
+    },
+    "Arctic Wolf:/job/Remote-Canada/Lead-Application-Security-Engineer_R26_1272-1": {
+        "title": "Lead Application Security Engineer"
+    },
+    "Arctic Wolf:/job/Remote-United-States/Corporate-Communications-Manager_R26_1260-1": {
+        "title": "Corporate Communications Manager"
+    },
+    "Arctic Wolf:/job/Eden-Prairie-MN-USA/Sales-Operations-Administrator---Programs_R26_1247": {
+        "title": "Sales Operations Administrator - Programs"
+    },
+    "Arctic Wolf:/job/Remote-Germany/Project-Manager_R26_1233": {
+        "title": "Projektmanager (m/w/d) f\u00fcr den deutschsprachigen Raum"
+    },
+    "Arctic Wolf:/job/Remote-Ireland/Project-Manager--German-Speaking-_R26_1253": {
+        "title": "Project Manager (German-Speaking)"
+    },
+    "Arctic Wolf:/job/Remote-United-Kingdom/Account-Executive---Scotland_R26_1243-1": {
+        "title": "Account Executive - Scotland"
+    },
+    "iRobot:/job/US-MA-Bedford/Sr-Paralegal--Commercial-Contracts---Brand-Protection_R4229": {
+        "title": "Sr. Paralegal, Commercial Contracts & Brand Protection"
+    },
+    "iRobot:/job/Spain-Madrid/Senior-Global-FP-A-Business-Systems-Partner_R4231": {
+        "title": "Senior Business Systems Analyst (FP&A & EBS)"
+    },
+    "Asana:8350821": {
+        "title": "Customer Success Manager (Korean speaking)"
+    },
+    "Asana:8431829": {
+        "title": "Enterprise Account Executive"
+    },
+    "Brex:8984568002": {
+        "title": "Head of Small Business & Startup Sales"
+    },
+    "Brex:8984570002": {
+        "title": "Head of Small Business & Startup Sales"
+    },
+    "Brex:8984569002": {
+        "title": "Head of Small Business & Startup Sales"
+    },
+    "Universal Robots:13322": {
+        "title": "AI Enablement Forward Deployed Engineer"
+    },
+    "Databricks:8980004002": {
+        "title": "Director, Field Engineering \u2013 CustomerLake (AMER)"
+    },
+    "Databricks:8632280002": {
+        "title": "Sr. Director of Corporate Communications"
+    },
+    "Celestica:142731": {
+        "title": "06 - Logistics Administrator 3"
+    },
+    "Celestica:143464": {
+        "title": "Consultant, Customer Business Unit Program Mgmt"
     }
 }
