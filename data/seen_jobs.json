@@ -448339,5 +448339,1394 @@
     },
     "Celestica:143480": {
         "title": "Test Technician"
+    },
+    "Skydio:072496db-1ba9-46c2-8d62-5a00c7b792f0": {
+        "title": "Senior Metrology Engineer"
+    },
+    "Skydio:812ec0d5-8aaa-4d04-bf97-b5e640af8272": {
+        "title": "Flight Test Lead, Device Platform (Mobile & Controller)"
+    },
+    "Skydio:c5d414e3-e6c8-4016-b934-762095713413": {
+        "title": "Media Operations Manager"
+    },
+    "OpenAI:795dbbc9-998d-4c9e-885a-5598553a186c": {
+        "title": "Data Scientist, Forward Deployed Engineering"
+    },
+    "OpenAI:022e1807-d356-43ec-9a8e-5d569cd74ae7": {
+        "title": "Research Program Manager, Research Security"
+    },
+    "OpenAI:3387b210-e788-4d36-b284-be9fa26b3080": {
+        "title": "Manager, Cyber - Applied AI Architect EMEA "
+    },
+    "OpenAI:21e96eef-7e01-4e5a-a463-8717f353034c": {
+        "title": "GTM Pricing Lead"
+    },
+    "OpenAI:a2321d29-953b-4246-bdf3-f1e4168aa338": {
+        "title": "GTM Strategy & Operations, Technical Success (AAA)"
+    },
+    "OpenAI:4b6bc170-0cb5-4868-8f2f-7ad4e0be9cd2": {
+        "title": "Account Director, Large Enterprise (Philippines)"
+    },
+    "OpenAI:a4453a40-6853-4361-a7c0-99accafae797": {
+        "title": "Technical Sales Enablement Lead, Applied AI Architecture EMEA"
+    },
+    "OpenAI:7693a05a-2229-41fc-a2be-8f8326ba4098": {
+        "title": "Account Director, Large Enterprise (Indonesia)"
+    },
+    "OpenAI:5b37b1ff-405c-4f2c-8c26-abc8aa96cfcf": {
+        "title": "Account Director, Large Enterprise (Malaysia)"
+    },
+    "OpenAI:74d7ff0f-e1d5-4d05-8d18-150b69893d48": {
+        "title": "Account Director, Large Enterprise (Vietnam)"
+    },
+    "Cohere:603cdc81-013f-48fb-98f1-ec3e69e0bfbf": {
+        "title": "RevOps Deal Desk Analyst"
+    },
+    "Cohere:fbf800f5-d74f-4685-8b74-84627162f95a": {
+        "title": "Events Marketing Specialist"
+    },
+    "Cohere:35d85b09-5ba2-4855-87b0-eb195e2b6f91": {
+        "title": "Forward Deployed Engineer - Product Infra - Performance"
+    },
+    "Cohere:f9316921-8507-45c8-bdb4-c46bf8833154": {
+        "title": "Senior Account Executive - Benelux"
+    },
+    "Cohere:17de61f5-8fcf-446f-b6ef-1cc09739b8d3": {
+        "title": "Senior Account Executive - Public Sector, Nordics "
+    },
+    "Cohere:7494b3e3-eaee-444c-9775-11fa402b0e48": {
+        "title": "Business Development Representative Japan"
+    },
+    "Cohere:c0643e5b-41e0-468d-bec9-62f93eae841c": {
+        "title": "Forward Deployed Engineer - Product Infra - Reliability"
+    },
+    "Cohere:c0451e94-7b7b-453b-846a-53dbc29bb133": {
+        "title": "Senior Account Executive - Financial Services, UK&I"
+    },
+    "Perplexity:70fb9ef4-fc5a-40a9-99c9-bb33bcaaa988": {
+        "title": "Program Manager, Workplace Internal Events & Experiences"
+    },
+    "Notion:1ae1eab7-731f-4cf9-9a7c-adb22dc737c5": {
+        "title": "Customer Security Assurance Analyst"
+    },
+    "Lightspeed commerce:10aa6de4-5439-44b8-8f21-ff90bdaacef3": {
+        "title": "Inbound Sales Development Representative"
+    },
+    "Lightspeed commerce:db4188ae-94d8-46b5-ab40-5d75dd44e190": {
+        "title": "Inbound Sales Development Representative"
+    },
+    "Ramp:add8bb4a-f618-44f9-9874-81b32d7d862b": {
+        "title": "Business Development Representative | Inbound - Canada"
+    },
+    "Ramp:164c8051-fe1b-456a-9ca2-bfb201b34cd5": {
+        "title": "Senior Strategic Events Manager"
+    },
+    "Loopio:960fc9e3-a884-4261-b8d8-39ffde817693": {
+        "title": "Customer Support Specialist I"
+    },
+    "Equitable:21079": {
+        "title": "Group Underwriting Assistant (Group Issue) "
+    },
+    "Equitable:21086": {
+        "title": "Copywriter Brand & Advertising"
+    },
+    "Equitable:21103": {
+        "title": "Director, Enablement and Business Architecture"
+    },
+    "Converge Technology Solutions:3526": {
+        "title": "Partner Growth Manager - HP"
+    },
+    "eSentire:6043": {
+        "title": "Senior Manager, Account Management"
+    },
+    "eSentire:6047": {
+        "title": "Senior Manager, Account Management"
+    },
+    "Dayforce:105846": {
+        "title": "Payroll Specialist"
+    },
+    "Dayforce:105853": {
+        "title": "Payroll Specialist"
+    },
+    "Dayforce:105862": {
+        "title": "(PHL) Network Operations Centre Intern (Cybersecurity Operations) 6 Months"
+    },
+    "Dayforce:105863": {
+        "title": "(PHL) Network Operations Centre Intern (Cybersecurity Operations) 6 Months"
+    },
+    "Dayforce:105864": {
+        "title": "(PHL) Network Operations Centre Intern (Cybersecurity Operations) 6 Months"
+    },
+    "Dayforce:105887": {
+        "title": "Payroll Specialist III"
+    },
+    "Dayforce:105888": {
+        "title": "Payroll Specialist III"
+    },
+    "Anduril:5286702007": {
+        "title": "2027 Program Manager Intern"
+    },
+    "Anduril:5327668007": {
+        "title": "Actuation Test Engineer"
+    },
+    "Anduril:5322260007": {
+        "title": "Assistant Facility Security Officer"
+    },
+    "Anduril:5327483007": {
+        "title": "Camera Test Engineer"
+    },
+    "Anduril:5327330007": {
+        "title": "Capability Analyst"
+    },
+    "Anduril:5327440007": {
+        "title": "Chief Engineer, Radar Systems"
+    },
+    "Anduril:5308838007": {
+        "title": "CNC - Burn Table Technician, Maritime"
+    },
+    "Anduril:5328043007": {
+        "title": "Customs Compliance Manager"
+    },
+    "Anduril:5327842007": {
+        "title": "Director, European Communications"
+    },
+    "Anduril:5328148007": {
+        "title": "Director, European Communications"
+    },
+    "Anduril:5328045007": {
+        "title": "Export Operations Associate"
+    },
+    "Anduril:5281994007": {
+        "title": "Forward Deployed Senior Technical Program Manager"
+    },
+    "Anduril:5322099007": {
+        "title": "Integration & Test Engineer, Mechanical"
+    },
+    "Anduril:5322101007": {
+        "title": "Integration & Test Technician"
+    },
+    "Anduril:5299141007": {
+        "title": "Lead Actuation Test Technician "
+    },
+    "Anduril:5327741007": {
+        "title": "Lead Industrial Engineer, Supply Chain NPI & Program Launch"
+    },
+    "Anduril:5327746007": {
+        "title": "Lead Operations Engineer, Supply Chain NPI & Program Launch"
+    },
+    "Anduril:5328111007": {
+        "title": " Manager, Manufacturing Operations, Air Dominance and Strike"
+    },
+    "Anduril:5318920007": {
+        "title": "Manufacturing Engineer, Barracuda Energetics Integration"
+    },
+    "Anduril:5328219007": {
+        "title": "Manufacturing Engineer, Radar Systems"
+    },
+    "Anduril:5326935007": {
+        "title": "Manufacturing Test Engineer - Product & Integration Test"
+    },
+    "Anduril:5297008007": {
+        "title": "Product Support Engineer"
+    },
+    "Anduril:5326900007": {
+        "title": "Quality Specialist"
+    },
+    "Anduril:5324397007": {
+        "title": "Senior Construction Project Manager"
+    },
+    "Anduril:5301982007": {
+        "title": "Senior Electrical Engineer, Ground Maneuver"
+    },
+    "Anduril:5327752007": {
+        "title": "Senior Manager, Material Readiness & Division Performance"
+    },
+    "Anduril:5327894007": {
+        "title": "Senior Manufacturing Engineer, Electro-Mechanical"
+    },
+    "Anduril:5303895007": {
+        "title": "Senior Manufacturing Engineer, RF"
+    },
+    "Anduril:5327157007": {
+        "title": "Senior Mission Software Engineer"
+    },
+    "Anduril:5328223007": {
+        "title": "Senior Production Software Engineer, Radar Systems"
+    },
+    "Anduril:5327686007": {
+        "title": "Senior Product Manager, Program Protection"
+    },
+    "Anduril:5328213007": {
+        "title": "Senior Product Support Engineer"
+    },
+    "Anduril:5277868007": {
+        "title": "Senior Project Engineer - Mission Autonomy"
+    },
+    "Anduril:5321469007": {
+        "title": "Senior Systems Engineer, UK Air Defense"
+    },
+    "Anduril:5327616007": {
+        "title": "Senior Test Pilot, sUAS"
+    },
+    "Anduril:5327905007": {
+        "title": "Software Engineer"
+    },
+    "Anduril:5327747007": {
+        "title": "Software Engineer, Radar"
+    },
+    "Anduril:5327912007": {
+        "title": "Staff Material Flow Engineer, Finished Goods Deployments "
+    },
+    "Anduril:5322097007": {
+        "title": "Systems Integration & Test"
+    },
+    "Anduril:5327653007": {
+        "title": "Technology Release & Foreign Disclosure Program Manager"
+    },
+    "Anduril:5327578007": {
+        "title": "Test Operations Manager"
+    },
+    "Anduril:5326294007": {
+        "title": "Test Site Specialist"
+    },
+    "Anduril:5325786007": {
+        "title": "Warehouse Associate"
+    },
+    "Kodiak Robotics:4555602009": {
+        "title": "Director of Equity Administration"
+    },
+    "Skild AI:5512245008": {
+        "title": "Security Engineer"
+    },
+    "Latitude AI:8487498": {
+        "title": "Platform Triage Associate I - Contract"
+    },
+    "Torc Robotics:8985461002": {
+        "title": "ML Engineer, II - Tracking"
+    },
+    "Torc Robotics:8985459002": {
+        "title": "Software Engineer, II - Camera Model"
+    },
+    "Torc Robotics:8985463002": {
+        "title": "Software Engineer, II - Tracking"
+    },
+    "Anthropic:5511626008": {
+        "title": "Customer Program Manager, Campaigns"
+    },
+    "Anthropic:5511571008": {
+        "title": "Director, State & Local Tax"
+    },
+    "Anthropic:5504358008": {
+        "title": "Enterprise Account Executive, Tech"
+    },
+    "Anthropic:5510796008": {
+        "title": "Finance Systems Analyst, Tax"
+    },
+    "Anthropic:5510279008": {
+        "title": "Legal Operations Engineer"
+    },
+    "Anthropic:5511630008": {
+        "title": "Policy Development, Safety Practices & Standards"
+    },
+    "Anthropic:5509998008": {
+        "title": "Program Manager, Equity Programs"
+    },
+    "Anthropic:5510792008": {
+        "title": "Scaled Adoption Manager"
+    },
+    "Anthropic:5511483008": {
+        "title": "Scaled Enablement Program Manager"
+    },
+    "Anthropic:5512137008": {
+        "title": "SOX and Internal Audit Lead, IT"
+    },
+    "Anthropic:5510789008": {
+        "title": "Transaction Specialist"
+    },
+    "Scale AI:4764342005": {
+        "title": "Senior Full-Stack Software Engineer (Defense), GPS"
+    },
+    "IMC Trading:4439303101": {
+        "title": "Equity Alpha Researcher"
+    },
+    "DRW:8488767": {
+        "title": "HPC Solutions Engineer - Enterprise Infrastructure"
+    },
+    "DRW:8477538": {
+        "title": "Senior Vulnerability Management Analyst"
+    },
+    "SpaceX:8986038002": {
+        "title": "Acoustic Engineer"
+    },
+    "SpaceX:8977587002": {
+        "title": "Antenna Engineer, Satellites (Starlink)"
+    },
+    "SpaceX:8987259002": {
+        "title": "Boilermaker, Mobile Construction "
+    },
+    "SpaceX:8987492002": {
+        "title": "Build Reliability Engineer (Starship Structures)"
+    },
+    "SpaceX:8985639002": {
+        "title": "Carrier Relations Engineer"
+    },
+    "SpaceX:8986122002": {
+        "title": "Communication Manager, Lead Lifecycle (LATAM)"
+    },
+    "SpaceX:8986103002": {
+        "title": "Communications Manager, Lead Lifecycle (Global)"
+    },
+    "SpaceX:8987171002": {
+        "title": "Electrician, Mobile Construction"
+    },
+    "SpaceX:8987366002": {
+        "title": "Electromagnetic Effects Test Engineer (Space Environments)"
+    },
+    "SpaceX:8986892002": {
+        "title": "Fiber Operations Technician, Data Center"
+    },
+    "SpaceX:8987177002": {
+        "title": "Foreman, Mobile Construction"
+    },
+    "SpaceX:8986891002": {
+        "title": "Foreman, Welding (ArmyX)"
+    },
+    "SpaceX:8987261002": {
+        "title": "Full Stack Software Engineer (CI/CD)"
+    },
+    "SpaceX:8975383002": {
+        "title": "Hardware Test Engineer (Starlink)"
+    },
+    "SpaceX:8987671002": {
+        "title": "Human Resources Business Partner (Supply Chain)"
+    },
+    "SpaceX:8985594002": {
+        "title": "Industrial Engineer (Starship) "
+    },
+    "SpaceX:8987236002": {
+        "title": "Instrumentation & Controls Technician, Mobile Construction "
+    },
+    "SpaceX:8987260002": {
+        "title": "Ironworker, Mobile Construction "
+    },
+    "SpaceX:8987673002": {
+        "title": "Manager, Data Center Operations"
+    },
+    "SpaceX:8987253002": {
+        "title": "Millwright (Gas/Steam Turbines), Mobile Construction "
+    },
+    "SpaceX:8987656002": {
+        "title": "Network Operations Technician (Starlink Mobile)"
+    },
+    "SpaceX:8987661002": {
+        "title": "Onboarding Specialist"
+    },
+    "SpaceX:8983762002": {
+        "title": "Physical Security Technology Manager (Genetec)"
+    },
+    "SpaceX:8987149002": {
+        "title": "Pipe Welder, Mobile Construction"
+    },
+    "SpaceX:8986165002": {
+        "title": "Principal Security Software Engineer (Starshield) "
+    },
+    "SpaceX:8986160002": {
+        "title": "Principal Security Software Engineer (Starshield) "
+    },
+    "SpaceX:8986175002": {
+        "title": "Product Counsel, Starlink"
+    },
+    "SpaceX:8982003002": {
+        "title": "Product Counsel, Starlink"
+    },
+    "SpaceX:8987452002": {
+        "title": "Recruiter, Go-To-Market (SpaceXSI)"
+    },
+    "SpaceX:8987648002": {
+        "title": "Sales Operations Manager (Starlink Local Sales)"
+    },
+    "SpaceX:8985662002": {
+        "title": "Software Engineer, Ground Network Systems (Starlink)"
+    },
+    "SpaceX:8987265002": {
+        "title": "Sr. Counsel, Construction, Real Estate and EPC"
+    },
+    "SpaceX:8987267002": {
+        "title": "Sr. Counsel, Construction, Real Estate and EPC"
+    },
+    "SpaceX:8984316002": {
+        "title": "Sr. Counsel, Construction, Real Estate and EPC"
+    },
+    "SpaceX:8987266002": {
+        "title": "Sr. Counsel, Construction, Real Estate and EPC"
+    },
+    "SpaceX:8987212002": {
+        "title": "Sr. Counsel, Environmental "
+    },
+    "SpaceX:8987214002": {
+        "title": "Sr. Counsel, Environmental "
+    },
+    "SpaceX:8987213002": {
+        "title": "Sr. Counsel, Environmental "
+    },
+    "SpaceX:8987217002": {
+        "title": "Sr. Counsel, Environmental "
+    },
+    "SpaceX:8977460002": {
+        "title": "Sr. Counsel, Environmental "
+    },
+    "SpaceX:8987235002": {
+        "title": "Sr. Global Supply Manager"
+    },
+    "SpaceX:8986227002": {
+        "title": "Sr. PCB Manufacturing Engineer"
+    },
+    "SpaceX:8986225002": {
+        "title": "Sr. Supplier Development Engineer (PCB/PCBA) "
+    },
+    "SpaceX:8987175002": {
+        "title": "Superintendent, Mobile Construction "
+    },
+    "SpaceX:8987242002": {
+        "title": "Supervisor, Mobile Construction "
+    },
+    "SpaceX:8987247002": {
+        "title": "Technician, Mobile Construction "
+    },
+    "SpaceX:8987251002": {
+        "title": "Technician, Mobile Construction "
+    },
+    "Rocket Lab:8234782003": {
+        "title": "Office Administrator"
+    },
+    "Rocket Lab:8208935003": {
+        "title": "Precision Finishing Technician III, Deburr - B Shift "
+    },
+    "Rocket Lab:8235789003": {
+        "title": "Principal Engineer - TS/SCI Clearance"
+    },
+    "Rocket Lab:8234620003": {
+        "title": "Senior FPGA Engineer I"
+    },
+    "Rocket Lab:8035748003": {
+        "title": "Senior Welder - C Shift "
+    },
+    "Rocket Lab:8236483003": {
+        "title": "Wastewater Technician, all levels - Day Shift (B)"
+    },
+    "Cloudflare:8420352": {
+        "title": "Account Executive, Commercial"
+    },
+    "Cloudflare:8477530": {
+        "title": "Senior Account Executive, Startups (Bay Area)"
+    },
+    "Cloudflare:8489170": {
+        "title": "Senior Certificate Authority Process Engineer"
+    },
+    "Cloudflare:8476869": {
+        "title": "Senior Forward Deployed Engineer"
+    },
+    "Robinhood:8348044": {
+        "title": "Applications Engineer, Corporate Systems"
+    },
+    "Robinhood:8430135": {
+        "title": "Compliance Testing & Monitoring Senior Specialist"
+    },
+    "Figma:6291419004": {
+        "title": "Communications Manager (S\u00e3o Paulo, Brazil)"
+    },
+    "Figma:6286031004": {
+        "title": "Events Manager, Partnerships"
+    },
+    "Figma:6290543004": {
+        "title": "HRIS Program Manager, Integrations"
+    },
+    "Mercury:6293627004": {
+        "title": "Senior Engineering Manager - Fraud"
+    },
+    "Mercury:6291979004": {
+        "title": "Staff Product Designer - Personal Banking"
+    },
+    "GitLab:8981301002": {
+        "title": "Counsel, Senior Compliance Specialist "
+    },
+    "GitLab:8986265002": {
+        "title": "Recruiter, Sales (EMEA) - German Speaking"
+    },
+    "GitLab:8971680002": {
+        "title": "Senior Solutions Architect, LATAM Public Sector"
+    },
+    "GitLab:8976711002": {
+        "title": "Staff Forward Deployed Engineer "
+    },
+    "GitLab:8982284002": {
+        "title": "Staff Product Manager, AI Custom Models"
+    },
+    "GitLab:8987324002": {
+        "title": "Staff Product Manager, Authentication"
+    },
+    "GitLab:8986627002": {
+        "title": "Strategic Account Executive - Spain"
+    },
+    "Reddit:8263445": {
+        "title": "Backend Engineer III, User Safety"
+    },
+    "Reddit:8487952": {
+        "title": "Global Head of Partner Enablement"
+    },
+    "Reddit:8403042": {
+        "title": "Global Head of Partner Enablement"
+    },
+    "Reddit:8465367": {
+        "title": "Marketing Science Manager"
+    },
+    "Reddit:8487714": {
+        "title": "Senior Marketing Science Partner, App Dev - EMEA"
+    },
+    "Reddit:8487237": {
+        "title": "Senior Marketing Science Partner - DACH"
+    },
+    "Reddit:8487219": {
+        "title": "Senior Marketing Science Partner - EMEA"
+    },
+    "Reddit:8486463": {
+        "title": "Staff Engineer, Ads Recommendations and Forecasting"
+    },
+    "Reddit:8477534": {
+        "title": "Staff Machine Learning Engineer, Ads"
+    },
+    "Discord:8987422002": {
+        "title": "QA Automation Engineer, Oracle ERP"
+    },
+    "Geotab:5500359008": {
+        "title": "Senior Adoption & Retention Strategy Manager"
+    },
+    "Geotab:5462482008": {
+        "title": "Solutions Engineering Intern - Madrid "
+    },
+    "Carta:8236397003": {
+        "title": "Senior IT Systems Engineer II"
+    },
+    "Tenstorrent:5324902007": {
+        "title": "RTL Engineer, Die-to-Die Link Layer"
+    },
+    "Tenstorrent:5327994007": {
+        "title": "Senior Recruiter, Early Talent"
+    },
+    "May Mobility:8986778002": {
+        "title": "Sr. Machine Learning Engineer II - Mapping"
+    },
+    "League Inc:6293200004": {
+        "title": "Senior Business Development Representative"
+    },
+    "Twilio:8478015": {
+        "title": "AV & Event Engineer"
+    },
+    "Twilio:8447758": {
+        "title": "Principal Product Manager"
+    },
+    "Twilio:8486557": {
+        "title": "Senior Strategic Account Executive, ISV"
+    },
+    "Twilio:8435213": {
+        "title": "Technical Support Engineer 2"
+    },
+    "Vercel:6293501004": {
+        "title": "Solutions Architect Lead, Japan"
+    },
+    "coinbase:8470800": {
+        "title": "Associate Creative Director, Copywriter"
+    },
+    "coinbase:8460673": {
+        "title": "Compliance Senior Associate"
+    },
+    "coinbase:8417743": {
+        "title": "Senior Compliance Asssociate"
+    },
+    "coinbase:8475722": {
+        "title": "Senior Software Engineer, Consumer - Onboarding"
+    },
+    "coinbase:8401028": {
+        "title": "Software Engineer (Prime Spot)"
+    },
+    "DoorDash (USA):8488119": {
+        "title": "Account Manager, CPG"
+    },
+    "DoorDash (USA):8487804": {
+        "title": "Account Manager, CPG"
+    },
+    "DoorDash (USA):8487780": {
+        "title": "Account Manager, CPG"
+    },
+    "DoorDash (USA):8487768": {
+        "title": "Account Manager, CPG"
+    },
+    "DoorDash (USA):8487306": {
+        "title": "Account Manager, CPG"
+    },
+    "DoorDash (USA):8393356": {
+        "title": "Director, Product Design (IC), Merchant"
+    },
+    "DoorDash (USA):8487105": {
+        "title": "District Manager - Dashmart"
+    },
+    "DoorDash (USA):7768489": {
+        "title": "DoorDash for Business Support Representative"
+    },
+    "DoorDash (USA):8489430": {
+        "title": "Manager, Global Strategic Sourcing & Category Management, Corporate Services (BPO)"
+    },
+    "DoorDash (USA):8487792": {
+        "title": "Senior Associate, Retail Partnerships"
+    },
+    "DoorDash (USA):8491494": {
+        "title": "Senior Associate, Sales Strategy & Operations"
+    },
+    "DoorDash (USA):8492200": {
+        "title": "Senior Manager, Dashpass Strategy & Operations, New Growth Bets"
+    },
+    "DoorDash (USA):4441693": {
+        "title": "Shift Lead - Lansing"
+    },
+    "Versaterm:5480839008": {
+        "title": "Marketing Operations Manager"
+    },
+    "Zoox:cbdd3e67-ad02-431c-a852-3eb586e96628": {
+        "title": "Manufacturing Equipment Engineer - General Assembly"
+    },
+    "Zoox:8c5a323a-42be-4ec0-982d-cf72d7d0efee": {
+        "title": "Senior Land Use & Entitlements Manager"
+    },
+    "Zoox:2a958af6-aa18-4bf3-b7b1-bd0d557dd2ba": {
+        "title": "Senior Team Lead, Vehicle Technicians (1st Shift)"
+    },
+    "Zoox:83e431ee-15d4-4f3f-b884-e96242829689": {
+        "title": "Senior/Staff Manufacturing Equipment Engineer - Body-in-White (BIW)"
+    },
+    "Zoox:36c2b019-b454-42e2-a6df-577ae3cdc22f": {
+        "title": "Senior/Staff Manufacturing Equipment Engineer - High Voltage Battery"
+    },
+    "Zoox:769beb83-d5a1-4377-a629-074b4fc9cf33": {
+        "title": "Team Lead, Ground Operations (2nd Shift)"
+    },
+    "Zoox:a9d01083-406f-4517-8312-d1e6eb438f92": {
+        "title": "Team Lead, Vehicle Operations (3rd Shift)"
+    },
+    "Dexterity:323d144c-e0a0-4a7f-99d6-b587899e2a0a": {
+        "title": "Sr. Manager, Field Service Operations"
+    },
+    "Palantir:e8576397-de3b-41dd-8c34-34cad0e2ad4f": {
+        "title": "Administrative Business Partner - UK Government"
+    },
+    "Palantir:ae1addd8-f7f2-4ff5-b963-7ffb63f496e0": {
+        "title": "Senior Government Contracts Strategist"
+    },
+    "Magnet Forensics:ce4e3edd-3657-4487-acd7-e52ac811b6be": {
+        "title": "Join Our Sales Development Representative Pipeline!"
+    },
+    "Bright Machines:0e8e9262-0597-4068-ac9d-42d06664fff9": {
+        "title": "Robotics Engineering Intern"
+    },
+    "Magellan Aerospace:2385": {
+        "title": "Junior Internal Auditor (Finance and Accounting) New Grads Welcome!"
+    },
+    "Magellan Aerospace:2718": {
+        "title": "Operations Manager"
+    },
+    "Scotiabank:282278": {
+        "title": "(Future Opportunities) Financial Planner, Scotia Financial Planning - Montreal West"
+    },
+    "Scotiabank:281820": {
+        "title": "Administrator, Regulatory Oversight"
+    },
+    "Scotiabank:280705": {
+        "title": "Analyst, Corporate Credit Services - GWO"
+    },
+    "Scotiabank:282258": {
+        "title": "Assistant Manager - Saddleridge branch, Calgary AB"
+    },
+    "Scotiabank:281800": {
+        "title": "Assistant Manager, Trade Support, Middle Office (GWO)"
+    },
+    "Scotiabank:282218": {
+        "title": "Customer Experience Associate - 510 Burrad Street, Vancouver, BC(26.25Hours/Week)"
+    },
+    "Scotiabank:281977": {
+        "title": "Customer Experience Associate - Wesleyville branch, NFLD (18.75 hours per week)"
+    },
+    "Scotiabank:282310": {
+        "title": "Customer Experience Associate- Brandon Main Branch, MB"
+    },
+    "Scotiabank:282346": {
+        "title": "Customer Experience Associate- Saskatoon CBC &amp; Main Branch, Saskatoon, SK"
+    },
+    "Scotiabank:282294": {
+        "title": "Financial Advisor - Mission BC"
+    },
+    "Scotiabank:282193": {
+        "title": "Financial Advisor - Saskatoon CBC Main Branch, SK"
+    },
+    "Scotiabank:280690": {
+        "title": "Financial Advisor - Stephenville, Newfoundland"
+    },
+    "Scotiabank:282180": {
+        "title": "Financial Advisor - Vankleek Hill, ON"
+    },
+    "Scotiabank:282330": {
+        "title": "Financial Planner, Scotia Financial Planning (Ranchlands, Tuscany &amp; Sagehill)"
+    },
+    "Scotiabank:282331": {
+        "title": "Financial Planner, Scotia Financial Planning (Saddle Ridge &amp; Castleridge)"
+    },
+    "Scotiabank:282339": {
+        "title": "Funding Validation Officer - Automotive Finance - Hamilton or Anjou- French speaking"
+    },
+    "Scotiabank:281645": {
+        "title": "Manager, Employee Preparedness"
+    },
+    "Scotiabank:281961": {
+        "title": "Manager, Insider Threat"
+    },
+    "Scotiabank:282014": {
+        "title": "Manager, Physical Threat Intelligence"
+    },
+    "Scotiabank:282306": {
+        "title": "Manager, Risk Management Audit"
+    },
+    "Scotiabank:282234": {
+        "title": "Officer Mortgage Operations"
+    },
+    "Scotiabank:281776": {
+        "title": "Premium Relationship Officer"
+    },
+    "Scotiabank:281727": {
+        "title": "Principal Engineer, Security Engineering"
+    },
+    "Scotiabank:281728": {
+        "title": "Principal Security Architect, Data Platform Security"
+    },
+    "Scotiabank:282188": {
+        "title": "ScotiaMcLeod Branch Systems Administrator - North York, ON"
+    },
+    "Scotiabank:265161": {
+        "title": "ScotiaMcLeod Investment Associate, Montreal, QC"
+    },
+    "Scotiabank:280764": {
+        "title": "Scrum Master-Cash Management Technology"
+    },
+    "Scotiabank:282262": {
+        "title": "Senior Analyst, Client Onboarding, Global Banking &amp; Markets (12-Month Contract GWO)"
+    },
+    "Scotiabank:282220": {
+        "title": "Senior Financial Advisor - Courtenay Branch - Courtenay, BC"
+    },
+    "Scotiabank:282238": {
+        "title": "Senior Financial Advisor - Salmon Arm, British Columbia"
+    },
+    "Scotiabank:282246": {
+        "title": "Senior Investment &amp; Personal Banking Specialist 6 Trainee-Rue St. Jacques Ouest, Quebec"
+    },
+    "Scotiabank:281152": {
+        "title": "Senior Lending Advisor - \tGreenwood Mall, Nova Scotia (18-month contract)"
+    },
+    "Scotiabank:282181": {
+        "title": "Senior Manager, Client Onboarding Product, Toronto"
+    },
+    "Scotiabank:281213": {
+        "title": "Strategy Governance Coordinator (Bilingual - Spanish &amp; English)"
+    },
+    "Scotiabank:281753": {
+        "title": "Total Wealth Planning Associate , Scotia Wealth Management - Calgary, AB"
+    },
+    "Canva:6000000001653938": {
+        "title": "Design Lead Content Creative Education"
+    },
+    "Canva:6000000001652071": {
+        "title": "Mid-Market Account Executive (German Speaking)"
+    },
+    "General Dynamics Mission Systems:744000167290729": {
+        "title": "Copy of Human Factors Engineering Analyst"
+    },
+    "General Dynamics Mission Systems:744000167290549": {
+        "title": "Human Factors Engineering Analyst"
+    },
+    "Ubisoft:744000167286719": {
+        "title": "Concepteur\u00b7trice d\u2019exp\u00e9rience utilisateur \u2013 Rainbow Six Siege"
+    },
+    "Ubisoft:744000167276389": {
+        "title": "Security Specialist \u2013 Application Security (H/F/NB)"
+    },
+    "Ubisoft:744000167274174": {
+        "title": "Consumer Products Manager - LATAM "
+    },
+    "Ubisoft:744000167239737": {
+        "title": "UI Designer Assistant \u2013 Stage 6 mois \u2013 The Crew Motorfest (F/H/NB)"
+    },
+    "Ubisoft:744000167141563": {
+        "title": "Associate Director Quality"
+    },
+    "Assent:744000167257419": {
+        "title": "Implementation Consultant"
+    },
+    "Klick Health:744000167265539": {
+        "title": "VP, Media Strategy and Planning"
+    },
+    "Bombardier:17015": {
+        "title": "Inspector"
+    },
+    "Bombardier:16973": {
+        "title": "Section Chief"
+    },
+    "Bombardier:17053": {
+        "title": "Technical Expert Senior, Engineering - Defense"
+    },
+    "Bombardier:16964": {
+        "title": "Technical Expert Senior, Engineering - Structures Design"
+    },
+    "SAP Vancouver:459677": {
+        "title": "Senior Data Scientist"
+    },
+    "Ericsson:795866": {
+        "title": "AI Developer - Hardware Digital"
+    },
+    "Ericsson:796343": {
+        "title": "Cloud Support Professional"
+    },
+    "Ericsson:796025": {
+        "title": "Customer Project Manager"
+    },
+    "Ericsson:795753": {
+        "title": "Domain Sales Support Manager KSA"
+    },
+    "Ericsson:796363": {
+        "title": "D\u00e9veloppeur logiciel natif d&#39;IA"
+    },
+    "Ericsson:796491": {
+        "title": "Field Dispatch Engineer"
+    },
+    "Ericsson:795402": {
+        "title": "Head of MA Data and Privacy Legal"
+    },
+    "Ericsson:795324": {
+        "title": "Head of MA Data and Privacy Legal"
+    },
+    "Ericsson:795156": {
+        "title": "Network Engineer IP-Security"
+    },
+    "Ericsson:796299": {
+        "title": "Plateforme de d\u00e9veloppement AI-Native"
+    },
+    "Ericsson:795842": {
+        "title": "Procurement Services Agent"
+    },
+    "Ericsson:795242": {
+        "title": "Project Manager, Digital Transformation &amp; Adoption | Early Career Program"
+    },
+    "Ericsson:793592": {
+        "title": "Senior Business Development Manager"
+    },
+    "Ericsson:795432": {
+        "title": "Solution Marketing Manager | Early Career Program"
+    },
+    "Ericsson:793754": {
+        "title": "Technical Authority Expert CIAM"
+    },
+    "MNP Digital:e5c283f3-8b0f-4313-833f-befd33fa0c34": {
+        "title": "Senior Accounting Technician, Assurance and Accounting"
+    },
+    "MNP Digital:1924f5f3-5bc7-4b75-9940-8ad3f255b7a6": {
+        "title": "Manager, Assurance and Accounting - Private Enterprise Services"
+    },
+    "Genetec:3B1BCD2592": {
+        "title": "Regional Marketing Manager, ANZ"
+    },
+    "March Networks:23DC0E1FD3": {
+        "title": "Logistics Coordinator"
+    },
+    "Salesforce:/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173": {
+        "title": "Director, Technical Consulting (Data & AI)"
+    },
+    "Salesforce:/job/Ontario---Remote/Account-Executive--Data---Canadian-Federal-Government_JR361790": {
+        "title": "Account Executive, Data \u2013 Canadian Federal Government"
+    },
+    "Salesforce:/job/California---San-Francisco/Sr-Director-Product-Design---Messaging_JR369201-1": {
+        "title": "Sr Director Product Design , Messaging"
+    },
+    "Salesforce:/job/California---San-Francisco/Account-Executive---Contentful_JR371766": {
+        "title": "Account Executive - Contentful"
+    },
+    "Salesforce:/job/California---Remote/Senior-Marketing-Designer_JR370382": {
+        "title": "Senior Marketing Designer"
+    },
+    "Salesforce:/job/California---Remote/Account-Solution-Engineer_JR372474": {
+        "title": "Account Solution Engineer"
+    },
+    "Salesforce:/job/New-York---New-York/Enagement-Manager_JR372314": {
+        "title": "Enagement Manager"
+    },
+    "Salesforce:/job/California---San-Francisco/VP--AMERS-Sales-Hub-Leader_JR372486": {
+        "title": "VP, AMERS Sales Hub Leader"
+    },
+    "Salesforce:/job/California---San-Francisco/Director--Revenue-Analytics---Infrastructure_JR371316": {
+        "title": "Director, Revenue Analytics & Infrastructure"
+    },
+    "Salesforce:/job/Saudi-Arabia---Riyadh/Principal-Solution-Engineer---KSA_JR372224": {
+        "title": "Principal Solution Engineer - KSA"
+    },
+    "Salesforce:/job/California---San-Francisco/Senior-Manager--Financial-Planning---Analysis_JR370494": {
+        "title": "Senior Manager, Financial Planning & Analysis"
+    },
+    "Salesforce:/job/District-of-Columbia---Washington/CS-Enablement-Manager--Qualified_JR371448": {
+        "title": "CS Enablement Manager- Qualified"
+    },
+    "Salesforce:/job/California---San-Francisco/Customer-Operations-Director---Qualified_JR371450": {
+        "title": "Customer Operations Director - Qualified"
+    },
+    "Salesforce:/job/New-York---New-York/Named-Account-Executive--Mid-Market--Non-Profit_JR372469": {
+        "title": "Named Account Executive, Mid-Market: Non-Profit"
+    },
+    "Salesforce:/job/Virginia---Mclean/Senior-Account-Executive--Tableau--Department-of-War_JR372322": {
+        "title": "Senior Account Executive, Tableau, Department of War"
+    },
+    "Salesforce:/job/Germany---Munich/Lead-Slack-Solution-Engineer--Germany---Austria_JR372352": {
+        "title": "Lead Slack Solution Engineer, Germany & Austria"
+    },
+    "Salesforce:/job/India---Bangalore/Senior-Manager--Workplace-Events_JR372353": {
+        "title": "Senior Manager, Workplace Events"
+    },
+    "Salesforce:/job/Brazil---Sao-Paulo/Territory-Account-Executive_JR372445-1": {
+        "title": "Territory Account Executive"
+    },
+    "Salesforce:/job/United-Kingdom---London/Named-Account-Executive---Local-Gov_JR371765": {
+        "title": "Named Account Executive - Local Gov"
+    },
+    "Salesforce:/job/France---Paris/VP--EMEA-Government-Affairs_JR372386": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Switzerland---Zurich/VP--EMEA-Government-Affairs_JR372385": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Sweden---Stockholm/VP--EMEA-Government-Affairs_JR372383": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Spain---Madrid/VP--EMEA-Government-Affairs_JR372382": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Portugal---Lisbon/VP--EMEA-Government-Affairs_JR372381": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Norway---Oslo/VP--EMEA-Government-Affairs_JR372380": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Netherlands---Amsterdam/VP--EMEA-Government-Affairs_JR372379": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Ireland---Dublin/VP--EMEA-Government-Affairs_JR372376": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Germany---Munich/VP--EMEA-Government-Affairs_JR372375": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Finland---Espoo/VP--EMEA-Government-Affairs_JR372374": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Denmark---Copenhagen/VP--EMEA-Government-Affairs_JR372373": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/Belgium---Brussels/VP--EMEA-Government-Affairs_JR372369": {
+        "title": "VP, EMEA Government Affairs"
+    },
+    "Salesforce:/job/India---Mumbai/Solution-Builder--Technical-Builder----MUM_JR371414": {
+        "title": "Solution Builder (Technical Builder) _ MUM"
+    },
+    "Salesforce:/job/California---San-Francisco/Sr-Manager-Director--Product-Management--Agent-Fabric-Adoption--MuleSoft-_JR371462": {
+        "title": "Sr. Manager/Director, Product Management, Agent Fabric Adoption (MuleSoft)"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927": {
+        "title": "Software Development Engineer II"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Director--Product-Design---Comms_R-112096": {
+        "title": "Director, Product Design \u2013 Comms"
+    },
+    "Expedia Group:/job/Brazil---Sao-Paulo/Associate-Account-Manager_R-110875-1": {
+        "title": "Associate Account Manager"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111585-2": {
+        "title": "Software Development Engineer III"
+    },
+    "Expedia Group:/job/USA---California---West-Hollywood/Account-Manager-I_R-111831": {
+        "title": "Account Manager I"
+    },
+    "Expedia Group:/job/Spain---Madrid/Senior-Business-Programs-Manager_R-111897": {
+        "title": "Senior Business Programs Manager"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Lifecycle-Marketing-Director_R-111942-1": {
+        "title": "Director, CRM Lifecycle Marketing"
+    },
+    "Expedia Group:/job/Washington---Seattle-Campus/Senior-Manager--Software-Development-Engineering_R-112093": {
+        "title": "Senior Manager, Software Development Engineering"
+    },
+    "EXFO:/job/Quebec-City-QC-Canada/Responsable-de-produits_R-100680": {
+        "title": "Product Line Manager"
+    },
+    "Capital One:/job/McLean-VA/Cloud-Engineer-4--Manager--IC---WISH---Cloud-Operations-Resilience-Engineering-_R1007778-1": {
+        "title": "Cloud Engineer 4 (Manager, IC) (WISH) (Cloud Operations Resilience Engineering)"
+    },
+    "Capital One:/job/McLean-VA/Cloud-Engineer-5--Sr-Manager--IC---WISH---Cloud-Operations-Resilience-Engineering-_R1007781-1": {
+        "title": "Cloud Engineer 5 (Sr Manager, IC) (WISH) (Cloud Operations Resilience Engineering)"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Data-Science---Applied-AI_R1007732-1": {
+        "title": "Senior Manager, Data Science - Applied AI"
+    },
+    "Capital One:/job/McLean-VA/Senior-Manager--Data-Science---Applied-AI_R1007743-1": {
+        "title": "Senior Manager, Data Science - Applied AI"
+    },
+    "Capital One:/job/McLean-VA/Sr-Administrative-Assistant---BankTech_R1007772-1": {
+        "title": "Sr. Administrative Assistant - BankTech"
+    },
+    "Capital One:/job/McLean-VA/Business-Manager---Retail-Bank-Organizations_R1007770-1": {
+        "title": "Business Manager - Retail Bank Organizations"
+    },
+    "Capital One:/job/Plano-TX/Auto-Affidavits-Sr-Coordinator---Onsite_R1007685-1": {
+        "title": "Auto Affidavits Sr. Coordinator - Onsite"
+    },
+    "Capital One:/job/San-Francisco--CA/Full-Stack-Engineer-4--Java--Python--AWS-_R1007060-1": {
+        "title": "Full Stack Engineer 4 (Java, Python, AWS)"
+    },
+    "Capital One:/job/New-York-NY/Full-stack-Engineer-4_R1007767-2": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/Plano-TX/Process-Manager---PULSE-Product-Process-Team_R1000758-2": {
+        "title": "Process Manager - PULSE Product Process Team"
+    },
+    "Capital One:/job/Plano-TX/Principal-Process-Manager---PULSE-Product-Process-Team_R1003305-1": {
+        "title": "Principal Process Manager - PULSE Product Process Team"
+    },
+    "Capital One:/job/Houston-TX/Sr-Associate--Process-Manager---Network-Disputes_R1007597-1": {
+        "title": "Sr Associate, Process Manager - Network Disputes"
+    },
+    "Capital One:/job/McLean-VA/Sr-Manager--Product-Management---Finance_R1007242-1": {
+        "title": "Sr Manager, Product Management - Finance"
+    },
+    "Capital One:/job/Los-Angeles-CA/Senior-Associate--Caf-Hospitality-Operations-Project-Manager--West-Coast----Retail-Bank_R1007749": {
+        "title": "Senior Associate, Caf\u00e9 Hospitality Operations Project Manager (West Coast) | Retail Bank"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Node--AWS-_R1007714-1": {
+        "title": "Full-stack Engineer 4 (TypeScript, Node, AWS)"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate---Campaign-Project-Management_R1007502": {
+        "title": "Principal Associate - Campaign Project Management"
+    },
+    "Capital One:/job/McLean-VA/Director--Technical-Program-Management_R1007630-1": {
+        "title": "Director, Technical Program Management"
+    },
+    "Capital One:/job/New-York-NY/Director--Technologist---Capital-One-Ventures_R1007747-2": {
+        "title": "Director, Technologist - Capital One Ventures"
+    },
+    "Capital One:/job/McLean-VA/Director--Full-Stack-Engineer_R1007648-1": {
+        "title": "Director, Full-Stack Engineer"
+    },
+    "Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1007592-2": {
+        "title": "Full-stack Engineer 4"
+    },
+    "Capital One:/job/McLean-VA/ESWE50_R1007202-1": {
+        "title": "ESWE50"
+    },
+    "Capital One:/job/McLean-VA/Senior-Business-Analyst--Retail-Bank-Enterprise-Payments_R1007729-1": {
+        "title": "Senior Business Analyst, Retail Bank Enterprise Payments"
+    },
+    "Capital One:/job/Plano-TX/Manager--Project-Management_R1007664-1": {
+        "title": "Manager, Project Management"
+    },
+    "Capital One:/job/McLean-VA/Principal-Data-Analyst---US-Card_R1007708-1": {
+        "title": "Principal Data Analyst - US Card"
+    },
+    "Capital One:/job/Richmond-VA/Director--Cyber-Security--Lending---Payments-_R1007615": {
+        "title": "Director, Cyber Security (Lending & Payments)"
+    },
+    "Capital One:/job/McLean-VA/Sr-Director--Technical-Program-Management---Card-Tech_R1007161-1": {
+        "title": "Sr. Director, Technical Program Management - Card Tech"
+    },
+    "Capital One:/job/McLean-VA/Senior-Associate--Horizontal-HR-Business-Partner_R1007334-2": {
+        "title": "Senior Associate, Horizontal HR Business Partner"
+    },
+    "Capital One:/job/McLean-VA/Business-Director--Fraud-Operations-Strategy---Analytics_R1007642-1": {
+        "title": "Business Director, Fraud Operations Strategy & Analytics"
+    },
+    "Capital One:/job/McLean-VA/Principal-Associate--Recruiter--Enterprise-Services_R1007638-1": {
+        "title": "Principal Associate, Recruiter- Enterprise Services"
+    },
+    "Capital One:/job/McLean-VA/Senior-Business-Analyst---Card-Loss-Forecast-and-Allowance_R1007666-1": {
+        "title": "Senior Business Analyst - Card Loss Forecast and Allowance"
+    },
+    "Capital One:/job/McLean-VA/Data-Engineer-4--Python-Scala-AWS-Pyspark-Snowflake-Databricks-Claude-_R1007510-1": {
+        "title": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)"
+    },
+    "Capital One:/job/San-Francisco--CA/Full-stack-Engineer-4--EDT-_R1007032-1": {
+        "title": "Full-stack Engineer 4 (EDT)"
+    },
+    "Capital One:/job/Mexico-City-Mexico/Associate--Recruiting_R1007513": {
+        "title": "Associate, Recruiting"
+    },
+    "Capital One:/job/McLean-VA/Business-Manager---Card-Loss-Forecast-and-Allowance_R1007667-2": {
+        "title": "Business Manager - Card Loss Forecast and Allowance"
+    },
+    "Capital One:/job/McLean-VA/Full-stack-Engineer-5--Shopping-Tech_R1007390-1": {
+        "title": "Full-stack Engineer 5, Shopping Tech"
+    },
+    "Capital One:/job/Plano-TX/Principal-Coordinator--Tech-Operations_R1007354-1": {
+        "title": "Principal Coordinator, Tech Operations"
+    },
+    "Capital One:/job/McLean-VA/Manager--Product-Management---FinOps_R1006907-2": {
+        "title": "Manager, Product Management - FinOps"
+    },
+    "Saildrone:4546754009": {
+        "title": "Vehicle Assembly & Service Technician - Tech Lead"
+    },
+    "Weights & Biases:4736314006": {
+        "title": "Data Center Security Initiatives Project Manager"
+    },
+    "Weights & Biases:4735927006": {
+        "title": "Portfolio Manager"
+    },
+    "Weights & Biases:4736347006": {
+        "title": "Senior Financial Analyst, Infrastructure"
+    },
+    "Weights & Biases:4736647006": {
+        "title": "Senior Hardware Technical Program Manager - Mechanical/Thermal"
+    },
+    "Hudson River Trading:8474130": {
+        "title": "Risk Manager - Equities"
+    },
+    "Datadog:8473393": {
+        "title": "Commercial Sales Engineer"
+    },
+    "Datadog:8474295": {
+        "title": "Director, Commercial Sales - LATAM (Portuguese-Speaking)"
+    },
+    "Datadog:8469588": {
+        "title": "Enterprise Sales Engineer"
+    },
+    "Datadog:8484543": {
+        "title": "Enterprise Sales Engineer - Israel"
+    },
+    "Datadog:8471177": {
+        "title": "Partner Marketing Manager - Technology Partnerships"
+    },
+    "Stripe:8398395": {
+        "title": "Account Executive - LATAM (Hunter)"
+    },
+    "Stripe:8485422": {
+        "title": "Employee Relations Partner"
+    },
+    "Stripe:8348332": {
+        "title": "Head of Sales, Payments APAC"
+    },
+    "Stripe:8486680": {
+        "title": "Monetization and Contract Success (MACS) Specialist"
+    },
+    "Stripe:8486948": {
+        "title": "Payments Fraud Investigator"
+    },
+    "Stripe:8486684": {
+        "title": "Security GRC, Staff Program Manager"
+    },
+    "Stripe:8477562": {
+        "title": "Solutions Architect, Canada"
+    },
+    "Stripe:8467496": {
+        "title": "Specialist Solutions Architect, Money Management "
+    },
+    "Stripe:8476324": {
+        "title": "Strategy & Operations Business Partner, International Renewals"
+    },
+    "Stripe:8384777": {
+        "title": "Technical Account Manager"
+    },
+    "MongoDB:8468298": {
+        "title": "Commercial Account Manager"
+    },
+    "MongoDB:8336793": {
+        "title": "Manager, Product Management, Atlas Clusters"
+    },
+    "MongoDB:8487283": {
+        "title": "Renewals Specialist (Italian Speaker)"
+    },
+    "MongoDB:8473744": {
+        "title": "Senior Business Operations & Strategy Analyst"
+    },
+    "MongoDB:8383896": {
+        "title": "Software Engineer 2, Atlas Growth Partner Integrations"
+    },
+    "MongoDB:8484523": {
+        "title": "Solutions Architect"
+    },
+    "MongoDB:8487846": {
+        "title": "Solutions Architect - Dutch Speaking"
+    },
+    "Pinterest:8457529": {
+        "title": "Manager, Protective Services & Crisis Management"
+    },
+    "Pinterest:8486227": {
+        "title": "Sr. Payroll Analyst"
+    },
+    "Pinterest:8430980": {
+        "title": "Sr. Software Engineer "
+    },
+    "Pinterest:8268923": {
+        "title": "Staff Machine Learning Engineer, Content Understanding "
+    },
+    "Asana:8304617": {
+        "title": "Designated Support Engineer NAMER"
+    },
+    "Asana:8465352": {
+        "title": "Internal Audit Manager"
+    },
+    "Asana:8418172": {
+        "title": "Part Time Workplace Coordinator - Vancouver"
+    },
+    "Brex:8987139002": {
+        "title": "Account Executive, Mid Market"
+    },
+    "Brex:8987131002": {
+        "title": "Account Executive, Mid Market"
+    },
+    "Brex:8983539002": {
+        "title": "Account Executive, Mid Market"
+    },
+    "Brex:8987132002": {
+        "title": "Account Executive, Mid Market"
+    },
+    "Brex:8983788002": {
+        "title": "Manager, Enterprise Implementation"
+    },
+    "Universal Robots:13342": {
+        "title": "Customer Production Support Engineer"
+    },
+    "Universal Robots:13336": {
+        "title": "Digital Verification Engineer (Teradyne, Costa Rica"
+    },
+    "Universal Robots:13340": {
+        "title": "Digital Verification Engineer (Teradyne, Costa Rica)"
+    },
+    "Universal Robots:13334": {
+        "title": "Hardware Engineer (Teradyne, Costa Rica)"
+    },
+    "Universal Robots:13335": {
+        "title": "Hardware Engineer (Teradyne, Costa Rica)"
+    },
+    "Universal Robots:13337": {
+        "title": "Senior Optical Engineer - PIC, Transceiver (Teradyne, Haifa, Israel)"
+    },
+    "Universal Robots:13338": {
+        "title": "Senior Optical Engineer - PIC, Transceiver (Teradyne, North Reading, MA)"
+    },
+    "Universal Robots:12854": {
+        "title": "Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)"
+    },
+    "Brain Corp:8986208002": {
+        "title": "Principal Cloud Engineer, GCP"
+    },
+    "Airbnb:8485832": {
+        "title": "Market Manager"
+    },
+    "Auvik Networks:8987519002": {
+        "title": "Staff AI AppSec Engineer"
+    },
+    "Auvik Networks:8987536002": {
+        "title": "Staff Software Developer - AI"
+    },
+    "Databricks:8984921002": {
+        "title": "Forward Deployed Engineer"
+    },
+    "Databricks:8806815002": {
+        "title": "Program Manager, Scaled Customer Education"
+    },
+    "Databricks:8982643002": {
+        "title": "Senior Technical Program Manager, Forward Deployed Engineering"
+    },
+    "Databricks:8979820002": {
+        "title": "Sr. Forward Deployed Engineer (Financial Services)"
+    },
+    "Databricks:8979814002": {
+        "title": "Sr. Forward Deployed Engineer (Financial Services)"
+    },
+    "Databricks:8979816002": {
+        "title": "Sr. Forward Deployed Engineer (Financial Services)"
+    },
+    "Databricks:8979817002": {
+        "title": "Sr. Forward Deployed Engineer (Financial Services)"
+    },
+    "Databricks:8979818002": {
+        "title": "Sr. Forward Deployed Engineer (Financial Services)"
+    },
+    "Databricks:8979819002": {
+        "title": "Sr. Forward Deployed Engineer (Financial Services)"
+    },
+    "Databricks:8972941002": {
+        "title": "Sr. Partner Marketing Communications Manager"
+    },
+    "Celestica:143235": {
+        "title": "04 - Production Cell Leader 4"
+    },
+    "Celestica:143540": {
+        "title": "05 - Senior Materials Technician, Quality 1"
+    },
+    "Celestica:143374": {
+        "title": "07 - Analyst, IT Solutions 1"
+    },
+    "Celestica:143450": {
+        "title": "Aerospace First Article Inspector 1"
+    },
+    "Celestica:143605": {
+        "title": "Customer Focused Team Director"
+    },
+    "Celestica:141904": {
+        "title": "Customer Focused Team Manager"
+    },
+    "Celestica:142285": {
+        "title": "Customer Program Management Associate 1"
+    },
+    "Celestica:142917": {
+        "title": "Lead Engineer, Digital Signal Processing (DSP) Firmware (Advanced Technology Solutions)"
+    },
+    "Celestica:142912": {
+        "title": "Lead Engineer, FPGA Design (Advanced Technology Solutions)"
+    },
+    "Celestica:143557": {
+        "title": "Manager, Test Development Engineering"
+    },
+    "Celestica:143358": {
+        "title": "Materials Planning Manager"
+    },
+    "Celestica:141411": {
+        "title": "Operations Engineering Support"
+    },
+    "Celestica:143243": {
+        "title": "Production Supervisor, 2nd Shift"
+    },
+    "Celestica:143231": {
+        "title": "Senior Manager, IT PMO Operations"
+    },
+    "Celestica:143100": {
+        "title": "Senior Production Planner"
+    },
+    "Celestica:142727": {
+        "title": "Senior Warehouse Operations Executive"
+    },
+    "Celestica:143499": {
+        "title": "Specialist, Costing and Sourcing"
+    },
+    "Celestica:143553": {
+        "title": "Sr. Manufacturing Process Engineer - Circuit Card Assembly"
+    },
+    "Celestica:143303": {
+        "title": "Strategic Supply Chain Manager 1 1 1 1"
+    },
+    "Celestica:141006": {
+        "title": "Student Intern, Supply Line Management"
+    },
+    "Celestica:143524": {
+        "title": "Warehouse Shift Supervisor"
     }
 }
