@@ -1,228 +1,222 @@
 Company,Priority,ATS,Identifier
-Applied Intuition,1,ashbyhq,applied
-Skydio,1,ashbyhq,skydio
-Gecko Robotics,1,ashbyhq,gecko-robotics
-Symbotic,1,ashbyhq,symbiotic
-Physical Intelligence,1,ashbyhq,physicalintelligence
-Hayden AI,2,ashbyhq,haydenai
-OpenAI,1,ashbyhq,openai
-Cohere,1,ashbyhq,cohere
-Perplexity,1,ashbyhq,perplexity
-Runway,1,ashbyhq,runway-ml
-Character.AI,1,ashbyhq,character
-Confluent,2,ashbyhq,confluent
-Notion,2,ashbyhq,notion
-Redis,2,ashbyhq,redis
-Sentry,2,ashbyhq,sentry
 1Password,2,ashbyhq,1password
-Wealthsimple,2,ashbyhq,wealthsimple
-Miovision,2,ashbyhq,miovision
-PickNik Robotics,2,ashbyhq,picknik
-Foxglove,2,ashbyhq,foxglove
-Solink,3,ashbyhq,solink
-Safe Superintelligence (SSI),5,ashbyhq,ssi
-Thinking Machines Lab,5,ashbyhq,ThinkingMachines
-Modal,5,ashbyhq,modal
-Twelve Labs,5,ashbyhq,twelve-labs
-Lambda,5,ashbyhq,lambda
-Neo Financial,3,ashbyhq,neofinancial
-Lightspeed commerce,3,ashbyhq,lightspeedhq
-Jobber,3,ashbyhq,jobber
-Kindred AI,2,ashbyhq,kindred
-Standard Bots,2,ashbyhq,StandardBots
-Top Hat,3,ashbyhq,top-hat
-Trulioo,3,ashbyhq,trulioo
-Benevity,3,ashbyhq,benevity
-Plaid,2,ashbyhq,plaid
-Ramp,2,ashbyhq,ramp
-Linear,2,ashbyhq,Linear
-SkyWatch,3,ashbyhq,skywatch
-Thinkific,3,ashbyhq,thinkific
-Clearco,3,ashbyhq,clearco
-Hopper,2,ashbyhq,hopper
-SurveyMonkey,3,ashbyhq,surveymonkey
-Loopio,3,ashbyhq,loopio
-Relay,3,ashbyhq,relayfi
-KOHO,3,ashbyhq,koho
-Solace,3,bamboohr,solace
-AvidBots,1,bamboohr,avidbots
-Elastic Path,3,bamboohr,elasticpath
-Questrade,4,dayforce,qfg
-Equitable,4,dayforce,equitable
-Converge Technology Solutions,4,dayforce,converge
-eSentire,3,dayforce,esentire
-Dayforce,3,dayforce,mydayforce
-Retool,2,gem,retool
-Index Exchange,1,gem,index-exchange
-Chef Robotics,2,gem,chef-robotics
-FreshBooks,3,gem,freshbooks
-Axonify,3,gem,axonify
-Shield AI (2),1,greenhouse,aechelontechnology
-Anduril,1,greenhouse,andurilindustries
-Figure AI,1,greenhouse,figureai
-Intrinsic,1,greenhouse,intrinsicrobotics
-Kodiak Robotics,1,greenhouse,kodiak
-Skild AI,1,greenhouse,skildai-careers
-Motional,1,greenhouse,motional
-Latitude AI,1,greenhouse,latitude
-Gatik,1,greenhouse,gatikaiinc
-Torc Robotics,2,greenhouse,torcrobotics
-Anthropic,1,greenhouse,anthropic
-Scale AI,1,greenhouse,scaleai
-Together AI,1,greenhouse,togetherai
-xAI,1,greenhouse,xai
-Jane Street,1,greenhouse,janestreet
-IMC Trading,1,greenhouse,imc
-DRW,1,greenhouse,drweng
-Jump Trading,1,greenhouse,jumptrading
-SpaceX,1,greenhouse,spacex
-Rocket Lab,1,greenhouse,rocketlab
-Cloudflare,2,greenhouse,cloudflare
-HubSpot,2,greenhouse,hubspotjobs
-Robinhood,2,greenhouse,robinhood
-Figma,2,greenhouse,figma
-Mercury,2,greenhouse,mercury
-Postman,2,greenhouse,postman
-GitLab,2,greenhouse,gitlab
-Reddit,2,greenhouse,reddit
-Discord,2,greenhouse,discord
-Geotab,2,greenhouse,geotab
-Carta,2,greenhouse,carta
-Tenstorrent,2,greenhouse,tenstorrent
-Samsung AI Center Toronto,2,greenhouse,saictoronto
-Viam,2,greenhouse,viamrobotics
-Locus Robotics,2,greenhouse,locusrobotics
-Apptronik,2,greenhouse,apptronik
-Visier,2,greenhouse,visiersolutionsinc
-PagerDuty,2,greenhouse,pagerduty
+ABB Robotics,2,workday,https://abb.wd3.myworkdayjobs.com/External_Career_Page
 Ada`,3,greenhouse,ada18
-May Mobility,2,greenhouse,maymobility
-Outrider,2,greenhouse,outrider
-League Inc,3,greenhouse,leagueinc
-Hootsuite,3,greenhouse,hootsuite
-Later.com,3,greenhouse,later
-Unbounce,3,greenhouse,unbounce
-Twilio,2,greenhouse,twilio
-Vercel,2,greenhouse,vercel
-coinbase,2,greenhouse,coinbase
-DoorDash (USA),2,greenhouse,doordashusa
-DoorDash (Canada),2,greenhouse,doordashcanada
-Tower Research Capital,2,greenhouse,towerresearchcapital
-Tenstorrent,1,greenhouse,tenstorrent
-Faire,2,greenhouse,faire
-Versaterm,2,greenhouse,versaterm
-Waabi,1,lever,waabi
-Shield AI,1,lever,shieldai
-Zoox,1,lever,zoox
-Dexterity,1,lever,dexterity
-Plus AI,2,lever,plus-2
-Kepler Communications,1,lever,kepler
-Telesat,1,lever,telesat
-Palantir,2,lever,palantir
-BenchSci,5,lever,benchsci
-Deep Genomics,2,lever,deepgenomics
-Magnet Forensics,2,lever,magnetforensics
-PointClickCare,2,lever,pointclickcare
+Achievers,3,lever,achievers
+Adobe,2,workday,https://adobe.wd5.myworkdayjobs.com/external_experienced
+Agility Robotics,1,greenhouse,agilityrobotics
+Airbnb,2,greenhouse,airbnb
 AltaML,4,lever,altaml
 Ambi Robotics,2,lever,ambirobotics
-OSARO,2,lever,osaro
-Bright Machines,2,lever,brightmachines
+Anduril,1,greenhouse,andurilindustries
 ANYbotics,2,lever,anybotics
-Wave,3,lever,waveapps
-Achievers,3,lever,achievers
-Fullscript,2,lever,fullscript
-Wattpad,3,lever,wattpad
-Magellan Aerospace,2,successfactors,https://career17.sapsf.com/careers?company=magellanae
-Scotiabank,3,successfactors,https://career17.sapsf.com/careers?company=scotiabank
-Softchoice,4,successfactors,https://career17.sapsf.com/careers?company=softchoice
-ServiceNow,2,smartrecruiters,servicenow
-Canva,2,smartrecruiters,canva
-General Dynamics Mission Systems,2,smartrecruiters,gdmsi
-Ubisoft,2,smartrecruiters,ubisoft2
-Assent,3,smartrecruiters,assent
-Klick Health,3,smartrecruiters,klick1
-Bombardier,2,successfactors,https://career5.successfactors.eu/careers?company=Bombardier
-SAP Vancouver,2,successfactors,https://career5.successfactors.eu/careers?company=SAP
-Ericsson,3,successfactors,https://career2.successfactors.eu/career?company=Ericsson
-MDA Space,1,ultipro,https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/
-MNP Digital,4,ultipro,https://recruiting.ultipro.ca/MNP5000MNPL/JobBoard/062c8fba-7371-4cd7-9e8a-94a0b8019ffc/
+Anthropic,1,greenhouse,anthropic
 AppLogic Networks,3,ultipro,https://recruiting2.ultipro.com/PRO1053PROC/JobBoard/d6eed263-4950-420d-b9f8-5b1a441c931e/
-Hugging Face,1,workable,huggingface
-Mila,1,workable,mila-2
-Realtime Robotics,2,workable,realtime-robotics
-Genetec,2,workable,genetec-inc
-March Networks,3,workable,march-networks
-DarwinAI,1,workable,darwin-ai
-GHGSat,1,workable,ghgsat
-Borrowell,4,workable,borrowell
-Bridgit,3,workable,bridgit
-Versa Networks,3,workable,versa-networks
-Float,3,workable,floatjobs
-Clearpath Robotics,1,workday,https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation
-Boston Dynamics,1,workday,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics
-NVIDIA,1,workday,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
-Salesforce,2,workday,https://salesforce.wd12.myworkdayjobs.com/External_Career_Site
-Adobe,2,workday,https://adobe.wd5.myworkdayjobs.com/external_experienced
-Cisco,2,workday,https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
-Expedia Group,2,workday,https://expedia.wd108.myworkdayjobs.com/search
+Apptronik,2,greenhouse,apptronik
+Applied Intuition,1,ashbyhq,applied
 ApplyBoard,2,workday,https://applyboard.wd3.myworkdayjobs.com/ApplyBoardNH
-Arctic Wolf,2,workday,https://arcticwolf.wd1.myworkdayjobs.com/External
-Intel,2,workday,https://intel.wd1.myworkdayjobs.com/External
-Cadence,2,workday,https://cadence.wd1.myworkdayjobs.com/External_Careers
-Marvell,2,workday,https://marvell.wd1.myworkdayjobs.com/MarvellCareers
-Broadcom,2,workday,https://broadcom.wd1.myworkdayjobs.com/External_Career
-BlackBerry QNX,2,workday,https://bb.wd3.myworkdayjobs.com/BlackBerry
-ABB Robotics,2,workday,https://abb.wd3.myworkdayjobs.com/External_Career_Page
-CAE,2,workday,https://cae.wd3.myworkdayjobs.com/career
-Thales,2,workday,https://thales.wd3.myworkdayjobs.com/Careers
-Maxar Technologies,2,workday,https://maxar.wd1.myworkdayjobs.com/Vantor
-Unity,2,workday,https://unitytech.wd1.myworkdayjobs.com/Unity
-EXFO,2,workday,https://exfo.wd10.myworkdayjobs.com/EXFO_Careers
-Clio,2,workday,https://clio.wd3.myworkdayjobs.com/ClioCareerSite
-Capital One,2,workday,https://capitalone.wd12.myworkdayjobs.com/Capital_One
-Motorola Solutions,3,workday,https://motorolasolutions.wd5.myworkdayjobs.com/Careers
-Trend Micro,3,workday,https://trendmicro.wd3.myworkdayjobs.com/External
-Thomson Reuters,3,workday,https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
-General Motors,3,workday,https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
-Canadian Tire Digital,3,workday,https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site
-TD,3,workday,https://td.wd3.myworkdayjobs.com/TD_Bank_Careers
-BMO,3,workday,https://bmo.wd3.myworkdayjobs.com/External
-CIBC,3,workday,https://cibc.wd3.myworkdayjobs.com/search
-Manulife,3,workday,https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs
-Sun Life,3,workday,https://sunlife.wd3.myworkdayjobs.com/Campus
-Autodesk,3,workday,https://autodesk.wd1.myworkdayjobs.com/Ext
-Hewlett Packard Enterprise (HPE),3,workday,https://hpe.wd5.myworkdayjobs.com/Jobsathpe
-Red Hat,3,workday,https://redhat.wd5.myworkdayjobs.com/Jobs
-Caterpillar,3,workday,https://cat.wd5.myworkdayjobs.com/CaterpillarCareers
-SS&C Technologies,4,workday,https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies
-iRobot,4,workday,https://irobot.wd503.myworkdayjobs.com/iRobot
-Trimble,4,workday,https://trimble.wd1.myworkdayjobs.com/TrimbleCareers
-Perceptive Automata,2,workday,https://calyx.wd1.myworkdayjobs.com/Perceptive
-Ecobee,3,workday,https://generac.wd5.myworkdayjobs.com/External
-Snap,2,workday,https://snapchat.wd1.myworkdayjobs.com/snap
-Mitel,3,workday,https://mitel.wd3.myworkdayjobs.com/mitelcareers
-Entrust,3,workday,https://entrust.wd1.myworkdayjobs.com/EntrustCareers
-SOTI,2,workday,https://soti.wd3.myworkdayjobs.com/Careers
-Hitachi Rail,3,workday,https://hitachi.wd1.myworkdayjobs.com/hitachi
-Aptiv,2,workday,https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS
-SSIMWAVE,3,workday,https://imax.wd10.myworkdayjobs.com/IMAX-Careers
-Agility Robotics,1,greenhouse,agilityrobotics
-Nuro,1,greenhouse,nuro
-Saildrone,1,greenhouse,saildroneinc
-Weights & Biases,1,greenhouse,coreweave
-Hudson River Trading,1,greenhouse,wehrtyou
-Datadog,2,greenhouse,datadog
-Stripe,2,greenhouse,stripe
-MongoDB,2,greenhouse,mongodb
-Pinterest,2,greenhouse,pinterest
 Asana,2,greenhouse,asana
-Brex,2,greenhouse,brex
-Cockroach Labs,2,greenhouse,cockroachlabs
-Universal Robots,2,successfactors,https://career41.sapsf.com/careers?company=teradynein
-Brain Corp,2,greenhouse,braincorporation
-Epic Games,2,greenhouse,epicgames
-Airbnb,2,greenhouse,airbnb
+Assent,3,smartrecruiters,assent
+Autodesk,3,workday,https://autodesk.wd1.myworkdayjobs.com/Ext
 Auvik Networks,2,greenhouse,auviknetworks
-Ciena,2,workday,https://ciena.wd5.myworkdayjobs.com/Careers
-Databricks,1,greenhouse,databricks
+AvidBots,1,bamboohr,avidbots
+Axonify,3,gem,axonify
+BenchSci,5,lever,benchsci
+Benevity,3,ashbyhq,benevity
+BlackBerry QNX,2,workday,https://bb.wd3.myworkdayjobs.com/BlackBerry
+BMO,3,workday,https://bmo.wd3.myworkdayjobs.com/External
+Bombardier,2,successfactors,https://career5.successfactors.eu/careers?company=Bombardier
+Boston Dynamics,1,workday,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics
+Borrowell,4,workable,borrowell
+Brain Corp,2,greenhouse,braincorporation
+Brex,2,greenhouse,brex
+Bridgit,3,workable,bridgit
+Bright Machines,2,lever,brightmachines
+Broadcom,2,workday,https://broadcom.wd1.myworkdayjobs.com/External_Career
+CAE,2,workday,https://cae.wd3.myworkdayjobs.com/career
+Cadence,2,workday,https://cadence.wd1.myworkdayjobs.com/External_Careers
+Canadian Tire Digital,3,workday,https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site
+Canva,2,smartrecruiters,canva
+Capital One,2,workday,https://capitalone.wd12.myworkdayjobs.com/Capital_One
+Carta,2,greenhouse,carta
+Caterpillar,3,workday,https://cat.wd5.myworkdayjobs.com/CaterpillarCareers
 Celestica,2,successfactors,https://career2.successfactors.eu/careers?company=celesticaiP1
+Character.AI,1,ashbyhq,character
+Chef Robotics,2,gem,chef-robotics
+Ciena,2,workday,https://ciena.wd5.myworkdayjobs.com/Careers
+Cisco,2,workday,https://cisco.wd5.myworkdayjobs.com/Cisco_Careers
+Clearco,3,ashbyhq,clearco
+Clearpath Robotics,1,workday,https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation
+Cloudflare,2,greenhouse,cloudflare
+Cohere,1,ashbyhq,cohere
+coinbase,2,greenhouse,coinbase
+Cockroach Labs,2,greenhouse,cockroachlabs
+Confluent,2,ashbyhq,confluent
+Converge Technology Solutions,4,dayforce,converge
+Deep Genomics,2,lever,deepgenomics
+DarwinAI,1,workable,darwin-ai
+Databricks,1,greenhouse,databricks
+Datadog,2,greenhouse,datadog
+Dayforce,3,dayforce,mydayforce
+Dexterity,1,lever,dexterity
+Discord,2,greenhouse,discord
+DoorDash (Canada),2,greenhouse,doordashcanada
+DoorDash (USA),2,greenhouse,doordashusa
+DRW,1,greenhouse,drweng
+Ecobee,3,workday,https://generac.wd5.myworkdayjobs.com/External
+Elastic Path,3,bamboohr,elasticpath
+Entrust,3,workday,https://entrust.wd1.myworkdayjobs.com/EntrustCareers
+Epic Games,2,greenhouse,epicgames
+Equitable,4,dayforce,equitable
+Ericsson,3,successfactors,https://career2.successfactors.eu/career?company=Ericsson
+eSentire,3,dayforce,esentire
+Expedia Group,2,workday,https://expedia.wd108.myworkdayjobs.com/search
+EXFO,2,workday,https://exfo.wd10.myworkdayjobs.com/EXFO_Careers
+Faire,2,greenhouse,faire
+Figure AI,1,greenhouse,figureai
+Figma,2,greenhouse,figma
+Float,3,workable,floatjobs
+Foxglove,2,ashbyhq,foxglove
+FreshBooks,3,gem,freshbooks
+Fullscript,2,lever,fullscript
+Gatik,1,greenhouse,gatikaiinc
+Gecko Robotics,1,ashbyhq,gecko-robotics
+Genetec,2,workable,genetec-inc
+General Dynamics Mission Systems,2,smartrecruiters,gdmsi
+General Motors,3,workday,https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
+Geotab,2,greenhouse,geotab
+GHGSat,1,workable,ghgsat
+GitLab,2,greenhouse,gitlab
+Hewlett Packard Enterprise (HPE),3,workday,https://hpe.wd5.myworkdayjobs.com/Jobsathpe
+Hitachi Rail,3,workday,https://hitachi.wd1.myworkdayjobs.com/hitachi
+Hopper,2,ashbyhq,hopper
+Hootsuite,3,greenhouse,hootsuite
+Hudson River Trading,1,greenhouse,wehrtyou
+HubSpot,2,greenhouse,hubspotjobs
+Hugging Face,1,workable,huggingface
+IMC Trading,1,greenhouse,imc
+Index Exchange,1,gem,index-exchange
+Intel,2,workday,https://intel.wd1.myworkdayjobs.com/External
+Intrinsic,1,greenhouse,intrinsicrobotics
+iRobot,4,workday,https://irobot.wd503.myworkdayjobs.com/iRobot
+Jane Street,1,greenhouse,janestreet
+Jobber,3,ashbyhq,jobber
+Jump Trading,1,greenhouse,jumptrading
+Kepler Communications,1,lever,kepler
+Kindred AI,2,ashbyhq,kindred
+Klick Health,3,smartrecruiters,klick1
+KOHO,3,ashbyhq,koho
+Kodiak Robotics,1,greenhouse,kodiak
+Lambda,5,ashbyhq,lambda
+Later.com,3,greenhouse,later
+Latitude AI,1,greenhouse,latitude
+League Inc,3,greenhouse,leagueinc
+Lightspeed commerce,3,ashbyhq,lightspeedhq
+Linear,2,ashbyhq,Linear
+Locus Robotics,2,greenhouse,locusrobotics
+Loopio,3,ashbyhq,loopio
+Magellan Aerospace,2,successfactors,https://career17.sapsf.com/careers?company=magellanae
+Magnet Forensics,2,lever,magnetforensics
+Manulife,3,workday,https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs
+March Networks,3,workable,march-networks
+Marvell,2,workday,https://marvell.wd1.myworkdayjobs.com/MarvellCareers
+Maxar Technologies,2,workday,https://maxar.wd1.myworkdayjobs.com/Vantor
+May Mobility,2,greenhouse,maymobility
+Mercury,2,greenhouse,mercury
+Mila,1,workable,mila-2
+Miovision,2,ashbyhq,miovision
+Mitel,3,workday,https://mitel.wd3.myworkdayjobs.com/mitelcareers
+MNP Digital,4,ultipro,https://recruiting.ultipro.ca/MNP5000MNPL/JobBoard/062c8fba-7371-4cd7-9e8a-94a0b8019ffc/
+Modal,5,ashbyhq,modal
+MongoDB,2,greenhouse,mongodb
+Motorola Solutions,3,workday,https://motorolasolutions.wd5.myworkdayjobs.com/Careers
+Motional,1,greenhouse,motional
+Neo Financial,3,ashbyhq,neofinancial
+Notion,2,ashbyhq,notion
+NVIDIA,1,workday,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+Nuro,1,greenhouse,nuro
+OpenAI,1,ashbyhq,openai
+OSARO,2,lever,osaro
+Outrider,2,greenhouse,outrider
+PagerDuty,2,greenhouse,pagerduty
+Palantir,2,lever,palantir
+Perceptive Automata,2,workday,https://calyx.wd1.myworkdayjobs.com/Perceptive
+Perplexity,1,ashbyhq,perplexity
+Physical Intelligence,1,ashbyhq,physicalintelligence
+Pinterest,2,greenhouse,pinterest
+PickNik Robotics,2,ashbyhq,picknik
+Plaid,2,ashbyhq,plaid
+PointClickCare,2,lever,pointclickcare
+Plus AI,2,lever,plus-2
+Postman,2,greenhouse,postman
+Questrade,4,dayforce,qfg
+Ramp,2,ashbyhq,ramp
+Realtime Robotics,2,workable,realtime-robotics
+Reddit,2,greenhouse,reddit
+Red Hat,3,workday,https://redhat.wd5.myworkdayjobs.com/Jobs
+Redis,2,ashbyhq,redis
+Relay,3,ashbyhq,relayfi
+Retool,2,gem,retool
+Robinhood,2,greenhouse,robinhood
+Rocket Lab,1,greenhouse,rocketlab
+Runway,1,ashbyhq,runway-ml
+Safe Superintelligence (SSI),5,ashbyhq,ssi
+Saildrone,1,greenhouse,saildroneinc
+Salesforce,2,workday,https://salesforce.wd12.myworkdayjobs.com/External_Career_Site
+Samsung AI Center Toronto,2,greenhouse,saictoronto
+SAP Vancouver,2,successfactors,https://career5.successfactors.eu/careers?company=SAP
+Scale AI,1,greenhouse,scaleai
+Scotiabank,3,successfactors,https://career17.sapsf.com/careers?company=scotiabank
+Sentry,2,ashbyhq,sentry
+ServiceNow,2,smartrecruiters,servicenow
+Shield AI,1,lever,shieldai
+Shield AI (2),1,greenhouse,aechelontechnology
+Skild AI,1,greenhouse,skildai-careers
+Skydio,1,ashbyhq,skydio
+SkyWatch,3,ashbyhq,skywatch
+Snap,2,workday,https://snapchat.wd1.myworkdayjobs.com/snap
+Softchoice,4,successfactors,https://career5.successfactors.eu/careers?company=softchoice
+Solace,3,bamboohr,solace
+Solink,3,ashbyhq,solink
+SOTI,2,workday,https://soti.wd3.myworkdayjobs.com/Careers
+SpaceX,1,greenhouse,spacex
+Standard Bots,2,ashbyhq,StandardBots
+Stripe,2,greenhouse,stripe
+SS&C Technologies,4,workday,https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies
+SSIMWAVE,3,workday,https://imax.wd10.myworkdayjobs.com/IMAX-Careers
+Sun Life,3,workday,https://sunlife.wd3.myworkdayjobs.com/Campus
+SurveyMonkey,3,ashbyhq,surveymonkey
+Symbotic,1,ashbyhq,symbiotic
+TD,3,workday,https://td.wd3.myworkdayjobs.com/TD_Bank_Careers
+Telesat,1,lever,telesat
+Tenstorrent,1,greenhouse,tenstorrent
+Tenstorrent,2,greenhouse,tenstorrent
+Thales,2,workday,https://thales.wd3.myworkdayjobs.com/Careers
+Thinkific,3,ashbyhq,thinkific
+Thinking Machines Lab,5,ashbyhq,ThinkingMachines
+Thomson Reuters,3,workday,https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
+Top Hat,3,ashbyhq,top-hat
+Torc Robotics,2,greenhouse,torcrobotics
+Together AI,1,greenhouse,togetherai
+Tower Research Capital,2,greenhouse,towerresearchcapital
+Trend Micro,3,workday,https://trendmicro.wd3.myworkdayjobs.com/External
+Trimble,4,workday,https://trimble.wd1.myworkdayjobs.com/TrimbleCareers
+Trulioo,3,ashbyhq,trulioo
+Twelve Labs,5,ashbyhq,twelve-labs
+Twilio,2,greenhouse,twilio
+Ubisoft,2,smartrecruiters,ubisoft2
+Unbounce,3,greenhouse,unbounce
+Universal Robots,2,successfactors,https://career41.sapsf.com/careers?company=teradynein
+Unity,2,workday,https://unitytech.wd1.myworkdayjobs.com/Unity
+Vercel,2,greenhouse,vercel
+Versa Networks,3,workable,versa-networks
+Versaterm,2,greenhouse,versaterm
+Viam,2,greenhouse,viamrobotics
+Visier,2,greenhouse,visiersolutionsinc
+Waabi,1,lever,waabi
+Wave,3,lever,waveapps
+Wattpad,3,lever,wattpad
+Wealthsimple,2,ashbyhq,wealthsimple
+Weights & Biases,1,greenhouse,coreweave
+xAI,1,greenhouse,xai
+Zoox,1,lever,zoox
